@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 180,
-  "doing": 53,
+  "waiting": 181,
+  "doing": 52,
   "planning": 49,
   "todo": 94,
   "rejected": 3,
@@ -3259,10 +3259,10 @@
        {
         "id": "V-1.1",
         "name": "車的已知毛病（砲名認錯、下車掉進圍籬）",
-        "status": "doing",
-        "note": "還沒修",
+        "status": "waiting",
+        "note": "雙管砲、榴彈機槍、無後座力砲照自己的口徑，不再都當成 155 公釐；停在鐵絲網旁邊下車會站到沒有網子的那一側；寫好了，測試也寫了，還沒編過、沒試玩",
         "src": "",
-        "who": "生活部",
+        "who": "",
         "children": []
        },
        {
