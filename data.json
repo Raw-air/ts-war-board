@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 43,
   "waiting": 50,
-  "doing": 41,
-  "planning": 82,
+  "doing": 42,
+  "planning": 81,
   "todo": 181,
   "rejected": 5,
   "paused": 26,
@@ -3187,7 +3187,7 @@
         "id": "V-1.4",
         "name": "船的鎖有漏洞",
         "status": "rejected",
-        "note": "坐乘客位再換到駕駛台就行，還沒修",
+        "note": "還沒修",
         "src": "",
         "who": "",
         "children": []
@@ -4201,10 +4201,10 @@
      {
       "id": "A-2",
       "name": "海要像現實有浪在打（湧浪、白沫、碎浪）",
-      "status": "planning",
+      "status": "doing",
       "note": "規劃中",
       "src": "第 182 則",
-      "who": "",
+      "who": "優化部",
       "children": [
        {
         "id": "A-2.1",
