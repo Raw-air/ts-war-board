@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 156,
-  "doing": 59,
+  "doing": 60,
   "planning": 49,
-  "todo": 100,
+  "todo": 99,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -1735,10 +1735,10 @@
      {
       "id": "C-14",
       "name": "照圖蓋：有地基、井筒的圖蓋不完",
-      "status": "todo",
+      "status": "doing",
       "note": "圖會被整張抬高，浮起來的裝不上去",
       "src": "",
-      "who": "",
+      "who": "戰鬥部",
       "children": []
      }
     ]
