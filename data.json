@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 93,
-  "doing": 80,
+  "waiting": 94,
+  "doing": 79,
   "planning": 67,
   "todo": 123,
   "rejected": 5,
@@ -4964,10 +4964,10 @@
      {
       "id": "U-12",
       "name": "設定的鍵位表補上左鍵和滾輪",
-      "status": "doing",
-      "note": "還沒改",
+      "status": "waiting",
+      "note": "按鍵頁最前面多了左鍵和滾輪，寫著固定不能改；寫好等編譯",
       "src": "",
-      "who": "介面部",
+      "who": "",
       "children": []
      }
     ]
