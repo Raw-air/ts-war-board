@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:32（臺灣時間）",
+ "updated": "2026-12-26 15:35（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 61,
-  "doing": 42,
-  "planning": 77,
-  "todo": 181,
+  "doing": 45,
+  "planning": 76,
+  "todo": 179,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -757,10 +757,10 @@
        {
         "id": "W-8.4",
         "name": "平地被炸掉後機器露空",
-        "status": "planning",
+        "status": "doing",
         "note": "規則定稿，戰鬥部和生活部都對過；程式還沒寫，排在地面顏色和銜接後面",
         "src": "",
-        "who": "",
+        "who": "世界部",
         "children": []
        },
        {
@@ -1358,10 +1358,10 @@
      {
       "id": "H-8",
       "name": "鎬子改成石頭做的頭",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒開始；樣本要他點頭",
       "src": "",
-      "who": "",
+      "who": "世界部",
       "children": []
      }
     ]
@@ -5489,10 +5489,10 @@
      {
       "id": "Q-11",
       "name": "大世界自動存檔偏慢",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒處理",
       "src": "",
-      "who": "",
+      "who": "世界部",
       "children": []
      },
      {
