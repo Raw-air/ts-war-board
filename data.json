@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:37（臺灣時間）",
+ "updated": "2026-12-26 17:38（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
   "waiting": 132,
-  "doing": 67,
-  "planning": 56,
+  "doing": 68,
+  "planning": 55,
   "todo": 108,
   "rejected": 5,
   "paused": 30,
@@ -2538,10 +2538,10 @@
      {
       "id": "P-5",
       "name": "分四個部位受傷（腳、手、頭、身體）",
-      "status": "planning",
+      "status": "doing",
       "note": "動工計畫寫好了，分三批；等統籌給存檔、連線號碼，再開第一批",
       "src": "第 140、160 則",
-      "who": "",
+      "who": "戰鬥部",
       "children": [
        {
         "id": "P-5.1",
