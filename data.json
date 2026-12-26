@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 43,
   "waiting": 50,
-  "doing": 35,
-  "planning": 88,
+  "doing": 36,
+  "planning": 87,
   "todo": 181,
   "rejected": 5,
   "paused": 26,
@@ -583,10 +583,10 @@
      {
       "id": "N-11",
       "name": "進世界要等 30 多秒",
-      "status": "planning",
+      "status": "doing",
       "note": "寫法做到一半、沒編過；優化部接了，排在光影和海之後，正在查卡在哪一步",
       "src": "",
-      "who": "",
+      "who": "優化部",
       "children": []
      }
     ]
