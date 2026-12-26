@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 177,
-  "doing": 53,
+  "waiting": 178,
+  "doing": 52,
   "planning": 49,
   "todo": 95,
   "rejected": 5,
@@ -5415,10 +5415,10 @@
      {
       "id": "Q-5",
       "name": "便宜又省最多的前兩三項效能",
-      "status": "doing",
-      "note": "還沒開始；就是從 Q-4 那五筆裡挑（見 Q-4）",
+      "status": "waiting",
+      "note": "等第七包編好量毫秒",
       "src": "第 165 則",
-      "who": "優化部",
+      "who": "",
       "children": []
      },
      {
