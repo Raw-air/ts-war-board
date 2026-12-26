@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 62,
+  "doing": 63,
   "planning": 73,
-  "todo": 162,
+  "todo": 161,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -4917,10 +4917,10 @@
        {
         "id": "U-10.3",
         "name": "存檔的測試沒測到",
-        "status": "todo",
+        "status": "doing",
         "note": "必修，還沒修",
         "src": "",
-        "who": "",
+        "who": "優化部",
         "children": []
        },
        {
