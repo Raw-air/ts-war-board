@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 32,
   "waiting": 178,
-  "doing": 52,
+  "doing": 53,
   "planning": 49,
-  "todo": 95,
+  "todo": 94,
   "rejected": 5,
   "paused": 29,
   "you": 31
@@ -5185,8 +5185,8 @@
      {
       "id": "X-3",
       "name": "伺服器的洞（同一個人連兩次、訊息順序測試偶爾紅）",
-      "status": "todo",
-      "note": "排後面",
+      "status": "doing",
+      "note": "開工了",
       "src": "",
       "who": "",
       "children": [
