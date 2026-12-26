@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 34,
-  "waiting": 167,
+  "waiting": 168,
   "doing": 58,
   "planning": 49,
-  "todo": 98,
+  "todo": 97,
   "rejected": 5,
   "paused": 29,
   "you": 31
@@ -3929,8 +3929,8 @@
          {
           "id": "L-2.4.2",
           "name": "空對空飛彈的白煙一條一條",
-          "status": "todo",
-          "note": "還沒修",
+          "status": "waiting",
+          "note": "寫好、挑過錯，等第七包編和拍圖",
           "src": "",
           "who": "",
           "children": []
