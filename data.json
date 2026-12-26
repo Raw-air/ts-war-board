@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 43,
   "waiting": 50,
-  "doing": 44,
-  "planning": 80,
+  "doing": 45,
+  "planning": 79,
   "todo": 180,
   "rejected": 5,
   "paused": 26,
@@ -1092,10 +1092,10 @@
      {
       "id": "D-9",
       "name": "洞窟、水晶洞、深層礦",
-      "status": "planning",
+      "status": "doing",
       "note": "查證中",
       "src": "第 187 則",
-      "who": "",
+      "who": "世界部",
       "children": [
        {
         "id": "D-9.1",
