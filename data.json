@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 208,
-  "doing": 43,
+  "waiting": 209,
+  "doing": 42,
   "planning": 47,
   "todo": 86,
   "rejected": 3,
@@ -5285,8 +5285,8 @@
      {
       "id": "X-3",
       "name": "伺服器的洞（同一個人連兩次、訊息順序測試偶爾紅）",
-      "status": "doing",
-      "note": "開工了",
+      "status": "waiting",
+      "note": "同一個人連兩次、忙的時候封包掉了，都修好了，等編好測試",
       "src": "",
       "who": "",
       "children": [
