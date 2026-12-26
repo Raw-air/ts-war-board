@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 18:53（臺灣時間）",
+ "updated": "2026-12-26 18:54（臺灣時間）",
  "total": 614,
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 183,
-  "doing": 50,
+  "waiting": 184,
+  "doing": 49,
   "planning": 49,
   "todo": 94,
   "rejected": 3,
@@ -3719,10 +3719,10 @@
        {
         "id": "R-4.5",
         "name": "鏡頭導引、跟著飛彈的鏡頭、旁邊助推火箭",
-        "status": "doing",
-        "note": "以後再加",
+        "status": "waiting",
+        "note": "跟著看寫好了，還沒編過、還沒跑過測試；等編譯和錄影",
         "src": "第 145 則",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        },
        {
