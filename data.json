@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 19:02（臺灣時間）",
+ "updated": "2026-12-26 19:04（臺灣時間）",
  "total": 618,
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 189,
-  "doing": 55,
+  "waiting": 190,
+  "doing": 54,
   "planning": 49,
   "todo": 88,
   "rejected": 2,
@@ -4980,10 +4980,10 @@
        {
         "id": "U-10.4",
         "name": "開不了視窗時講錯話",
-        "status": "doing",
-        "note": "必修，還沒修",
+        "status": "waiting",
+        "note": "寫好、複查過，等第七包編",
         "src": "",
-        "who": "優化部",
+        "who": "",
         "children": []
        },
        {
