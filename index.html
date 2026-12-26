@@ -308,14 +308,14 @@ h1 { font-size: 18px; line-height: 1.25; margin: 0; font-weight: 700; letter-spa
 }
 
 /* ---------- 清單 ---------- */
-#list { overflow-y: auto; overscroll-behavior: contain; padding: 12px 16px 96px; }
+#list { overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 12px 16px 96px; }
 .linner { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px; }
 .lede {
   margin: 0; padding: 10px 12px;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   font-size: 14px; color: var(--muted);
 }
-.lcat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.lcat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); contain: layout style; }
 .lcat-row {
   width: 100%;
   display: grid; grid-template-columns: 18px 24px 1fr auto; align-items: center; gap: 6px 8px;
@@ -570,6 +570,14 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
     return out + esc(text.slice(i));
   }
 
+  // 內容跟上次一樣就完全不碰畫面（每 60 秒重抓時，大部分東西其實沒變）
+  function setHtml(el, html) {
+    if (el._html === html) return false;
+    el.innerHTML = html;
+    el._html = html;
+    return true;
+  }
+
   function shape(code) {
     if (!SHAPE[code]) return '';
     return '<svg class="sh sh-' + code + '" viewBox="0 0 16 16" role="img" aria-label="' + LABEL[code] + '">' + SHAPE[code] + '</svg>';
@@ -736,7 +744,7 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
       html += '<button type="button" class="chip" data-filter="' + s.code + '" aria-pressed="' + (state.filter === s.code) + '">' +
         shape(s.code) + esc(s.label) + ' <b>' + (data.counts[s.code] || 0) + '</b></button>';
     });
-    elChips.innerHTML = html;
+    setHtml(elChips, html);
     $('btn-you').setAttribute('aria-pressed', String(state.filter === 'you'));
   }
 
@@ -752,7 +760,7 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
       html = '<button type="button" class="ghost" data-do="expand-all">全部展開</button>' +
         '<button type="button" class="ghost" data-do="collapse-all">全部收合</button>';
     }
-    $('subdyn').innerHTML = html;
+    setHtml($('subdyn'), html);
   }
 
   function renderMsg() {
@@ -850,10 +858,11 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
       });
     });
 
-    elNodes.innerHTML = nodesHtml;
-    elLinks.innerHTML = linksHtml;
-    elLinks.setAttribute('width', Math.ceil(maxX));
-    elLinks.setAttribute('height', Math.ceil(maxY));
+    setHtml(elNodes, nodesHtml);
+    if (setHtml(elLinks, linksHtml)) {
+      elLinks.setAttribute('width', Math.ceil(maxX));
+      elLinks.setAttribute('height', Math.ceil(maxY));
+    }
     elWorld._w = maxX;
     elWorld._h = maxY;
   }
@@ -862,12 +871,25 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
   // 地圖：鏡頭（平移、縮放都只改 transform，不重排）
   // ====================================================================
 
+  var gridSize = 0;
+  var camFrame = 0;
+
   function applyCam() {
+    if (camFrame) { window.cancelAnimationFrame(camFrame); camFrame = 0; }
     elWorld.style.transform = 'translate(' + cam.x + 'px,' + cam.y + 'px) scale(' + cam.s + ')';
     var g = 28 * cam.s;
     while (g < 14) g *= 2;
-    elMap.style.backgroundSize = g + 'px ' + g + 'px';
+    if (g !== gridSize) {
+      gridSize = g;
+      elMap.style.backgroundSize = g + 'px ' + g + 'px';
+    }
     elMap.style.backgroundPosition = cam.x + 'px ' + cam.y + 'px';
+  }
+
+  // 手指拖動、縮放時：一個畫面只更新一次，不是每個手指事件都更新
+  function applyCamSoon() {
+    if (camFrame) return;
+    camFrame = window.requestAnimationFrame(function () { camFrame = 0; applyCam(); });
   }
 
   // 地圖上沒被詳情面板蓋住的那一塊有多大
@@ -930,8 +952,10 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
   var drag = null;        // 單指拖動
   var pinch = null;       // 雙指縮放
 
+  var mapRect = null;     // 手指按著的期間，地圖在畫面上的位置不會變，量一次就好
+
   function localXY(e) {
-    var r = elMap.getBoundingClientRect();
+    var r = mapRect || elMap.getBoundingClientRect();
     return { x: e.clientX - r.left, y: e.clientY - r.top };
   }
   function pointerList() {
@@ -949,6 +973,7 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
   elMap.addEventListener('pointerdown', function (e) {
     if (e.pointerType === 'mouse' && e.button !== 0) return;
     if (e.target.closest('.zoomctl')) return;
+    mapRect = elMap.getBoundingClientRect();
     var p = localXY(e);
     pointers[e.pointerId] = p;
     var n = Object.keys(pointers).length;
@@ -958,7 +983,7 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
       if (drag) drag.moved = true;
       startPinch();
     }
-  });
+  }, { passive: true });
 
   elMap.addEventListener('pointermove', function (e) {
     if (!pointers[e.pointerId]) return;
@@ -974,7 +999,7 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
       cam.s = s;
       cam.x = mx - wx * s;
       cam.y = my - wy * s;
-      applyCam();
+      applyCamSoon();
     } else if (n === 1 && drag && drag.id === e.pointerId) {
       var dx = p.x - drag.sx, dy = p.y - drag.sy;
       if (!drag.moved && Math.hypot(dx, dy) > 6) {
@@ -985,16 +1010,18 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
       if (drag.moved) {
         cam.x = drag.cx + dx;
         cam.y = drag.cy + dy;
-        applyCam();
+        applyCamSoon();
       }
     }
-  });
+  }, { passive: true });
 
   function pointerEnd(e) {
     if (!pointers[e.pointerId]) return;
     delete pointers[e.pointerId];
     var left = Object.keys(pointers);
     if (left.length === 0) {
+      mapRect = null;
+      if (camFrame) applyCam();
       elMap.classList.remove('dragging');
       var d = drag;
       drag = null; pinch = null;
@@ -1008,8 +1035,8 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
       startPinch();
     }
   }
-  elMap.addEventListener('pointerup', pointerEnd);
-  elMap.addEventListener('pointercancel', pointerEnd);
+  elMap.addEventListener('pointerup', pointerEnd, { passive: true });
+  elMap.addEventListener('pointercancel', pointerEnd, { passive: true });
 
   elMap.addEventListener('wheel', function (e) {
     e.preventDefault();
@@ -1025,7 +1052,7 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
     elMap.scrollLeft = 0; elMap.scrollTop = 0;
     cam.x -= dx; cam.y -= dy;
     applyCam();
-  });
+  }, { passive: true });
 
   // 點一下（沒有拖）
   function tapMap(target) {
@@ -1117,29 +1144,71 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
     });
   }
 
+  // 清單拆成一塊一塊（說明、每個分類、「我沒把握的」）。重畫時只換內容有變的那幾塊，
+  // 其他塊完全不動，所以每 60 秒更新、或展開收合，都不會整份幾百列重來。
+  var listParts = null;   // 上次畫的：[{ key, html }]
+
+  function listCat(c) {
+    var kids = shownKids(c);
+    var open = kids.length > 0 && isOpen(c);
+    var html = '<section class="lcat"><button type="button" class="lcat-row" data-act="toggle" data-id="' + esc(c.id) +
+      '" aria-expanded="' + open + '">' + CHEV + '<span class="cl">' + esc(c.id) + '</span>' +
+      '<span class="lcat-name">' + hl(c.name) + '</span><span class="ccount">' + c.total + ' 項</span>' + pbar(c) + '</button>';
+    if (open) html += '<ul class="lkids">' + kids.map(listItem).join('') + '</ul>';
+    return html + '</section>';
+  }
+
   function renderList() {
-    var html = '<div class="linner">';
+    var parts = [];
     if (!filtering() && data.intro && data.intro.length) {
-      html += data.intro.map(function (t) { return '<p class="lede">' + esc(t) + '</p>'; }).join('');
+      data.intro.forEach(function (t, i) { parts.push({ key: 'lede' + i, html: '<p class="lede">' + esc(t) + '</p>' }); });
     }
-    shownKids(root).forEach(function (c) {
-      var kids = shownKids(c);
-      var open = kids.length > 0 && isOpen(c);
-      html += '<section class="lcat"><button type="button" class="lcat-row" data-act="toggle" data-id="' + esc(c.id) +
-        '" aria-expanded="' + open + '">' + CHEV + '<span class="cl">' + esc(c.id) + '</span>' +
-        '<span class="lcat-name">' + hl(c.name) + '</span><span class="ccount">' + c.total + ' 項</span>' + pbar(c) + '</button>';
-      if (open) html += '<ul class="lkids">' + kids.map(listItem).join('') + '</ul>';
-      html += '</section>';
-    });
+    shownKids(root).forEach(function (c) { parts.push({ key: 'cat ' + c.id, html: listCat(c) }); });
     if (!filtering()) {
-      html += '<details class="unsure" id="unsure-block"><summary>我沒把握的</summary><div>' + notesHtml(false) + '</div></details>';
+      parts.push({ key: 'unsure', html: '<details class="unsure" id="unsure-block"><summary>我沒把握的</summary><div>' + notesHtml(false) + '</div></details>' });
     }
-    html += '</div>';
 
     var wasOpen = false, old = $('unsure-block');
     if (old) wasOpen = old.open;
-    elList.innerHTML = html;
+
+    var inner = elList.firstElementChild;
+    var same = !!(listParts && inner && listParts.length === parts.length && inner.children.length === parts.length);
+    for (var i = 0; same && i < parts.length; i++) {
+      if (parts[i].key !== listParts[i].key) same = false;
+    }
+    if (same) {
+      for (var j = 0; j < parts.length; j++) {
+        if (parts[j].html !== listParts[j].html) inner.children[j].outerHTML = parts[j].html;
+      }
+    } else {
+      elList.innerHTML = '<div class="linner">' + parts.map(function (p) { return p.html; }).join('') + '</div>';
+    }
+    listParts = parts;
     if (wasOpen && $('unsure-block')) $('unsure-block').open = true;
+  }
+
+  // 清單上展開或收合一項：只加上或拿掉它底下那一段，不重畫整份清單
+  function toggleInList(node) {
+    var holder = elList.querySelector('[data-id="' + node.id + '"]');
+    var box = holder && holder.parentNode;     // 分類是 <section>，其他是 <li>
+    if (!box || !listParts) { renderList(); return; }
+    var kids = shownKids(node);
+    var open = kids.length > 0 && isOpen(node);
+    var btn = node.depth === 1 ? holder : holder.querySelector('.ltog');
+    if (btn) {
+      btn.setAttribute('aria-expanded', String(open));
+      if (node.depth !== 1) btn.setAttribute('aria-label', (open ? '收起' : '展開') + ' ' + node.id + ' 的 ' + kids.length + ' 個子項');
+    }
+    var ul = box.lastElementChild;
+    if (ul && !ul.classList.contains('lkids')) ul = null;
+    if (open && !ul) box.insertAdjacentHTML('beforeend', '<ul class="lkids">' + kids.map(listItem).join('') + '</ul>');
+    else if (!open && ul) box.removeChild(ul);
+    // 這個分類那一塊已經改過了，把「上次畫的樣子」也跟著更新，下次重畫比對時才不會白白再畫一次
+    var cat = node;
+    while (cat.depth > 1) cat = cat.parent;
+    for (var i = 0; i < listParts.length; i++) {
+      if (listParts[i].key === 'cat ' + cat.id) listParts[i].html = listCat(cat);
+    }
   }
 
   // ====================================================================
@@ -1159,7 +1228,7 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
 
   function renderPanel() {
     if (panelMode === 'unsure') {
-      elPanel.innerHTML = '<div class="p-head"><h2>我沒把握的</h2>' + CLOSE + '</div>' + notesHtml(true);
+      setHtml(elPanel, '<div class="p-head"><h2>我沒把握的</h2>' + CLOSE + '</div>' + notesHtml(true));
       return;
     }
     var n = byId[state.sel];
@@ -1193,7 +1262,7 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
         }).join('') + '</ul>';
       }
     }
-    elPanel.innerHTML = html;
+    setHtml(elPanel, html);
   }
 
   function openPanel(mode) {
@@ -1316,7 +1385,7 @@ details.unsure > div { padding: 0 12px 10px; border-top: 1px solid var(--line); 
         applyCam();
         refocus(elNodes, node.id, '.ntog');
       } else {
-        renderList();
+        toggleInList(node);
         refocus(elList, node.id, '[data-act="toggle"]');
       }
     } else if (act === 'open') {
