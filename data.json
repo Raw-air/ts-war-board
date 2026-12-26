@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 43,
   "waiting": 50,
-  "doing": 38,
-  "planning": 85,
+  "doing": 39,
+  "planning": 84,
   "todo": 181,
   "rejected": 5,
   "paused": 26,
@@ -3977,10 +3977,10 @@
        {
         "id": "L-5.3",
         "name": "拿在手上保留深淺",
-        "status": "planning",
+        "status": "doing",
         "note": "規劃中",
         "src": "",
-        "who": "",
+        "who": "優化部",
         "children": []
        },
        {
