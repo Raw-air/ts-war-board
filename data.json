@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 50,
-  "doing": 43,
+  "doing": 44,
   "planning": 80,
-  "todo": 181,
+  "todo": 180,
   "rejected": 5,
   "paused": 26,
   "you": 31
@@ -1238,10 +1238,10 @@
      {
       "id": "D-19",
       "name": "拍圖腳本拍不到手上拿步槍",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒修",
       "src": "",
-      "who": "",
+      "who": "世界部",
       "children": []
      }
     ]
