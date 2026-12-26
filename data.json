@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 68,
+  "doing": 69,
   "planning": 73,
-  "todo": 156,
+  "todo": 155,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -1690,10 +1690,10 @@
      {
       "id": "C-10",
       "name": "倉庫「只收這幾樣」拿掉後變全收",
-      "status": "todo",
+      "status": "doing",
       "note": "已知毛病，還沒修",
       "src": "",
-      "who": "",
+      "who": "生活部",
       "children": []
      },
      {
