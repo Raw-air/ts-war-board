@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:01（臺灣時間）",
+ "updated": "2026-12-26 15:02（臺灣時間）",
  "total": 606,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 58,
-  "doing": 42,
-  "planning": 80,
+  "doing": 41,
+  "planning": 81,
   "todo": 179,
   "rejected": 5,
   "paused": 26,
@@ -1202,8 +1202,8 @@
      {
       "id": "D-15",
       "name": "洞口外有淡綠半透明的多角形",
-      "status": "doing",
-      "note": "還沒修",
+      "status": "planning",
+      "note": "原因查到：應該是平放在斜坡上、埋了一半的背包，曬到太陽變淡綠；跟 D-17 在第一階段一起改",
       "src": "",
       "who": "世界部",
       "children": []
