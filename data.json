@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 94,
-  "doing": 79,
+  "waiting": 95,
+  "doing": 78,
   "planning": 67,
   "todo": 123,
   "rejected": 5,
@@ -5213,10 +5213,10 @@
      {
       "id": "X-6",
       "name": "版本不一樣時告訴玩家去哪拿新版",
-      "status": "doing",
-      "note": "還沒做",
+      "status": "waiting",
+      "note": "會說兩邊各是哪一版、該更新的是誰、去哪裡拿；寫好等編譯",
       "src": "",
-      "who": "介面部",
+      "who": "",
       "children": []
      },
      {
