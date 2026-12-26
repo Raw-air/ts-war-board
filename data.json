@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 21:01（臺灣時間）",
+ "updated": "2026-12-26 21:02（臺灣時間）",
  "total": 625,
  "counts": {
   "done": 143,
   "ready": 36,
   "waiting": 213,
-  "doing": 40,
+  "doing": 41,
   "planning": 47,
-  "todo": 84,
+  "todo": 83,
   "rejected": 3,
   "paused": 28,
   "you": 31
@@ -252,8 +252,8 @@
      {
       "id": "G-9",
       "name": "超音速開飛機跑圖不卡、地圖載得出來",
-      "status": "todo",
-      "note": "還沒做過「兩倍音速飛 200 公里」的驗收",
+      "status": "doing",
+      "note": "查完了，最先來不及的是別人的基地，驗收腳本寫好，等量測工具",
       "src": "第 1、102 則",
       "who": "",
       "children": []
