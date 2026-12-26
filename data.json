@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 16:01（臺灣時間）",
+ "updated": "2026-12-26 16:02（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 68,
-  "doing": 76,
+  "doing": 77,
   "planning": 72,
-  "todo": 145,
+  "todo": 144,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -3113,10 +3113,10 @@
      {
       "id": "S-7",
       "name": "班硬闖後退不夠遠被打光",
-      "status": "todo",
+      "status": "doing",
       "note": "已知毛病，排最後",
       "src": "",
-      "who": "",
+      "who": "戰鬥部",
       "children": []
      },
      {
