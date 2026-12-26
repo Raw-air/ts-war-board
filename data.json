@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 205,
-  "doing": 45,
+  "waiting": 206,
+  "doing": 44,
   "planning": 47,
   "todo": 86,
   "rejected": 3,
@@ -867,7 +867,7 @@
           "id": "W-11.4.2",
           "name": "灌木",
           "status": "doing",
-          "note": "還沒開始",
+          "note": "排在樹種後面，同一個人接著畫兩種灌木",
           "src": "",
           "who": "世界部",
           "children": []
@@ -3913,8 +3913,8 @@
      {
       "id": "L-1",
       "name": "光影要有戰地感（對比、霧塵、爆炸和槍口照亮周圍、夜裡火光）",
-      "status": "doing",
-      "note": "第二輪拍完：試的三種火光都不採用；接著改地上的火照亮周圍和白天的煙塵",
+      "status": "waiting",
+      "note": "寫好了，也併進第七包，等編好測試和拍圖",
       "src": "第 165 則",
       "who": "",
       "children": [
