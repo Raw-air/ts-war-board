@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 16:28（臺灣時間）",
+ "updated": "2026-12-26 16:29（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 41,
   "waiting": 90,
-  "doing": 77,
+  "doing": 79,
   "planning": 67,
-  "todo": 129,
+  "todo": 127,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -3379,10 +3379,10 @@
        {
         "id": "V-6.2",
         "name": "戰機手感：有重量、轉彎要傾斜、不要太靈敏",
-        "status": "todo",
+        "status": "doing",
         "note": "另外排",
         "src": "第 117、160 則",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        }
       ]
@@ -5213,10 +5213,10 @@
      {
       "id": "X-6",
       "name": "版本不一樣時告訴玩家去哪拿新版",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒做",
       "src": "",
-      "who": "",
+      "who": "介面部",
       "children": []
      },
      {
