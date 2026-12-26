@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 20:58（臺灣時間）",
+ "updated": "2026-12-26 20:59（臺灣時間）",
  "total": 625,
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 210,
-  "doing": 41,
+  "waiting": 211,
+  "doing": 40,
   "planning": 47,
   "todo": 86,
   "rejected": 3,
@@ -5313,10 +5313,10 @@
      {
       "id": "X-4",
       "name": "一千人擠同一戰場會斷線",
-      "status": "doing",
-      "note": "開工了",
+      "status": "waiting",
+      "note": "一千人擠在一起會斷線的原因找到也修了，等編好跑一千人",
       "src": "",
-      "who": "優化部",
+      "who": "",
       "children": []
      },
      {
