@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 90,
-  "doing": 83,
+  "waiting": 91,
+  "doing": 82,
   "planning": 67,
   "todo": 123,
   "rejected": 5,
@@ -545,10 +545,10 @@
        {
         "id": "N-10.4",
         "name": "V 鍵跟「對士兵下命令」撞鍵",
-        "status": "doing",
-        "note": "已裁定飛行中才當加速，還沒處理",
+        "status": "waiting",
+        "note": "飛行中只當加速，沒在飛才是下命令；寫好等編譯",
         "src": "",
-        "who": "介面部",
+        "who": "",
         "children": []
        },
        {
