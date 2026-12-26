@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 41,
   "waiting": 126,
-  "doing": 62,
-  "planning": 60,
+  "doing": 63,
+  "planning": 59,
   "todo": 115,
   "rejected": 5,
   "paused": 30,
@@ -1421,10 +1421,10 @@
        {
         "id": "C-2.3",
         "name": "車床、油壓機這類工具機獨立擺著就能用",
-        "status": "planning",
+        "status": "doing",
         "note": "規劃中",
         "src": "第 180、181 則",
-        "who": "",
+        "who": "生活部",
         "children": []
        },
        {
