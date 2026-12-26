@@ -6,11 +6,11 @@
   "done": 143,
   "ready": 43,
   "waiting": 59,
-  "doing": 41,
+  "doing": 40,
   "planning": 77,
   "todo": 180,
   "rejected": 5,
-  "paused": 29,
+  "paused": 30,
   "you": 31
  },
  "statuses": [
@@ -3812,8 +3812,8 @@
        {
         "id": "L-1.4",
         "name": "火光反彈到暗處",
-        "status": "doing",
-        "note": "跟光影一起，要不要各自決定",
+        "status": "paused",
+        "note": "試了兩輪，黑煙變灰、暗處變濁，比原本差，不做了",
         "src": "",
         "who": "",
         "children": []
