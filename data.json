@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:40（臺灣時間）",
+ "updated": "2026-12-26 17:42（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 135,
+  "waiting": 136,
   "doing": 67,
-  "planning": 53,
+  "planning": 52,
   "todo": 108,
   "rejected": 5,
   "paused": 30,
@@ -1798,8 +1798,8 @@
          {
           "id": "M-3.1.1",
           "name": "中距離大零件會動",
-          "status": "planning",
-          "note": "規劃中",
+          "status": "waiting",
+          "note": "寫好、挑過錯，等第七包編",
           "src": "",
           "who": "",
           "children": []
@@ -4430,7 +4430,7 @@
         "id": "O-1.2",
         "name": "剩下還是合成的聲音換成錄音",
         "status": "planning",
-        "note": "還是合成的：四種警報、防空警報、飛彈、核爆、耳鳴、座艙警告、輻射計、音爆，還有手錶新加的震動和嗶聲",
+        "note": "錄音找到了 14 種，等他點頭下載",
         "src": "第 164 則",
         "who": "",
         "children": []
