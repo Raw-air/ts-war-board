@@ -1,16 +1,16 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 19:08（臺灣時間）",
+ "updated": "2026-12-26 19:10（臺灣時間）",
  "total": 618,
  "counts": {
   "done": 143,
   "ready": 32,
   "waiting": 197,
   "doing": 48,
-  "planning": 48,
+  "planning": 49,
   "todo": 88,
   "rejected": 2,
-  "paused": 29,
+  "paused": 28,
   "you": 31
  },
  "statuses": [
@@ -1439,8 +1439,8 @@
        {
         "id": "C-2.5",
         "name": "第 1a 批：車床、油壓機",
-        "status": "paused",
-        "note": "他覺得車床面數太高，正在做幾種面數和風格給他挑；選好以後再接進遊戲",
+        "status": "planning",
+        "note": "車床選好了：3,442 面那版；等世界部交出來就接進遊戲。油壓機等風格選好再換",
         "src": "第 180、181 則",
         "who": "",
         "children": []
