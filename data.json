@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 32,
   "waiting": 197,
-  "doing": 47,
-  "planning": 49,
+  "doing": 48,
+  "planning": 48,
   "todo": 88,
   "rejected": 2,
   "paused": 29,
@@ -3746,10 +3746,10 @@
        {
         "id": "R-4.4",
         "name": "瞄準以自動為主（地圖點目標、雷達鎖定）",
-        "status": "planning",
+        "status": "doing",
         "note": "寫進計畫",
         "src": "第 145 則",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        },
        {
