@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 121,
-  "doing": 64,
+  "waiting": 122,
+  "doing": 63,
   "planning": 62,
   "todo": 116,
   "rejected": 5,
@@ -1164,10 +1164,10 @@
        {
         "id": "D-10.2",
         "name": "布口罩、面罩自動戴",
-        "status": "doing",
-        "note": "統籌定了，還沒做",
+        "status": "waiting",
+        "note": "程式寫好推上去了，還沒編譯。野麻做麻布、麻布做布口罩，粉塵裡自動戴、離開自動收",
         "src": "第 140 則",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        }
       ]
