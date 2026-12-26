@@ -4,8 +4,8 @@
  "total": 618,
  "counts": {
   "done": 143,
-  "ready": 34,
-  "waiting": 200,
+  "ready": 35,
+  "waiting": 199,
   "doing": 45,
   "planning": 48,
   "todo": 86,
@@ -4805,8 +4805,8 @@
        {
         "id": "U-1.5",
         "name": "羅盤、座標、時間收進手錶",
-        "status": "waiting",
-        "note": "寫好了等編譯：走路時畫面上不再有羅盤、座標、海拔、時間，都在手錶的方向頁",
+        "status": "ready",
+        "note": "在第六包真的遊戲裡拍過：羅盤、座標、時間都在手錶的方向頁。自動測試還沒跑",
         "src": "",
         "who": "",
         "children": []
