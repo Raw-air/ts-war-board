@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
  "updated": "2026-12-26 15:01（臺灣時間）",
- "total": 605,
+ "total": 606,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 58,
   "doing": 42,
   "planning": 80,
-  "todo": 178,
+  "todo": 179,
   "rejected": 5,
   "paused": 26,
   "you": 30
@@ -2725,6 +2725,15 @@
         "name": "被開除的人看到的等待時間寫錯",
         "status": "waiting",
         "note": "以前寫一天，其實是 3 小時；改成照真的時間寫，還沒編過",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "K-7.4",
+        "name": "公告期間，元首可以先免職新官員再開除他",
+        "status": "todo",
+        "note": "只影響入籍不到 42 小時的官員，老國民不受影響；統籌決定先不補，記著",
         "src": "",
         "who": "",
         "children": []
