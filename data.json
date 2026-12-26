@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 36,
   "waiting": 199,
-  "doing": 45,
+  "doing": 46,
   "planning": 48,
-  "todo": 87,
+  "todo": 86,
   "rejected": 3,
   "paused": 28,
   "you": 31
@@ -3782,10 +3782,10 @@
        {
         "id": "R-4.7",
         "name": "噴嘴和控制面在遊戲裡擺動",
-        "status": "todo",
+        "status": "doing",
         "note": "等發射那條線",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        },
        {
