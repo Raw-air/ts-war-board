@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 16:18（臺灣時間）",
+ "updated": "2026-12-26 16:20（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 42,
   "waiting": 84,
-  "doing": 75,
+  "doing": 76,
   "planning": 67,
-  "todo": 136,
+  "todo": 135,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -2823,10 +2823,10 @@
          {
           "id": "F-1.1.1",
           "name": "配件的裝、拆、存檔、別人看得到",
-          "status": "todo",
+          "status": "doing",
           "note": "還沒做",
           "src": "",
-          "who": "",
+          "who": "戰鬥部",
           "children": []
          }
         ]
@@ -5618,7 +5618,7 @@
         "id": "Y-2.2",
         "name": "給他看的樣品圖要用遊戲真的光拍",
         "status": "doing",
-        "note": "拍法在試",
+        "note": "樣品圖打光壞了，正在找原因重拍",
         "src": "",
         "who": "",
         "children": []
