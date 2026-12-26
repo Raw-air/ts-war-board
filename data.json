@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 81,
-  "doing": 74,
+  "waiting": 82,
+  "doing": 73,
   "planning": 70,
   "todo": 137,
   "rejected": 5,
@@ -1202,10 +1202,10 @@
      {
       "id": "D-15",
       "name": "洞口外有淡綠半透明的多角形",
-      "status": "doing",
-      "note": "原因查到：應該是平放在斜坡上、埋了一半的背包，曬到太陽變淡綠；跟 D-17 在第一階段一起改",
+      "status": "waiting",
+      "note": "背包改成順著斜坡放，不再一半埋進土裡；原因是推論的，要等編譯後拍圖才能確定",
       "src": "",
-      "who": "世界部",
+      "who": "",
       "children": []
      },
      {
