@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 195,
-  "doing": 49,
+  "waiting": 196,
+  "doing": 48,
   "planning": 49,
   "todo": 88,
   "rejected": 2,
@@ -5229,10 +5229,10 @@
        {
         "id": "X-3.1",
         "name": "同一個人連兩次",
-        "status": "doing",
-        "note": "開工了",
+        "status": "waiting",
+        "note": "寫好等編",
         "src": "",
-        "who": "優化部",
+        "who": "",
         "children": []
        },
        {
