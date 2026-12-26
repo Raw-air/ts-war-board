@@ -5,9 +5,9 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 110,
+  "waiting": 111,
   "doing": 68,
-  "planning": 66,
+  "planning": 65,
   "todo": 119,
   "rejected": 5,
   "paused": 30,
@@ -4318,8 +4318,8 @@
        {
         "id": "A-2.4",
         "name": "岸邊碎浪",
-        "status": "planning",
-        "note": "規劃中；分法等計畫寫完再定",
+        "status": "waiting",
+        "note": "程式寫完，挑錯中，等編譯",
         "src": "",
         "who": "",
         "children": []
