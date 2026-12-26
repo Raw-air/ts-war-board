@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 186,
-  "doing": 57,
+  "waiting": 187,
+  "doing": 56,
   "planning": 49,
   "todo": 89,
   "rejected": 2,
@@ -4953,10 +4953,10 @@
        {
         "id": "U-10.1",
         "name": "選單拖視窗會停住",
-        "status": "doing",
-        "note": "必修，還沒修",
+        "status": "waiting",
+        "note": "寫好、複查過，等第七包編",
         "src": "",
-        "who": "優化部",
+        "who": "",
         "children": []
        },
        {
