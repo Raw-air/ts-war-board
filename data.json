@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 16:43（臺灣時間）",
+ "updated": "2026-12-26 16:46（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 104,
-  "doing": 69,
+  "waiting": 105,
+  "doing": 68,
   "planning": 68,
   "todo": 122,
   "rejected": 5,
@@ -3379,10 +3379,10 @@
        {
         "id": "V-6.2",
         "name": "戰機手感：有重量、轉彎要傾斜、不要太靈敏",
-        "status": "doing",
-        "note": "另外排",
+        "status": "waiting",
+        "note": "手感寫好等編譯：有重量、要傾斜才轉得動、放手慢慢擺平",
         "src": "第 117、160 則",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        }
       ]
