@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 84,
-  "doing": 76,
+  "waiting": 85,
+  "doing": 75,
   "planning": 67,
   "todo": 135,
   "rejected": 5,
@@ -3444,10 +3444,10 @@
        {
         "id": "V-8.1",
         "name": "飛機位置的一個漏洞",
-        "status": "doing",
-        "note": "已知毛病，進正式版前必修；搶先版也有這個毛病",
+        "status": "waiting",
+        "note": "修好了，看不到飛機的人不再收到它發射的那一閃；還沒編、測試還沒跑，等第七包一起驗",
         "src": "",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        },
        {
