@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 21:00（臺灣時間）",
+ "updated": "2026-12-26 21:01（臺灣時間）",
  "total": 625,
  "counts": {
   "done": 143,
   "ready": 36,
   "waiting": 213,
-  "doing": 39,
+  "doing": 40,
   "planning": 47,
-  "todo": 85,
+  "todo": 84,
   "rejected": 3,
   "paused": 28,
   "you": 31
@@ -5394,8 +5394,8 @@
        {
         "id": "Q-2.3",
         "name": "核爆後處理器那一半",
-        "status": "todo",
-        "note": "還沒人動；頭 8 秒最久的一格要 71～86 毫秒",
+        "status": "doing",
+        "note": "查出多半是背景工作把處理器佔滿，要先量過才改，量測工具在補",
         "src": "",
         "who": "",
         "children": []
