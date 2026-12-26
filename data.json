@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:42（臺灣時間）",
+ "updated": "2026-12-26 17:44（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 137,
+  "waiting": 138,
   "doing": 67,
-  "planning": 51,
+  "planning": 50,
   "todo": 108,
   "rejected": 5,
   "paused": 30,
@@ -1816,8 +1816,8 @@
          {
           "id": "M-3.1.3",
           "name": "停機慢慢停",
-          "status": "planning",
-          "note": "規劃中",
+          "status": "waiting",
+          "note": "寫好、挑過錯，等第七包編",
           "src": "",
           "who": "",
           "children": []
@@ -4505,7 +4505,7 @@
       "id": "O-3",
       "name": "音爆（超音速戰機）的聲音",
       "status": "planning",
-      "note": "他說過方向對，後來又說不要合成的；要找真錄音剪兩版給他比，跟警報那批一起做，還沒有東西給他聽",
+      "note": "錄音找到了 1 種，等他點頭下載",
       "src": "第 62 則",
       "who": "",
       "children": []
