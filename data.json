@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 181,
-  "doing": 52,
+  "waiting": 182,
+  "doing": 51,
   "planning": 49,
   "todo": 94,
   "rejected": 3,
@@ -3304,10 +3304,10 @@
        {
         "id": "V-1.6",
         "name": "停著的車不知道地面變了，會浮著或埋住",
-        "status": "doing",
-        "note": "讀程式看到的，還沒重現；旁邊被炸或整平時會發生",
+        "status": "waiting",
+        "note": "停著的車腳下被挖空、炸出坑或墊高，會跟著掉下去、升上來；寫好了，測試也寫了，還沒編過、沒試玩",
         "src": "",
-        "who": "生活部",
+        "who": "",
         "children": []
        }
       ]
