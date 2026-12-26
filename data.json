@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 182,
-  "doing": 51,
+  "waiting": 183,
+  "doing": 50,
   "planning": 49,
   "todo": 94,
   "rejected": 3,
@@ -3268,10 +3268,10 @@
        {
         "id": "V-1.2",
         "name": "車的喇叭、拖車鉤、絞盤",
-        "status": "doing",
-        "note": "拖車和絞盤寫好了，還沒進遊戲；喇叭還沒有，這三樣的聲音也還沒接",
+        "status": "waiting",
+        "note": "駕駛按 J 按喇叭，船是汽笛，附近的人都聽得到；掛上和解開拖車鉤、絞盤也有聲音；寫好了，測試也寫了，還沒編過、沒試玩",
         "src": "",
-        "who": "生活部",
+        "who": "",
         "children": []
        },
        {
