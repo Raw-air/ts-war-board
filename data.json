@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 32,
   "waiting": 184,
-  "doing": 52,
+  "doing": 53,
   "planning": 49,
-  "todo": 91,
+  "todo": 90,
   "rejected": 3,
   "paused": 29,
   "you": 31
@@ -1358,10 +1358,10 @@
      {
       "id": "H-7",
       "name": "礦工四個技術接上",
-      "status": "todo",
+      "status": "doing",
       "note": "等職業進遊戲",
       "src": "",
-      "who": "",
+      "who": "生活部",
       "children": []
      },
      {
