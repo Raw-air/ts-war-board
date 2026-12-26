@@ -5,11 +5,11 @@
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 223,
+  "waiting": 224,
   "doing": 41,
   "planning": 48,
   "todo": 79,
-  "rejected": 3,
+  "rejected": 2,
   "paused": 26,
   "you": 31
  },
@@ -2047,8 +2047,8 @@
        {
         "id": "E-4.3",
         "name": "畫面要像遊戲本來的樣子（不要太鮮豔也不要太黑）、棒子不畫記號",
-        "status": "rejected",
-        "note": "他看了示意圖說不好看，退回重做：跟他點頭的立體圖差太多。正在重畫，畫好先給他看",
+        "status": "doing",
+        "note": "照概念圖重做好了，拼起來幾乎一樣；再補一顆往下看的按鈕就放進第八包，還沒編過",
         "src": "第 107、110 則",
         "who": "介面部",
         "children": []
@@ -3902,8 +3902,8 @@
      {
       "id": "R-7",
       "name": "發射時火和煙互相穿過、前後不一",
-      "status": "doing",
-      "note": "照 A 做，正在接進來",
+      "status": "waiting",
+      "note": "火和煙前後一致寫好、挑過錯，還沒看圖",
       "src": "第 153 則",
       "who": "",
       "children": [
