@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 107,
+  "waiting": 108,
   "doing": 66,
   "planning": 68,
-  "todo": 122,
+  "todo": 121,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -3407,8 +3407,8 @@
        {
         "id": "V-7.2",
         "name": "起飛前提示",
-        "status": "todo",
-        "note": "還沒做",
+        "status": "waiting",
+        "note": "提示寫好等編譯：前面有彈坑、地太軟、地太斜",
         "src": "",
         "who": "",
         "children": []
