@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 16:16（臺灣時間）",
+ "updated": "2026-12-26 16:17（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 84,
+  "waiting": 85,
   "doing": 71,
-  "planning": 70,
+  "planning": 69,
   "todo": 137,
   "rejected": 5,
   "paused": 30,
@@ -1957,10 +1957,10 @@
      {
       "id": "E-4",
       "name": "反應爐視窗（從上往下看爐心）",
-      "status": "planning",
+      "status": "doing",
       "note": "四張圖定案，程式還沒寫",
       "src": "第 96、100、120、129 則",
-      "who": "",
+      "who": "介面部",
       "children": [
        {
         "id": "E-4.1",
@@ -3203,10 +3203,10 @@
        {
         "id": "S-13.1",
         "name": "地面變了沒通知士兵（下陷、晚一點才挖的核爆坑）",
-        "status": "doing",
-        "note": "讀程式看到的，還沒重現；士兵用的掩體和高度會是舊的",
+        "status": "waiting",
+        "note": "地面一變士兵就知道，半秒收一次；寫好了，等編譯",
         "src": "",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        },
        {
