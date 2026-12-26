@@ -7,8 +7,8 @@
   "ready": 41,
   "waiting": 115,
   "doing": 68,
-  "planning": 63,
-  "todo": 117,
+  "planning": 64,
+  "todo": 116,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -3379,8 +3379,8 @@
        {
         "id": "V-6.1",
         "name": "戰鬥機可以簡單取得，也可以手工打造",
-        "status": "todo",
-        "note": "還沒開始",
+        "status": "planning",
+        "note": "兩條路的計畫寫好了，程式還沒寫；要等生活部的車那條線",
         "src": "第 3 則",
         "who": "",
         "children": []
