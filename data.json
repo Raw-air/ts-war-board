@@ -1,11 +1,11 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 18:25（臺灣時間）",
+ "updated": "2026-12-26 18:26（臺灣時間）",
  "total": 614,
  "counts": {
   "done": 143,
-  "ready": 36,
-  "waiting": 164,
+  "ready": 35,
+  "waiting": 165,
   "doing": 58,
   "planning": 49,
   "todo": 99,
@@ -5404,8 +5404,8 @@
        {
         "id": "Q-4.5",
         "name": "精細度倍率開關",
-        "status": "ready",
-        "note": "做好了；要跟新煙的「影子裡的煙一次塗」一起進，不然閃電會頓",
+        "status": "waiting",
+        "note": "寫好、挑過錯，等第七包編",
         "src": "",
         "who": "",
         "children": []
