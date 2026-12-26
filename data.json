@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 141,
+  "waiting": 142,
   "doing": 66,
   "planning": 48,
-  "todo": 108,
+  "todo": 107,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -1412,10 +1412,10 @@
        {
         "id": "C-2.2",
         "name": "大台機器先做好零件，擺的時候自動扣",
-        "status": "doing",
-        "note": "規劃中",
+        "status": "waiting",
+        "note": "大機器先做零件的規則寫好了：擺整台時從包包和附近的箱子一次扣齊，缺什麼卡片會列出來，也能排進會做的機器；還沒編譯和測試，真的機器還沒換",
         "src": "第 180 則",
-        "who": "生活部",
+        "who": "",
         "children": []
        },
        {
@@ -1836,10 +1836,10 @@
        {
         "id": "M-3.3",
         "name": "窯口冒煙",
-        "status": "todo",
+        "status": "doing",
         "note": "冒煙口的標記寫好了，畫煙那段還沒寫",
         "src": "",
-        "who": "",
+        "who": "生活部",
         "children": []
        }
       ]
