@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 193,
-  "doing": 51,
+  "waiting": 194,
+  "doing": 50,
   "planning": 49,
   "todo": 88,
   "rejected": 2,
@@ -4104,10 +4104,10 @@
        {
         "id": "L-5.2",
         "name": "圓角照東西大小",
-        "status": "doing",
-        "note": "正在寫",
+        "status": "waiting",
+        "note": "寫好，等戰鬥部的新槍一起拍",
         "src": "",
-        "who": "優化部",
+        "who": "",
         "children": []
        },
        {
