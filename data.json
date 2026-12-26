@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:27（臺灣時間）",
+ "updated": "2026-12-26 17:29（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 131,
+  "waiting": 132,
   "doing": 63,
   "planning": 56,
-  "todo": 113,
+  "todo": 112,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -222,8 +222,8 @@
        {
         "id": "G-7.1",
         "name": "發射視窗（現在玩家選不了目標、發射不了）",
-        "status": "todo",
-        "note": "畫這一頁的程式只在發射那條線，沒進搶先版（見 R-3）",
+        "status": "waiting",
+        "note": "發射視窗、選目標、兩把鑰匙都寫好，在第七包裡（發射那條線），還沒編過",
         "src": "",
         "who": "",
         "children": []
