@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 86,
+  "waiting": 87,
   "doing": 75,
   "planning": 67,
-  "todo": 134,
+  "todo": 133,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -3628,8 +3628,8 @@
        {
         "id": "R-3.2",
         "name": "發射還沒做的驗證（三組規則測試、舊世界長飛彈、換人複查、真顯示卡和兩台連線）",
-        "status": "todo",
-        "note": "還沒做",
+        "status": "waiting",
+        "note": "三組規則和舊世界長飛彈的測試寫好了還沒跑；換人複查、真顯示卡、兩台連線還沒做",
         "src": "",
         "who": "",
         "children": []
