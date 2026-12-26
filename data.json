@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 145,
-  "doing": 63,
+  "waiting": 146,
+  "doing": 62,
   "planning": 48,
   "todo": 107,
   "rejected": 5,
@@ -775,10 +775,10 @@
        {
         "id": "W-8.6",
         "name": "大彈坑用手填平，跑道修得回來",
-        "status": "doing",
-        "note": "戰鬥部 V-7.1 要的，做法定了：用現成的填石頭動作，跟補土台一起寫，還沒寫",
+        "status": "waiting",
+        "note": "大彈坑可以拿石頭用手填平，填完鋪得上跑道板；程式和測試寫好了，還沒編過",
         "src": "",
-        "who": "世界部",
+        "who": "",
         "children": []
        }
       ]
