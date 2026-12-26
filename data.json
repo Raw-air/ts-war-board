@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 42,
   "waiting": 86,
-  "doing": 72,
-  "planning": 68,
+  "doing": 73,
+  "planning": 67,
   "todo": 136,
   "rejected": 5,
   "paused": 30,
@@ -1983,10 +1983,10 @@
        {
         "id": "E-4.3",
         "name": "畫面要像遊戲本來的樣子（不要太鮮豔也不要太黑）、棒子不畫記號",
-        "status": "planning",
+        "status": "doing",
         "note": "圖定案",
         "src": "第 107、110 則",
-        "who": "",
+        "who": "介面部",
         "children": []
        }
       ]
