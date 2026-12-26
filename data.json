@@ -4,8 +4,8 @@
  "total": 618,
  "counts": {
   "done": 143,
-  "ready": 32,
-  "waiting": 202,
+  "ready": 33,
+  "waiting": 201,
   "doing": 45,
   "planning": 48,
   "todo": 86,
@@ -4761,8 +4761,8 @@
      {
       "id": "U-1",
       "name": "生命體徵抬手看手錶（像智慧手錶，五頁）",
-      "status": "waiting",
-      "note": "程式編好了，只差最後連結；電腦太忙沒連完，等下一輪拍圖和測試",
+      "status": "ready",
+      "note": "在第六包真的遊戲裡拍過：抬手看錶、身體頁、方向頁都對。自動測試還沒跑",
       "src": "第 46、50、169、171 則",
       "who": "",
       "children": [
