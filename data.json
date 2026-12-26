@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 70,
+  "doing": 71,
   "planning": 73,
-  "todo": 154,
+  "todo": 153,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -4677,10 +4677,10 @@
        {
         "id": "O-10.2",
         "name": "遊戲送出打開包包、包紮、吃、喝、劃火柴的事件",
-        "status": "todo",
+        "status": "doing",
         "note": "聲音錄好了，要有這些事件才接得上；還有哪一台機器過熱",
         "src": "",
-        "who": "",
+        "who": "生活部",
         "children": []
        }
       ]
