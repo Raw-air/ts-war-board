@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 16:50（臺灣時間）",
+ "updated": "2026-12-26 16:51（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 41,
   "waiting": 109,
-  "doing": 67,
-  "planning": 68,
+  "doing": 68,
+  "planning": 67,
   "todo": 119,
   "rejected": 5,
   "paused": 30,
@@ -2537,10 +2537,10 @@
        {
         "id": "P-5.1",
         "name": "繃帶不用木頭做（改用野麻布）",
-        "status": "planning",
+        "status": "doing",
         "note": "寫進計畫",
         "src": "第 140 則",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        },
        {
