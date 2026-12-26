@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
  "updated": "2026-12-26 15:24（臺灣時間）",
- "total": 611,
+ "total": 612,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 60,
   "doing": 41,
   "planning": 77,
-  "todo": 182,
+  "todo": 183,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -2361,6 +2361,15 @@
        {
         "id": "B-11.5",
         "name": "工具和武器類的物品照新樣子重畫",
+        "status": "todo",
+        "note": "還沒開始",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "B-11.6",
+        "name": "機械零件類的物品照新樣子重畫",
         "status": "todo",
         "note": "還沒開始",
         "src": "",
