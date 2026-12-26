@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:44（臺灣時間）",
+ "updated": "2026-12-26 17:47（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
   "waiting": 138,
-  "doing": 67,
-  "planning": 50,
+  "doing": 68,
+  "planning": 49,
   "todo": 108,
   "rejected": 5,
   "paused": 30,
@@ -2630,10 +2630,10 @@
        {
         "id": "K-1.1",
         "name": "拿著建國書到平常的爐子前鑄國璽",
-        "status": "planning",
+        "status": "doing",
         "note": "圖他說可以，遊戲裡還是舊視窗",
         "src": "第 54 則",
-        "who": "",
+        "who": "介面部",
         "children": []
        },
        {
