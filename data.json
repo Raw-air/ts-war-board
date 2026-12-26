@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 76,
+  "waiting": 77,
   "doing": 78,
   "planning": 70,
-  "todo": 138,
+  "todo": 137,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -4649,8 +4649,8 @@
        {
         "id": "O-9.6",
         "name": "噴火、水砲、雷射、微波的聲音",
-        "status": "todo",
-        "note": "還沒開始（從 F-6 移過來）",
+        "status": "waiting",
+        "note": "噴火、水砲、噴霧、雷射、微波都接好了，先借用機器的錄音；等編譯",
         "src": "",
         "who": "",
         "children": []
