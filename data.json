@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 14:57（臺灣時間）",
+ "updated": "2026-12-26 14:58（臺灣時間）",
  "total": 602,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 49,
-  "doing": 47,
+  "doing": 48,
   "planning": 79,
-  "todo": 179,
+  "todo": 178,
   "rejected": 5,
   "paused": 26,
   "you": 31
@@ -1202,10 +1202,10 @@
      {
       "id": "D-15",
       "name": "洞口外有淡綠半透明的多角形",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒修",
       "src": "",
-      "who": "",
+      "who": "世界部",
       "children": []
      },
      {
@@ -2319,7 +2319,7 @@
         "status": "doing",
         "note": "製作中",
         "src": "",
-        "who": "",
+        "who": "世界部",
         "children": []
        },
        {
