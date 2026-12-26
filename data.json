@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 77,
+  "doing": 78,
   "planning": 72,
-  "todo": 148,
+  "todo": 147,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -5471,10 +5471,10 @@
      {
       "id": "Q-9",
       "name": "壓力測試：一千假玩家＋士兵＋核爆＋坍塌",
-      "status": "todo",
+      "status": "doing",
       "note": "等那幾塊進正式版才做",
       "src": "第 101、102 則",
-      "who": "",
+      "who": "優化部",
       "children": []
      },
      {
