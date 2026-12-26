@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 130,
-  "doing": 64,
+  "waiting": 131,
+  "doing": 63,
   "planning": 56,
   "todo": 113,
   "rejected": 5,
@@ -3609,10 +3609,10 @@
        {
         "id": "R-2.6",
         "name": "發射車支腳螺絲可能浮空、車窗和通風口重疊",
-        "status": "doing",
-        "note": "要拍圖確認",
+        "status": "waiting",
+        "note": "兩個疑點都是真的，修好了，測試寫好還沒跑，等編譯和拍圖",
         "src": "",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        }
       ]
