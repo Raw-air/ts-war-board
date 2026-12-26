@@ -4,8 +4,8 @@
  "total": 618,
  "counts": {
   "done": 143,
-  "ready": 34,
-  "waiting": 199,
+  "ready": 35,
+  "waiting": 198,
   "doing": 46,
   "planning": 48,
   "todo": 86,
@@ -4881,8 +4881,8 @@
      {
       "id": "U-5",
       "name": "走路時有目標才出現箭頭",
-      "status": "waiting",
-      "note": "寫好了等編譯：走路時有目標才出現一個箭頭，常駐的羅盤收掉了",
+      "status": "ready",
+      "note": "在第六包真的遊戲裡拍過：有目標才出現箭頭。自動測試還沒跑",
       "src": "第 60 則",
       "who": "",
       "children": [
