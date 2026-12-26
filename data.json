@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 190,
-  "doing": 54,
+  "waiting": 191,
+  "doing": 53,
   "planning": 49,
   "todo": 88,
   "rejected": 2,
@@ -4989,10 +4989,10 @@
        {
         "id": "U-10.5",
         "name": "打仗那段沒有火",
-        "status": "doing",
-        "note": "必修，還沒修",
+        "status": "waiting",
+        "note": "寫好、複查過，等第七包編",
         "src": "",
-        "who": "優化部",
+        "who": "",
         "children": []
        },
        {
