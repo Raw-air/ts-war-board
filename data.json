@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 132,
-  "doing": 63,
+  "doing": 64,
   "planning": 56,
-  "todo": 112,
+  "todo": 111,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -3489,10 +3489,10 @@
        {
         "id": "V-8.5",
         "name": "颱風裡紅外線飛彈的算法跟畫面不合；機器人士兵不看雲",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒修",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        }
       ]
