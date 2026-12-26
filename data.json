@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:42（臺灣時間）",
+ "updated": "2026-12-26 15:45（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 61,
-  "doing": 50,
+  "doing": 51,
   "planning": 75,
-  "todo": 175,
+  "todo": 174,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -3212,10 +3212,10 @@
        {
         "id": "S-13.2",
         "name": "一條舊的紅測試：一個班守到最後、不肯後退",
-        "status": "todo",
+        "status": "doing",
         "note": "搶先版本來就紅，還沒查原因；可能跟撤退（S-7）有關，這是猜的",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        }
       ]
