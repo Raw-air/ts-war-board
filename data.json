@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 85,
-  "doing": 71,
+  "waiting": 86,
+  "doing": 70,
   "planning": 69,
   "todo": 137,
   "rejected": 5,
@@ -3148,10 +3148,10 @@
        {
         "id": "S-8.3",
         "name": "戰線和存檔的測試補丁",
-        "status": "doing",
-        "note": "還沒重寫",
+        "status": "waiting",
+        "note": "照現在的程式重寫了戰線和存檔的測試；等編譯",
         "src": "",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        }
       ]
