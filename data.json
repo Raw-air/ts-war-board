@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 41,
   "waiting": 112,
-  "doing": 68,
-  "planning": 64,
+  "doing": 69,
+  "planning": 63,
   "todo": 119,
   "rejected": 5,
   "paused": 30,
@@ -2852,10 +2852,10 @@
        {
         "id": "F-1.4",
         "name": "換配件的特寫畫面、檢視和切模式的鍵",
-        "status": "planning",
+        "status": "doing",
         "note": "要先畫圖問他",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        },
        {
