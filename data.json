@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:55（臺灣時間）",
+ "updated": "2026-12-26 17:56（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 149,
-  "doing": 61,
+  "waiting": 150,
+  "doing": 60,
   "planning": 48,
   "todo": 105,
   "rejected": 5,
@@ -4585,10 +4585,10 @@
        {
         "id": "O-8.3",
         "name": "雲裡的飛機",
-        "status": "doing",
-        "note": "開始寫",
+        "status": "waiting",
+        "note": "伺服器送的那半寫好了，還沒編、還沒跑",
         "src": "",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        },
        {
