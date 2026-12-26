@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 72,
+  "doing": 73,
   "planning": 73,
-  "todo": 152,
+  "todo": 151,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -5175,10 +5175,10 @@
        {
         "id": "X-3.1",
         "name": "同一個人連兩次",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒重現過",
         "src": "",
-        "who": "",
+        "who": "優化部",
         "children": []
        },
        {
