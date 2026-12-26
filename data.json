@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 41,
   "waiting": 115,
-  "doing": 69,
-  "planning": 62,
+  "doing": 68,
+  "planning": 63,
   "todo": 117,
   "rejected": 5,
   "paused": 30,
@@ -3666,8 +3666,8 @@
      {
       "id": "R-4",
       "name": "玩家自己拼飛彈：三層造法（現成的／換彈頭和長度／自己排分級）",
-      "status": "doing",
-      "note": "只有計畫",
+      "status": "planning",
+      "note": "計畫寫好了，分六批，程式還沒寫；第一批是圖紙頁換彈頭和長度",
       "src": "第 125、145 則",
       "who": "戰鬥部",
       "children": [
