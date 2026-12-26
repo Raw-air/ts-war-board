@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 49,
-  "doing": 46,
+  "doing": 47,
   "planning": 79,
-  "todo": 180,
+  "todo": 179,
   "rejected": 5,
   "paused": 26,
   "you": 31
@@ -1193,10 +1193,10 @@
      {
       "id": "D-14",
       "name": "從洞裡往外看，洞頂有橫條紋",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒修",
       "src": "",
-      "who": "",
+      "who": "世界部",
       "children": []
      },
      {
