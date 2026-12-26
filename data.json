@@ -1,17 +1,17 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:14（臺灣時間）",
+ "updated": "2026-12-26 15:15（臺灣時間）",
  "total": 608,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 59,
-  "doing": 44,
+  "doing": 42,
   "planning": 77,
   "todo": 180,
   "rejected": 5,
-  "paused": 27,
-  "you": 30
+  "paused": 28,
+  "you": 31
  },
  "statuses": [
   {
@@ -2325,8 +2325,8 @@
        {
         "id": "B-11.1",
         "name": "五種樣品（含放在輪盤上的樣子）",
-        "status": "doing",
-        "note": "製作中",
+        "status": "you",
+        "note": "第二輪五個樣品好了：乾淨畫法、細節用形狀做，新舊對照、放進包包、放在輪盤上三張圖傳給他，等他看",
         "src": "",
         "who": "世界部",
         "children": []
@@ -3794,8 +3794,8 @@
        {
         "id": "L-1.2",
         "name": "煙被火照亮",
-        "status": "doing",
-        "note": "跟光影一起，要不要各自決定",
+        "status": "paused",
+        "note": "試了兩輪，黑煙變灰、暗處變濁，比原本差，不做了",
         "src": "",
         "who": "",
         "children": []
