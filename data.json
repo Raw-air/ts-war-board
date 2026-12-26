@@ -4,8 +4,8 @@
  "total": 614,
  "counts": {
   "done": 143,
-  "ready": 34,
-  "waiting": 175,
+  "ready": 33,
+  "waiting": 176,
   "doing": 53,
   "planning": 49,
   "todo": 95,
@@ -4031,8 +4031,8 @@
        {
         "id": "L-3.5",
         "name": "蒸汽被切成一條水平線",
-        "status": "ready",
-        "note": "修好了，還沒進搶先版；導彈在天上、沒有核爆時可能還會出現",
+        "status": "waiting",
+        "note": "核爆時的切線修了，只有導彈在天上時可能還有",
         "src": "",
         "who": "",
         "children": []
