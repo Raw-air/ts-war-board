@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 43,
-  "waiting": 50,
-  "doing": 47,
+  "waiting": 51,
+  "doing": 46,
   "planning": 79,
   "todo": 178,
   "rejected": 5,
@@ -906,10 +906,10 @@
      {
       "id": "W-14",
       "name": "貼著樹砍時，樹樁上方有翹起的尖片",
-      "status": "doing",
-      "note": "看圖加讀程式推斷：尖片是倒下那棵樹自己的樹根，底部沒切掉；還沒改",
+      "status": "waiting",
+      "note": "倒下的樹改成切口以上那一截，樹根留在樹樁；寫好等編譯",
       "src": "",
-      "who": "世界部",
+      "who": "",
       "children": []
      }
     ]
