@@ -5,9 +5,9 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 202,
+  "waiting": 203,
   "doing": 43,
-  "planning": 49,
+  "planning": 48,
   "todo": 88,
   "rejected": 2,
   "paused": 28,
@@ -1439,8 +1439,8 @@
        {
         "id": "C-2.5",
         "name": "第 1a 批：車床、油壓機",
-        "status": "planning",
-        "note": "車床選好了：3,442 面那版；等世界部交出來就接進遊戲。油壓機等風格選好再換",
+        "status": "waiting",
+        "note": "車床換成他選的 3,442 面那版，夾頭走遠也看得到在轉；寫好了，等編譯和進遊戲看。油壓機等他挑好風格",
         "src": "第 180、181 則",
         "who": "",
         "children": []
