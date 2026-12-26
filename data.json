@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 132,
-  "doing": 65,
+  "doing": 66,
   "planning": 56,
-  "todo": 110,
+  "todo": 109,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -4585,10 +4585,10 @@
        {
         "id": "O-8.3",
         "name": "雲裡的飛機",
-        "status": "todo",
+        "status": "doing",
         "note": "聲音那半寫好，少伺服器送的那半（同 V-8.2）",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        },
        {
