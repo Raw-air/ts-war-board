@@ -4,8 +4,8 @@
  "total": 614,
  "counts": {
   "done": 143,
-  "ready": 40,
-  "waiting": 160,
+  "ready": 39,
+  "waiting": 161,
   "doing": 58,
   "planning": 49,
   "todo": 99,
@@ -5368,8 +5368,8 @@
        {
         "id": "Q-4.1",
         "name": "全陰不算太陽影子",
-        "status": "ready",
-        "note": "做好了；要跟新煙的「影子裡的煙一次塗」一起進，不然閃電會頓",
+        "status": "waiting",
+        "note": "寫好、挑過錯，等第七包編",
         "src": "",
         "who": "",
         "children": []
