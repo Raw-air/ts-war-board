@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 18:22（臺灣時間）",
+ "updated": "2026-12-26 18:23（臺灣時間）",
  "total": 614,
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 156,
-  "doing": 60,
+  "waiting": 157,
+  "doing": 59,
   "planning": 49,
   "todo": 99,
   "rejected": 5,
@@ -1735,10 +1735,10 @@
      {
       "id": "C-14",
       "name": "照圖蓋：有地基、井筒的圖蓋不完",
-      "status": "doing",
-      "note": "圖會被整張抬高，浮起來的裝不上去",
+      "status": "waiting",
+      "note": "寫好了，還沒編過：地基照圖埋進地裡，不再整張抬高；兩張太大的圖要分開蓋",
       "src": "",
-      "who": "戰鬥部",
+      "who": "",
       "children": []
      }
     ]
