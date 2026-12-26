@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
  "updated": "2026-12-26 19:52（臺灣時間）",
- "total": 619,
+ "total": 620,
  "counts": {
   "done": 143,
   "ready": 36,
   "waiting": 197,
   "doing": 46,
   "planning": 48,
-  "todo": 87,
+  "todo": 88,
   "rejected": 3,
   "paused": 28,
   "you": 31
@@ -3784,6 +3784,15 @@
         "name": "噴嘴和控制面在遊戲裡擺動",
         "status": "todo",
         "note": "等發射那條線",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "R-4.8",
+        "name": "拼飛彈的介面接到新的視窗樣子",
+        "status": "todo",
+        "note": "等飛彈那邊的程式定案，排第八包",
         "src": "",
         "who": "",
         "children": []
