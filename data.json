@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 90,
-  "doing": 82,
+  "doing": 83,
   "planning": 67,
-  "todo": 124,
+  "todo": 123,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -3425,10 +3425,10 @@
        {
         "id": "V-7.4",
         "name": "野地起降技能、簡易機場不在自動降落名單、架高跑道可能掉進板子",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒做",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        }
       ]
