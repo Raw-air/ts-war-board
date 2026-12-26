@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 22:05（臺灣時間）",
+ "updated": "2026-12-26 22:06（臺灣時間）",
  "total": 630,
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 229,
-  "doing": 40,
+  "waiting": 230,
+  "doing": 39,
   "planning": 48,
   "todo": 75,
   "rejected": 2,
@@ -5761,8 +5761,8 @@
        {
         "id": "Y-2.1",
         "name": "模型檢查工具",
-        "status": "doing",
-        "note": "照定案的上限改好了，在換人挑錯，還沒編",
+        "status": "waiting",
+        "note": "第 2 版寫好、挑過錯，等編譯和重跑",
         "src": "",
         "who": "",
         "children": [
