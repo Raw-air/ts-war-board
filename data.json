@@ -4,8 +4,8 @@
  "total": 614,
  "counts": {
   "done": 143,
-  "ready": 41,
-  "waiting": 159,
+  "ready": 40,
+  "waiting": 160,
   "doing": 58,
   "planning": 49,
   "todo": 99,
@@ -5360,8 +5360,8 @@
      {
       "id": "Q-4",
       "name": "畫面不變的五筆省法",
-      "status": "ready",
-      "note": "做好，合起來還沒編、沒量",
+      "status": "waiting",
+      "note": "寫好、挑過錯，等第七包編",
       "src": "",
       "who": "",
       "children": [
