@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 74,
-  "planning": 73,
+  "doing": 75,
+  "planning": 72,
   "todo": 150,
   "rejected": 5,
   "paused": 30,
@@ -2031,10 +2031,10 @@
      {
       "id": "E-7",
       "name": "「發電機在轉、探勘站卻說電不夠」",
-      "status": "planning",
+      "status": "doing",
       "note": "有推測、沒證實：可能是補了煤要等一下才重新算電，也可能是供電規則壞了；要跑一次測試才知道",
       "src": "",
-      "who": "",
+      "who": "生活部",
       "children": []
      }
     ]
