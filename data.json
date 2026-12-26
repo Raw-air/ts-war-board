@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 146,
-  "doing": 62,
+  "waiting": 147,
+  "doing": 61,
   "planning": 48,
   "todo": 107,
   "rejected": 5,
@@ -1836,10 +1836,10 @@
        {
         "id": "M-3.3",
         "name": "窯口冒煙",
-        "status": "doing",
-        "note": "冒煙口的標記寫好了，畫煙那段還沒寫",
+        "status": "waiting",
+        "note": "土窯開著會從窯口冒煙，靠著煙囪就只有煙囪冒，停機或口被蓋住就不冒；程式和測試都寫好了，還沒編過",
         "src": "",
-        "who": "生活部",
+        "who": "",
         "children": []
        }
       ]
