@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 76,
+  "doing": 77,
   "planning": 72,
-  "todo": 149,
+  "todo": 148,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -5195,10 +5195,10 @@
      {
       "id": "X-4",
       "name": "一千人擠同一戰場會斷線",
-      "status": "todo",
+      "status": "doing",
       "note": "有線索，還沒修",
       "src": "",
-      "who": "",
+      "who": "優化部",
       "children": []
      },
      {
