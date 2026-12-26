@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 16:41（臺灣時間）",
+ "updated": "2026-12-26 16:42（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 41,
   "waiting": 101,
-  "doing": 71,
+  "doing": 72,
   "planning": 68,
-  "todo": 123,
+  "todo": 122,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -446,10 +446,10 @@
      {
       "id": "N-6",
       "name": "朋友加入時自己選：出生在主人旁邊或隨機",
-      "status": "todo",
+      "status": "doing",
       "note": "只有要求，還沒做",
       "src": "第 132 則",
-      "who": "",
+      "who": "生活部",
       "children": []
      },
      {
