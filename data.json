@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 211,
-  "doing": 40,
+  "waiting": 212,
+  "doing": 39,
   "planning": 47,
   "todo": 86,
   "rejected": 3,
@@ -5589,10 +5589,10 @@
      {
       "id": "Q-9",
       "name": "壓力測試：一千假玩家＋士兵＋核爆＋坍塌",
-      "status": "doing",
-      "note": "開工了",
+      "status": "waiting",
+      "note": "壓力測試的場面和表格都寫好，等編好把數字填滿",
       "src": "第 101、102 則",
-      "who": "優化部",
+      "who": "",
       "children": []
      },
      {
