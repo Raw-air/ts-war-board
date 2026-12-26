@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 112,
-  "doing": 71,
+  "doing": 72,
   "planning": 62,
-  "todo": 118,
+  "todo": 117,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -2399,10 +2399,10 @@
      {
       "id": "B-13",
       "name": "包包背在士兵身上看得到",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒開始",
       "src": "",
-      "who": "",
+      "who": "戰鬥部",
       "children": []
      }
     ]
