@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 155,
-  "doing": 56,
+  "doing": 57,
   "planning": 49,
-  "todo": 103,
+  "todo": 102,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -3250,10 +3250,10 @@
        {
         "id": "V-1.1",
         "name": "車的已知毛病（砲名認錯、下車掉進圍籬）",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒修",
         "src": "",
-        "who": "",
+        "who": "生活部",
         "children": []
        },
        {
