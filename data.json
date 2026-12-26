@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 18:04（臺灣時間）",
+ "updated": "2026-12-26 18:06（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
   "waiting": 155,
-  "doing": 55,
+  "doing": 56,
   "planning": 48,
-  "todo": 105,
+  "todo": 104,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -4873,10 +4873,10 @@
      {
       "id": "U-7",
       "name": "還沒畫的介面（培養槽醒來、座艙、終端機、手冊、蓋東西）",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒開始；座艙那張跟 V-2 一起",
       "src": "",
-      "who": "",
+      "who": "介面部",
       "children": []
      },
      {
