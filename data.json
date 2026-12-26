@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
  "updated": "2026-12-26 18:55（臺灣時間）",
- "total": 615,
+ "total": 616,
  "counts": {
   "done": 143,
   "ready": 32,
   "waiting": 184,
-  "doing": 54,
+  "doing": 56,
   "planning": 49,
-  "todo": 90,
+  "todo": 89,
   "rejected": 3,
   "paused": 29,
   "you": 31
@@ -1516,6 +1516,15 @@
         "src": "",
         "who": "",
         "children": []
+       },
+       {
+        "id": "C-2.14",
+        "name": "一次放下好幾件，中間的線和管子一起接好（井、塔架、變電所這類）",
+        "status": "doing",
+        "note": "有門、會升降的大機器一定要分成幾件，但玩家只要放一次",
+        "src": "",
+        "who": "",
+        "children": []
        }
       ]
      },
@@ -1973,10 +1982,10 @@
        {
         "id": "E-3.3",
         "name": "手機「附近沒有基地台」那句拿掉",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒改",
         "src": "第 133 則",
-        "who": "",
+        "who": "生活部",
         "children": []
        }
       ]
