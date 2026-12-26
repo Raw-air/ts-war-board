@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 43,
   "waiting": 58,
-  "doing": 43,
-  "planning": 79,
+  "doing": 42,
+  "planning": 80,
   "todo": 178,
   "rejected": 5,
   "paused": 26,
@@ -1193,8 +1193,8 @@
      {
       "id": "D-14",
       "name": "從洞裡往外看，洞頂有橫條紋",
-      "status": "doing",
-      "note": "還沒修",
+      "status": "planning",
+      "note": "原因查到：洞裡粉塵的亮度一格一格算，每格起點排成固定花紋；改法小，等統籌說可以改",
       "src": "",
       "who": "世界部",
       "children": []
@@ -3213,7 +3213,7 @@
        },
        {
         "id": "V-1.4",
-        "name": "船的鎖有漏洞",
+        "name": "鎖著的船，沒鑰匙的人坐乘客位再換到駕駛台就能開走",
         "status": "rejected",
         "note": "鎖著的船，沒鑰匙的人坐乘客位再換到駕駛台就能開走，還沒修",
         "src": "",
