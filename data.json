@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:45（臺灣時間）",
+ "updated": "2026-12-26 15:50（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 61,
-  "doing": 51,
-  "planning": 75,
-  "todo": 174,
+  "doing": 56,
+  "planning": 73,
+  "todo": 171,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -777,10 +777,10 @@
      {
       "id": "W-9",
       "name": "炸過的地方焦黑（照真實的道理）",
-      "status": "planning",
+      "status": "doing",
       "note": "只有草稿，他沒看過圖",
       "src": "第 137 則",
-      "who": "",
+      "who": "世界部",
       "children": [
        {
         "id": "W-9.1",
@@ -857,10 +857,10 @@
          {
           "id": "W-11.4.2",
           "name": "灌木",
-          "status": "todo",
+          "status": "doing",
           "note": "還沒開始",
           "src": "",
-          "who": "",
+          "who": "世界部",
           "children": []
          }
         ]
@@ -1138,10 +1138,10 @@
      {
       "id": "D-10",
       "name": "地下挖礦沒戴面罩會咳嗽、久了肺不舒服（不要太硬）",
-      "status": "planning",
+      "status": "doing",
       "note": "只有計畫",
       "src": "第 138 則",
-      "who": "",
+      "who": "戰鬥部",
       "children": [
        {
         "id": "D-10.1",
@@ -3148,10 +3148,10 @@
        {
         "id": "S-8.3",
         "name": "戰線和存檔的測試補丁",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒重寫",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        }
       ]
@@ -4484,10 +4484,10 @@
        {
         "id": "O-2.4",
         "name": "彈殼、跳彈、裝備摩擦的聲音",
-        "status": "todo",
+        "status": "doing",
         "note": "沒有錄音，遊戲也還沒叫這些聲音",
         "src": "",
-        "who": "",
+        "who": "介面部",
         "children": []
        }
       ]
