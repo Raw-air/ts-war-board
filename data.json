@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 34,
-  "waiting": 173,
-  "doing": 54,
+  "waiting": 174,
+  "doing": 53,
   "planning": 49,
   "todo": 96,
   "rejected": 5,
@@ -3866,8 +3866,8 @@
        {
         "id": "L-1.5",
         "name": "時間和天氣的氣氛（正午、黃昏、陰天、晚上、打仗煙塵、風沙）",
-        "status": "doing",
-        "note": "挑出 9 件，修理中",
+        "status": "waiting",
+        "note": "寫好、挑過錯，等第七包編和拍圖",
         "src": "",
         "who": "",
         "children": []
