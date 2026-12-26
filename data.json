@@ -4,8 +4,8 @@
  "total": 614,
  "counts": {
   "done": 143,
-  "ready": 33,
-  "waiting": 176,
+  "ready": 32,
+  "waiting": 177,
   "doing": 53,
   "planning": 49,
   "todo": 95,
@@ -5268,8 +5268,8 @@
      {
       "id": "Q-2",
       "name": "核爆之後畫面不順",
-      "status": "ready",
-      "note": "省了兩輪，他的顯示卡上還沒量",
+      "status": "waiting",
+      "note": "等第七包編好量毫秒",
       "src": "第 146 則",
       "who": "",
       "children": [
