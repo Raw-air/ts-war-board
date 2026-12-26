@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 92,
-  "doing": 81,
+  "waiting": 93,
+  "doing": 80,
   "planning": 67,
   "todo": 123,
   "rejected": 5,
@@ -572,10 +572,10 @@
        {
         "id": "N-10.7",
         "name": "字放大兩倍時，開發者「核爆」頁擺不下",
-        "status": "doing",
-        "note": "還沒修",
+        "status": "waiting",
+        "note": "核爆那一頁可以往下捲，字放大兩倍也擺得下；寫好等編譯",
         "src": "",
-        "who": "介面部",
+        "who": "",
         "children": []
        }
       ]
