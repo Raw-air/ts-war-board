@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 22:02（臺灣時間）",
+ "updated": "2026-12-26 22:04（臺灣時間）",
  "total": 630,
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 226,
+  "waiting": 227,
   "doing": 40,
   "planning": 48,
-  "todo": 78,
+  "todo": 77,
   "rejected": 2,
   "paused": 26,
   "you": 31
@@ -3919,8 +3919,8 @@
        {
         "id": "R-7.2",
         "name": "齊射",
-        "status": "todo",
-        "note": "這種情形還沒看過",
+        "status": "waiting",
+        "note": "火和煙前後一致寫好、挑過錯，還沒看圖",
         "src": "",
         "who": "",
         "children": []
