@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 150,
-  "doing": 60,
+  "waiting": 151,
+  "doing": 59,
   "planning": 48,
   "todo": 105,
   "rejected": 5,
@@ -3480,10 +3480,10 @@
        {
         "id": "V-8.4",
         "name": "換人複查只做一半；核爆最慢的一格超過標準",
-        "status": "doing",
-        "note": "開始寫",
+        "status": "waiting",
+        "note": "核爆傷害改成波到以前分幾刻先算，寫好了；還沒編、還沒量，複查還沒做完",
         "src": "",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        },
        {
