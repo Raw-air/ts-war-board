@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 155,
-  "doing": 58,
+  "doing": 59,
   "planning": 49,
-  "todo": 101,
+  "todo": 100,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -3259,10 +3259,10 @@
        {
         "id": "V-1.2",
         "name": "車的喇叭、拖車鉤、絞盤",
-        "status": "todo",
+        "status": "doing",
         "note": "拖車和絞盤寫好了，還沒進遊戲；喇叭還沒有，這三樣的聲音也還沒接",
         "src": "",
-        "who": "",
+        "who": "生活部",
         "children": []
        },
        {
