@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:38（臺灣時間）",
+ "updated": "2026-12-26 17:39（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 133,
-  "doing": 68,
+  "waiting": 134,
+  "doing": 67,
   "planning": 54,
   "todo": 108,
   "rejected": 5,
@@ -4105,10 +4105,10 @@
        {
         "id": "L-6.2",
         "name": "大機器遠近換級改近一點",
-        "status": "doing",
-        "note": "還沒動工；沒做好之前新機器不能進主線（會擋到 M-1、M-2、C-2）",
+        "status": "waiting",
+        "note": "寫好、挑過錯，等第七包編",
         "src": "",
-        "who": "優化部",
+        "who": "",
         "children": []
        },
        {
