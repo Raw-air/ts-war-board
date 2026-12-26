@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 90,
-  "doing": 75,
+  "doing": 76,
   "planning": 67,
-  "todo": 131,
+  "todo": 130,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -572,10 +572,10 @@
        {
         "id": "N-10.7",
         "name": "字放大兩倍時，開發者「核爆」頁擺不下",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒修",
         "src": "",
-        "who": "",
+        "who": "介面部",
         "children": []
        }
       ]
