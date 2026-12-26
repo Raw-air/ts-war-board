@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 43,
-  "waiting": 67,
+  "waiting": 68,
   "doing": 76,
   "planning": 72,
-  "todo": 146,
+  "todo": 145,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -3195,10 +3195,10 @@
      {
       "id": "S-13",
       "name": "士兵複查剩下的（例如隔牆標出敵人、打中沒反應）",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒做",
       "src": "",
-      "who": "",
+      "who": "戰鬥部",
       "children": [
        {
         "id": "S-13.1",
@@ -5048,8 +5048,8 @@
      {
       "id": "T-3",
       "name": "速度寫成「4/分鐘」這種",
-      "status": "doing",
-      "note": "視窗有做（還寫成「10 個/分鐘」）；零件說明還沒統一",
+      "status": "waiting",
+      "note": "準心旁邊的速度改成 4/分鐘，等編譯；零件說明的清單列好了，要文字組看",
       "src": "第 64 則",
       "who": "",
       "children": []
