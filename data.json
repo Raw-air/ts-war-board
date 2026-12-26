@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 198,
-  "doing": 47,
+  "waiting": 199,
+  "doing": 46,
   "planning": 49,
   "todo": 88,
   "rejected": 2,
@@ -2526,10 +2526,10 @@
        {
         "id": "P-2.2",
         "name": "21 項研究完沒有東西的科技，補內容或先收起來",
-        "status": "doing",
-        "note": "還沒開始",
+        "status": "waiting",
+        "note": "研究完沒東西的科技先收起來，已經會的留著，寫好等編譯",
         "src": "",
-        "who": "生活部",
+        "who": "",
         "children": []
        }
       ]
