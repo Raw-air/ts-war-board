@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:09（臺灣時間）",
+ "updated": "2026-12-26 17:10（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
   "waiting": 120,
-  "doing": 64,
-  "planning": 63,
+  "doing": 65,
+  "planning": 62,
   "todo": 116,
   "rejected": 5,
   "paused": 30,
@@ -1726,10 +1726,10 @@
      {
       "id": "C-13",
       "name": "箱子貼著工作檯、土窯就自動送料和收成品",
-      "status": "planning",
+      "status": "doing",
       "note": "只有計畫；新放的預設開，舊存檔全關",
       "src": "第 176 則",
-      "who": "",
+      "who": "生活部",
       "children": []
      }
     ]
