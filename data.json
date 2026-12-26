@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 72,
+  "waiting": 74,
   "doing": 79,
   "planning": 70,
-  "todo": 141,
+  "todo": 139,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -4373,8 +4373,8 @@
        {
         "id": "A-3.5",
         "name": "剛進遊戲天空先藍再變陰",
-        "status": "todo",
-        "note": "改由優化部跟 N-11 一起改（同一行）",
+        "status": "waiting",
+        "note": "寫好了、換人挑過錯，等第六包合起來編",
         "src": "",
         "who": "",
         "children": []
@@ -4585,8 +4585,8 @@
        {
         "id": "O-8.4",
         "name": "喇叭打不開時，畫面也要說",
-        "status": "todo",
-        "note": "還沒做",
+        "status": "waiting",
+        "note": "喇叭打不開、沒有喇叭，畫面上會說一句怎麼辦；等編譯",
         "src": "",
         "who": "",
         "children": []
