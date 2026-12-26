@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 18:54（臺灣時間）",
+ "updated": "2026-12-26 18:55（臺灣時間）",
  "total": 614,
  "counts": {
   "done": 143,
   "ready": 32,
   "waiting": 184,
-  "doing": 50,
+  "doing": 51,
   "planning": 49,
-  "todo": 93,
+  "todo": 92,
   "rejected": 3,
   "paused": 29,
   "you": 31
@@ -2499,10 +2499,10 @@
        {
         "id": "P-2.2",
         "name": "21 項研究完沒有東西的科技，補內容或先收起來",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒開始",
         "src": "",
-        "who": "",
+        "who": "生活部",
         "children": []
        }
       ]
