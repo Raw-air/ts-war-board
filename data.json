@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 59,
+  "doing": 60,
   "planning": 73,
-  "todo": 165,
+  "todo": 164,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -5397,10 +5397,10 @@
      {
       "id": "Q-5",
       "name": "便宜又省最多的前兩三項效能",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒開始；就是從 Q-4 那五筆裡挑（見 Q-4）",
       "src": "第 165 則",
-      "who": "",
+      "who": "優化部",
       "children": []
      },
      {
