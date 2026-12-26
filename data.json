@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 69,
+  "waiting": 71,
   "doing": 79,
-  "planning": 71,
-  "todo": 143,
+  "planning": 70,
+  "todo": 142,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -4243,8 +4243,8 @@
          {
           "id": "A-1.1.1",
           "name": "遠海菱形紋",
-          "status": "planning",
-          "note": "改法選好了，還沒寫進程式",
+          "status": "waiting",
+          "note": "寫好了、換人挑過錯，等第六包合起來編",
           "src": "",
           "who": "",
           "children": []
@@ -4668,8 +4668,8 @@
        {
         "id": "O-10.1",
         "name": "包紮現在放的是扳手聲",
-        "status": "todo",
-        "note": "還沒改",
+        "status": "waiting",
+        "note": "包紮、用醫療包是布的聲音；打開包包有自己的聲音，等編譯",
         "src": "",
         "who": "",
         "children": []
