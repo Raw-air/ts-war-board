@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 148,
-  "doing": 62,
+  "waiting": 149,
+  "doing": 61,
   "planning": 48,
   "todo": 105,
   "rejected": 5,
@@ -3462,10 +3462,10 @@
        {
         "id": "V-8.2",
         "name": "雲裡的飛機「看不到但聽得到」",
-        "status": "doing",
-        "note": "開始寫",
+        "status": "waiting",
+        "note": "雲裡聽得到、位置不洩漏，寫好了，還沒編、還沒跑",
         "src": "",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        },
        {
