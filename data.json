@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
  "updated": "2026-12-26 19:52（臺灣時間）",
- "total": 618,
+ "total": 619,
  "counts": {
   "done": 143,
   "ready": 36,
   "waiting": 197,
   "doing": 46,
   "planning": 48,
-  "todo": 86,
+  "todo": 87,
   "rejected": 3,
   "paused": 28,
   "you": 31
@@ -1167,6 +1167,15 @@
         "status": "waiting",
         "note": "程式寫好推上去了，還沒編譯。野麻做麻布、麻布做布口罩，粉塵裡自動戴、離開自動收",
         "src": "第 140 則",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "D-10.3",
+        "name": "咳嗽時畫面和手錶怎麼告訴玩家",
+        "status": "todo",
+        "note": "等職業那邊的程式定案，排第八包",
+        "src": "",
         "who": "",
         "children": []
        }
