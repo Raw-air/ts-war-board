@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 112,
-  "doing": 72,
+  "waiting": 113,
+  "doing": 71,
   "planning": 62,
   "todo": 117,
   "rejected": 5,
@@ -2926,10 +2926,10 @@
        {
         "id": "F-3.1",
         "name": "頭盔兩條紅測試（一條測試過時，一條最遠那級三角形超過上限）",
-        "status": "doing",
-        "note": "有草稿，沒編過",
+        "status": "waiting",
+        "note": "寫好等編譯：最遠那級減到六十個三角形，定案圖測試把色帶分開檢查",
         "src": "",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        }
       ]
