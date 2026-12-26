@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 114,
-  "doing": 70,
+  "waiting": 115,
+  "doing": 69,
   "planning": 62,
   "todo": 117,
   "rejected": 5,
@@ -2594,10 +2594,10 @@
      {
       "id": "P-8",
       "name": "人頭比例（他說臉太小）",
-      "status": "doing",
-      "note": "樣品還沒拍，不是在等他；要改先拍樣品給他看",
+      "status": "waiting",
+      "note": "樣品程式寫好等編譯拍圖，三種頭的大小給他挑；遊戲裡還沒改",
       "src": "第 160 則",
-      "who": "戰鬥部",
+      "who": "",
       "children": []
      },
      {
