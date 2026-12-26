@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 203,
-  "doing": 47,
+  "waiting": 204,
+  "doing": 46,
   "planning": 47,
   "todo": 86,
   "rejected": 3,
@@ -3303,8 +3303,8 @@
        {
         "id": "S-13.4",
         "name": "士兵上課可以中途取消",
-        "status": "doing",
-        "note": "兵營的班那一欄多一顆取消按鈕，取消後回到原本的班",
+        "status": "waiting",
+        "note": "寫好了，等編譯和測試",
         "src": "",
         "who": "",
         "children": []
