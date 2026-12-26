@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 213,
-  "doing": 42,
+  "waiting": 214,
+  "doing": 41,
   "planning": 47,
   "todo": 83,
   "rejected": 3,
@@ -3312,8 +3312,8 @@
        {
         "id": "S-13.5",
         "name": "防化班 8 個人都穿防護衣；被輻射圍住的班叫一次就走出來",
-        "status": "doing",
-        "note": "寫好了，正在收尾",
+        "status": "waiting",
+        "note": "程式和測試都寫好推上去了，等編譯和測試；防化班要不要全發防護衣等使用者看",
         "src": "",
         "who": "",
         "children": []
