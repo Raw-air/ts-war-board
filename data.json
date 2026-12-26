@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 75,
+  "doing": 76,
   "planning": 72,
-  "todo": 150,
+  "todo": 149,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -5184,10 +5184,10 @@
        {
         "id": "X-3.2",
         "name": "訊息順序測試偶爾紅",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒修；不准放寬測試",
         "src": "",
-        "who": "",
+        "who": "優化部",
         "children": []
        }
       ]
