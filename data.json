@@ -1,16 +1,16 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:15（臺灣時間）",
+ "updated": "2026-12-26 15:16（臺灣時間）",
  "total": 608,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 59,
-  "doing": 42,
+  "doing": 41,
   "planning": 77,
   "todo": 180,
   "rejected": 5,
-  "paused": 28,
+  "paused": 29,
   "you": 31
  },
  "statuses": [
@@ -3803,8 +3803,8 @@
        {
         "id": "L-1.3",
         "name": "火光的光暈",
-        "status": "doing",
-        "note": "跟光影一起，要不要各自決定",
+        "status": "paused",
+        "note": "試了兩輪，黑煙變灰、暗處變濁，比原本差，不做了",
         "src": "",
         "who": "",
         "children": []
