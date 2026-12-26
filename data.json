@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 202,
-  "doing": 48,
+  "waiting": 203,
+  "doing": 47,
   "planning": 47,
   "todo": 86,
   "rejected": 3,
@@ -3294,8 +3294,8 @@
        {
         "id": "S-13.3",
         "name": "3 級以上輻射，沒穿防護衣的班不自己走進去",
-        "status": "doing",
-        "note": "停在外面說清楚原因；同一個命令再下一次就照做",
+        "status": "waiting",
+        "note": "寫好了，等編譯和測試",
         "src": "",
         "who": "",
         "children": []
