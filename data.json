@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 191,
-  "doing": 53,
+  "waiting": 192,
+  "doing": 52,
   "planning": 49,
   "todo": 88,
   "rejected": 2,
@@ -4998,10 +4998,10 @@
        {
         "id": "U-10.6",
         "name": "存圖那一幀被算進去",
-        "status": "doing",
-        "note": "必修，還沒修",
+        "status": "waiting",
+        "note": "寫好、複查過，等第七包編",
         "src": "",
-        "who": "優化部",
+        "who": "",
         "children": []
        }
       ]
