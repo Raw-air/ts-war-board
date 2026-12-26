@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 43,
   "waiting": 50,
-  "doing": 40,
-  "planning": 83,
+  "doing": 41,
+  "planning": 82,
   "todo": 181,
   "rejected": 5,
   "paused": 26,
@@ -1027,10 +1027,10 @@
      {
       "id": "D-4",
       "name": "挖過的地方不可以是方的、顏色要自然過渡",
-      "status": "planning",
+      "status": "doing",
       "note": "做法定了：第一階段先出，只改畫面，坑變圓、顏色慢慢變、草和石子避開；先寫不編，等地面顏色那筆寫好就接著做。五種地示意圖還在重畫",
       "src": "第 186 則",
-      "who": "",
+      "who": "世界部",
       "children": []
      },
      {
