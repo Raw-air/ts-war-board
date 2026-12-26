@@ -5,9 +5,9 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 136,
+  "waiting": 137,
   "doing": 67,
-  "planning": 52,
+  "planning": 51,
   "todo": 108,
   "rejected": 5,
   "paused": 30,
@@ -1807,8 +1807,8 @@
          {
           "id": "M-3.1.2",
           "name": "運轉時才出現的東西",
-          "status": "planning",
-          "note": "規劃中",
+          "status": "waiting",
+          "note": "寫好、挑過錯，等第七包編",
           "src": "",
           "who": "",
           "children": []
@@ -4439,7 +4439,7 @@
         "id": "O-1.3",
         "name": "重機槍、機砲、遠的大砲、履帶換真錄音",
         "status": "todo",
-        "note": "現在是真錄音疊出來的，但不是那些砲本身的錄音；排後面",
+        "note": "錄音找到了 3 種（機砲找不到），等他點頭下載",
         "src": "",
         "who": "",
         "children": []
