@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 73,
+  "doing": 74,
   "planning": 73,
-  "todo": 151,
+  "todo": 150,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -2223,10 +2223,10 @@
        {
         "id": "B-5.6",
         "name": "方的包只做少數幾款",
-        "status": "todo",
+        "status": "doing",
         "note": "他選定只有工地包、硬殼包、醫護包是方的；搶先版的 24 款有沒有照做，還沒看圖對過",
         "src": "第 160 則",
-        "who": "",
+        "who": "生活部",
         "children": []
        }
       ]
