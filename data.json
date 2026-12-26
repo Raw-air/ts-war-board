@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 43,
   "waiting": 50,
-  "doing": 37,
-  "planning": 86,
+  "doing": 38,
+  "planning": 85,
   "todo": 181,
   "rejected": 5,
   "paused": 26,
@@ -702,10 +702,10 @@
        {
         "id": "W-7.1",
         "name": "地面細分下去怪怪的要處理",
-        "status": "planning",
+        "status": "doing",
         "note": "他說不錯，方向通過；顏色先寫進遊戲，切細的範圍跟挖地規劃一起定",
         "src": "第 189 則",
-        "who": "",
+        "who": "世界部",
         "children": []
        },
        {
@@ -3361,7 +3361,7 @@
       "children": [
        {
         "id": "V-8.1",
-        "name": "射飛彈會洩漏飛機位置",
+        "name": "飛機位置的一個漏洞",
         "status": "todo",
         "note": "已知毛病，進正式版前必修；搶先版也有這個毛病",
         "src": "",
