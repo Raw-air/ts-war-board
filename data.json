@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
  "updated": "2026-12-26 14:48（臺灣時間）",
- "total": 599,
+ "total": 600,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 48,
   "doing": 37,
   "planning": 88,
-  "todo": 178,
+  "todo": 179,
   "rejected": 5,
   "paused": 26,
   "you": 31
@@ -2923,6 +2923,15 @@
           "children": []
          }
         ]
+       },
+       {
+        "id": "F-7.3",
+        "name": "拼裝核彈的坑會挖兩次，比該有的深",
+        "status": "todo",
+        "note": "讀程式看到的，還沒重現；飛彈的核爆只挖一次",
+        "src": "",
+        "who": "",
+        "children": []
        }
       ]
      }
