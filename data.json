@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 96,
-  "doing": 77,
+  "waiting": 97,
+  "doing": 76,
   "planning": 67,
   "todo": 123,
   "rejected": 5,
@@ -417,10 +417,10 @@
        {
         "id": "N-3.2",
         "name": "設定頁的字和排法要改",
-        "status": "doing",
-        "note": "要先跟優化部對",
+        "status": "waiting",
+        "note": "煙和火改叫普通、精細，加了一鍵調整；寫好等編譯，選項名稱要再跟優化部對",
         "src": "",
-        "who": "介面部",
+        "who": "",
         "children": []
        }
       ]
