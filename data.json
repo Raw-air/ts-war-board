@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 43,
-  "waiting": 66,
+  "waiting": 67,
   "doing": 76,
   "planning": 72,
-  "todo": 147,
+  "todo": 146,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -5084,8 +5084,8 @@
      {
       "id": "T-7",
       "name": "小事（石頭和石塊叫法統一、告訴玩家雲可以躲、梯子說明寫錯）",
-      "status": "todo",
-      "note": "還沒改",
+      "status": "waiting",
+      "note": "雲可以躲寫進手冊第一頁，等編譯；石頭叫法和梯子說明列好了，要文字組改",
       "src": "",
       "who": "",
       "children": []
