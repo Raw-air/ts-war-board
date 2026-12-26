@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 64,
+  "doing": 65,
   "planning": 73,
-  "todo": 160,
+  "todo": 159,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -4935,10 +4935,10 @@
        {
         "id": "U-10.5",
         "name": "打仗那段沒有火",
-        "status": "todo",
+        "status": "doing",
         "note": "必修，還沒修",
         "src": "",
-        "who": "",
+        "who": "優化部",
         "children": []
        },
        {
