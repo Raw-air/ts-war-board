@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:35（臺灣時間）",
+ "updated": "2026-12-26 15:41（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 61,
-  "doing": 45,
-  "planning": 76,
-  "todo": 179,
+  "doing": 50,
+  "planning": 75,
+  "todo": 175,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -848,10 +848,10 @@
          {
           "id": "W-11.4.1",
           "name": "其他樹種",
-          "status": "todo",
+          "status": "doing",
           "note": "還沒開始",
           "src": "",
-          "who": "",
+          "who": "世界部",
           "children": []
          },
          {
@@ -897,10 +897,10 @@
      {
       "id": "W-13",
       "name": "坑邊有地浮著、從坑底走不出來等已知毛病",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒查",
       "src": "",
-      "who": "",
+      "who": "世界部",
       "children": []
      },
      {
@@ -1083,10 +1083,10 @@
      {
       "id": "D-8",
       "name": "井筒燈、淹水、探勘剖面畫面",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒開始",
       "src": "",
-      "who": "",
+      "who": "世界部",
       "children": []
      },
      {
@@ -2687,10 +2687,10 @@
      {
       "id": "K-4",
       "name": "處理國事用「作戰桌」",
-      "status": "planning",
+      "status": "doing",
       "note": "圖他說可以，還沒做",
       "src": "第 54 則",
-      "who": "",
+      "who": "介面部",
       "children": []
      },
      {
@@ -2989,10 +2989,10 @@
          {
           "id": "F-7.2.2",
           "name": "輻射的畫面讀數、白點永遠是 0、士兵不吃輻射",
-          "status": "todo",
+          "status": "doing",
           "note": "還沒做",
           "src": "",
-          "who": "",
+          "who": "戰鬥部",
           "children": []
          }
         ]
