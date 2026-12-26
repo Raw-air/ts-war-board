@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 77,
-  "doing": 78,
+  "waiting": 78,
+  "doing": 77,
   "planning": 70,
   "todo": 137,
   "rejected": 5,
@@ -4484,10 +4484,10 @@
        {
         "id": "O-2.4",
         "name": "彈殼、跳彈、裝備摩擦的聲音",
-        "status": "doing",
-        "note": "沒有錄音，遊戲也還沒叫這些聲音",
+        "status": "waiting",
+        "note": "彈殼、跳彈接好了但沒有錄音，先沒有聲音；裝備窸窣在落地時有。等編譯",
         "src": "",
-        "who": "介面部",
+        "who": "",
         "children": []
        }
       ]
