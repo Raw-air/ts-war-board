@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 36,
   "waiting": 214,
-  "doing": 41,
+  "doing": 42,
   "planning": 47,
-  "todo": 83,
+  "todo": 82,
   "rejected": 3,
   "paused": 28,
   "you": 31
@@ -3157,10 +3157,10 @@
        {
         "id": "S-4.2",
         "name": "士兵倒地改接生活部那一套",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒做",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        }
       ]
