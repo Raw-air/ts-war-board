@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 79,
-  "doing": 76,
+  "waiting": 80,
+  "doing": 75,
   "planning": 70,
   "todo": 137,
   "rejected": 5,
@@ -1211,10 +1211,10 @@
      {
       "id": "D-16",
       "name": "洞外有一圈綠色硬邊",
-      "status": "doing",
-      "note": "原因查到，跟 D-4 一起改",
+      "status": "waiting",
+      "note": "綠色硬邊拿掉，坑邊和岩壁用同一套顏色；寫好等編譯，之後拍圖看",
       "src": "",
-      "who": "世界部",
+      "who": "",
       "children": []
      },
      {
