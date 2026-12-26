@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 157,
-  "doing": 59,
+  "waiting": 158,
+  "doing": 58,
   "planning": 49,
   "todo": 99,
   "rejected": 5,
@@ -3728,10 +3728,10 @@
        {
         "id": "R-4.6",
         "name": "飛行畫面小毛病（熄火時彈身不見、三顆彈頭橫跳、中間那節滑出來）",
-        "status": "doing",
-        "note": "先寫會重現的測試再修",
+        "status": "waiting",
+        "note": "寫好了，還沒編過：彈頭橫跳、中間那節滑出來修了；彈身不見重現不了，加了測試守著",
         "src": "",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        },
        {
