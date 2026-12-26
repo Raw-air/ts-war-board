@@ -1,15 +1,15 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 18:57（臺灣時間）",
+ "updated": "2026-12-26 18:59（臺灣時間）",
  "total": 618,
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 185,
+  "waiting": 186,
   "doing": 57,
   "planning": 49,
   "todo": 89,
-  "rejected": 3,
+  "rejected": 2,
   "paused": 29,
   "you": 31
  },
@@ -4945,8 +4945,8 @@
      {
       "id": "U-10",
       "name": "F3 每秒幾張的讀數",
-      "status": "rejected",
-      "note": "複查出六件要修，先不能交",
+      "status": "waiting",
+      "note": "寫好、複查過，等第七包編",
       "src": "",
       "who": "",
       "children": [
