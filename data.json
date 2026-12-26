@@ -5,9 +5,9 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 132,
+  "waiting": 133,
   "doing": 68,
-  "planning": 55,
+  "planning": 54,
   "todo": 108,
   "rejected": 5,
   "paused": 30,
@@ -2555,10 +2555,10 @@
        {
         "id": "P-5.2",
         "name": "小傷自己好、中彈要處理、包繃帶會慢慢好",
-        "status": "planning",
+        "status": "doing",
         "note": "寫進 P-5 動工計畫的第一批，還沒寫程式",
         "src": "第 140 則",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        }
       ]
@@ -4779,10 +4779,10 @@
        {
         "id": "U-2.1",
         "name": "輪盤換上新的物品圖（角度、細邊、胖的東西縮小一點）",
-        "status": "doing",
-        "note": "等新的物品圖寫好再接",
+        "status": "waiting",
+        "note": "寫好了，還沒編過：輪盤的圖換成新畫法，機器有細邊和自己的角度，胖的東西縮小一點不蓋到皮邊",
         "src": "",
-        "who": "介面部",
+        "who": "",
         "children": []
        }
       ]
