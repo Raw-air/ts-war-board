@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 85,
-  "doing": 74,
+  "waiting": 84,
+  "doing": 75,
   "planning": 67,
   "todo": 136,
   "rejected": 5,
@@ -4762,10 +4762,10 @@
      {
       "id": "U-2",
       "name": "選物品用輪盤",
-      "status": "waiting",
-      "note": "寫好了，接上第五包；等編譯和測試",
+      "status": "doing",
+      "note": "第一次編譯中，編好就拍圖",
       "src": "第 46、54、171 則",
-      "who": "",
+      "who": "介面部",
       "children": [
        {
         "id": "U-2.1",
