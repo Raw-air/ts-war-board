@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 140,
-  "doing": 67,
+  "waiting": 141,
+  "doing": 66,
   "planning": 48,
   "todo": 108,
   "rejected": 5,
@@ -2696,10 +2696,10 @@
      {
       "id": "K-4",
       "name": "處理國事用「作戰桌」",
-      "status": "doing",
-      "note": "圖他說可以，還沒做",
+      "status": "waiting",
+      "note": "寫好等編譯：桌上有斜的地圖、旗子、敵國牌子、國璽、鐘，最急的一件事當場答覆",
       "src": "第 54 則",
-      "who": "介面部",
+      "who": "",
       "children": []
      },
      {
