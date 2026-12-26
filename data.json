@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 112,
-  "doing": 70,
+  "doing": 71,
   "planning": 61,
-  "todo": 119,
+  "todo": 118,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -2585,10 +2585,10 @@
      {
       "id": "P-8",
       "name": "人頭比例（他說臉太小）",
-      "status": "todo",
+      "status": "doing",
       "note": "樣品還沒拍，不是在等他；要改先拍樣品給他看",
       "src": "第 160 則",
-      "who": "",
+      "who": "戰鬥部",
       "children": []
      },
      {
