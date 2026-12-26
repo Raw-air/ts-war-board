@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 43,
-  "waiting": 62,
+  "waiting": 63,
   "doing": 57,
   "planning": 73,
-  "todo": 169,
+  "todo": 168,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -4844,8 +4844,8 @@
        {
         "id": "U-5.2",
         "name": "收掉常駐羅盤，改成單獨的箭頭",
-        "status": "todo",
-        "note": "還沒做",
+        "status": "waiting",
+        "note": "寫好了等編譯：平常不畫，有目標才出現一個箭頭，寫是什麼、哪一邊、多遠",
         "src": "",
         "who": "",
         "children": []
