@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 21:29（臺灣時間）",
+ "updated": "2026-12-26 21:33（臺灣時間）",
  "total": 629,
  "counts": {
   "done": 143,
   "ready": 37,
   "waiting": 217,
-  "doing": 43,
+  "doing": 44,
   "planning": 48,
-  "todo": 80,
+  "todo": 79,
   "rejected": 3,
   "paused": 27,
   "you": 31
@@ -3111,10 +3111,10 @@
        {
         "id": "S-1.1",
         "name": "在搶先版重走招兵、下命令、存檔讀回",
-        "status": "todo",
+        "status": "doing",
         "note": "沒人走過",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        },
        {
