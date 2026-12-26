@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:39（臺灣時間）",
+ "updated": "2026-12-26 17:40（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 134,
+  "waiting": 135,
   "doing": 67,
-  "planning": 54,
+  "planning": 53,
   "todo": 108,
   "rejected": 5,
   "paused": 30,
@@ -1790,8 +1790,8 @@
        {
         "id": "M-3.1",
         "name": "中距離看機器的大零件也會動、停機慢慢停",
-        "status": "planning",
-        "note": "規格和算法定了，程式還沒動工；生活部的標記寫好、還沒編",
+        "status": "waiting",
+        "note": "寫好、挑過錯，等第七包編",
         "src": "",
         "who": "",
         "children": [
