@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 16:11（臺灣時間）",
+ "updated": "2026-12-26 16:12（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 74,
-  "doing": 79,
+  "waiting": 76,
+  "doing": 78,
   "planning": 70,
-  "todo": 139,
+  "todo": 138,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -583,10 +583,10 @@
      {
       "id": "N-11",
       "name": "進世界要等 30 多秒",
-      "status": "doing",
-      "note": "使用者電腦上的舊紀錄是 7.5～9.4 秒，30 多秒是沒有顯示卡的雲端電腦；推測是天氣慢慢換、光一直重算在擋，等量過才改",
+      "status": "waiting",
+      "note": "寫好了、換人挑過錯，等第六包合起來編",
       "src": "",
-      "who": "優化部",
+      "who": "",
       "children": []
      }
     ]
@@ -4613,8 +4613,8 @@
        {
         "id": "O-9.2",
         "name": "士兵十二種消息的聲音",
-        "status": "todo",
-        "note": "還沒開始",
+        "status": "waiting",
+        "note": "十二種裡十一種有聲音，等編譯；陣亡通知還缺一段錄音",
         "src": "",
         "who": "",
         "children": []
