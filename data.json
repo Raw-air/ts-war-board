@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
  "updated": "2026-12-26 14:48（臺灣時間）",
- "total": 600,
+ "total": 601,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 48,
   "doing": 37,
   "planning": 88,
-  "todo": 179,
+  "todo": 180,
   "rejected": 5,
   "paused": 26,
   "you": 31
@@ -3187,6 +3187,15 @@
         "name": "被車撞的人會穿進水泥牆",
         "status": "rejected",
         "note": "活著站到牆裡面，還沒修",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "V-1.6",
+        "name": "停著的車不知道地面變了，會浮著或埋住",
+        "status": "todo",
+        "note": "讀程式看到的，還沒重現；旁邊被炸或整平時會發生",
         "src": "",
         "who": "",
         "children": []
