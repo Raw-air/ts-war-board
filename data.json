@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 209,
-  "doing": 42,
+  "waiting": 210,
+  "doing": 41,
   "planning": 47,
   "todo": 86,
   "rejected": 3,
@@ -5302,10 +5302,10 @@
        {
         "id": "X-3.2",
         "name": "訊息順序測試偶爾紅",
-        "status": "doing",
-        "note": "開工了",
+        "status": "waiting",
+        "note": "同一個人連兩次、忙的時候封包掉了，都修好了，等編好測試",
         "src": "",
-        "who": "優化部",
+        "who": "",
         "children": []
        }
       ]
