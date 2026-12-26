@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 14:55（臺灣時間）",
+ "updated": "2026-12-26 14:56（臺灣時間）",
  "total": 602,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 50,
-  "doing": 42,
-  "planning": 81,
+  "doing": 43,
+  "planning": 80,
   "todo": 181,
   "rejected": 5,
   "paused": 26,
@@ -1229,10 +1229,10 @@
      {
       "id": "D-18",
       "name": "介面部要的五個提示小改句",
-      "status": "planning",
+      "status": "doing",
       "note": "五句查過：舊句都是我們寫的，文字那邊沒改過，可以改；排最後，還沒動",
       "src": "",
-      "who": "",
+      "who": "世界部",
       "children": []
      },
      {
