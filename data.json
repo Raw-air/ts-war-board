@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 43,
-  "waiting": 56,
-  "doing": 45,
+  "waiting": 57,
+  "doing": 44,
   "planning": 79,
   "todo": 178,
   "rejected": 5,
@@ -1238,10 +1238,10 @@
      {
       "id": "D-19",
       "name": "拍圖腳本拍不到手上拿步槍",
-      "status": "doing",
-      "note": "還沒修",
+      "status": "waiting",
+      "note": "步槍改成最先拍，找不到凹痕不會整支停，另加四種地面打前打後各一張；寫好等編譯",
       "src": "",
-      "who": "世界部",
+      "who": "",
       "children": []
      }
     ]
