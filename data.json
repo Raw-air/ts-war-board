@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 63,
-  "doing": 58,
+  "doing": 59,
   "planning": 73,
-  "todo": 167,
+  "todo": 166,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -3949,10 +3949,10 @@
        {
         "id": "L-2.5",
         "name": "還沒換成新煙的例外（戰機後燃器的火、空對空飛彈的白煙）",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒做；他說過全部都改",
         "src": "第 68 則",
-        "who": "",
+        "who": "優化部",
         "children": []
        },
        {
