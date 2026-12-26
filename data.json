@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 227,
+  "waiting": 228,
   "doing": 40,
   "planning": 48,
-  "todo": 77,
+  "todo": 76,
   "rejected": 2,
   "paused": 26,
   "you": 31
@@ -3928,8 +3928,8 @@
        {
         "id": "R-7.3",
         "name": "液體燃料",
-        "status": "todo",
-        "note": "這種情形還沒看過",
+        "status": "waiting",
+        "note": "火和煙前後一致寫好、挑過錯，還沒看圖",
         "src": "",
         "who": "",
         "children": []
