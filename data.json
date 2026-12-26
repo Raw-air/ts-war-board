@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:53（臺灣時間）",
+ "updated": "2026-12-26 17:54（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
   "waiting": 147,
-  "doing": 61,
+  "doing": 62,
   "planning": 48,
-  "todo": 107,
+  "todo": 106,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -2121,10 +2121,10 @@
        {
         "id": "B-2.6",
         "name": "另外 12 款包（捲頂、束口、掀蓋）怎麼打開",
-        "status": "todo",
+        "status": "doing",
         "note": "先畫圖給他看",
         "src": "",
-        "who": "",
+        "who": "生活部",
         "children": []
        },
        {
