@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 82,
-  "doing": 73,
+  "waiting": 83,
+  "doing": 72,
   "planning": 70,
   "todo": 137,
   "rejected": 5,
@@ -1239,7 +1239,7 @@
       "id": "D-19",
       "name": "拍圖腳本拍不到手上拿步槍",
       "status": "waiting",
-      "note": "步槍改成最先拍，找不到凹痕不會整支停，另加四種地面打前打後各一張；寫好等編譯",
+      "note": "交給統籌併第六包，還沒編過",
       "src": "",
       "who": "",
       "children": []
@@ -3113,10 +3113,10 @@
      {
       "id": "S-7",
       "name": "班硬闖後退不夠遠被打光",
-      "status": "doing",
-      "note": "已知毛病，排最後",
+      "status": "waiting",
+      "note": "打不贏砲塔的班會一路退到它看不到的地方；寫好了，等編譯和重跑攻堅",
       "src": "",
-      "who": "戰鬥部",
+      "who": "",
       "children": []
      },
      {
