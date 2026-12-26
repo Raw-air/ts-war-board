@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:26（臺灣時間）",
+ "updated": "2026-12-26 17:27（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 129,
-  "doing": 65,
+  "waiting": 130,
+  "doing": 64,
   "planning": 56,
   "todo": 113,
   "rejected": 5,
@@ -3600,10 +3600,10 @@
        {
         "id": "R-2.5",
         "name": "補細節和長彈身進正式版",
-        "status": "doing",
-        "note": "等的文案已在主線，可以動了",
+        "status": "waiting",
+        "note": "已在第七包，等編譯、測試和拍圖",
         "src": "",
-        "who": "戰鬥部",
+        "who": "",
         "children": []
        },
        {
