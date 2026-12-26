@@ -5,11 +5,11 @@
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 178,
+  "waiting": 179,
   "doing": 53,
   "planning": 49,
   "todo": 94,
-  "rejected": 5,
+  "rejected": 4,
   "paused": 29,
   "you": 31
  },
@@ -3286,10 +3286,10 @@
        {
         "id": "V-1.4",
         "name": "鎖著的船，沒鑰匙的人坐乘客位再換到駕駛台就能開走",
-        "status": "rejected",
-        "note": "鎖著的船，沒鑰匙的人坐乘客位再換到駕駛台就能開走，還沒修",
+        "status": "waiting",
+        "note": "鎖著的船和車，沒有鑰匙的人只能坐乘客位，換不到駕駛、砲手的位子；測試寫好了，等編譯",
         "src": "",
-        "who": "生活部",
+        "who": "",
         "children": []
        },
        {
@@ -5203,7 +5203,7 @@
         "id": "X-3.2",
         "name": "訊息順序測試偶爾紅",
         "status": "doing",
-        "note": "還沒修；不准放寬測試",
+        "note": "開工了",
         "src": "",
         "who": "優化部",
         "children": []
