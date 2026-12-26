@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 68,
-  "doing": 77,
+  "doing": 78,
   "planning": 72,
-  "todo": 144,
+  "todo": 143,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -3203,10 +3203,10 @@
        {
         "id": "S-13.1",
         "name": "地面變了沒通知士兵（下陷、晚一點才挖的核爆坑）",
-        "status": "todo",
+        "status": "doing",
         "note": "讀程式看到的，還沒重現；士兵用的掩體和高度會是舊的",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        },
        {
