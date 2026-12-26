@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 36,
   "waiting": 214,
-  "doing": 42,
-  "planning": 48,
+  "doing": 41,
+  "planning": 49,
   "todo": 81,
   "rejected": 3,
   "paused": 28,
@@ -2861,8 +2861,8 @@
      {
       "id": "K-9",
       "name": "士兵、飛機、發射接上國家（敵我、停戰、兵額）",
-      "status": "doing",
-      "note": "等國家進遊戲",
+      "status": "planning",
+      "note": "正在寫計畫：誰開的槍怎麼帶、敵我怎麼認、兵額怎麼算",
       "src": "",
       "who": "戰鬥部",
       "children": []
