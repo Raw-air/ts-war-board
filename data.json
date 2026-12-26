@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:50（臺灣時間）",
+ "updated": "2026-12-26 15:52（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 43,
-  "waiting": 61,
+  "waiting": 62,
   "doing": 56,
   "planning": 73,
-  "todo": 171,
+  "todo": 170,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -4751,8 +4751,8 @@
        {
         "id": "U-1.5",
         "name": "羅盤、座標、時間收進手錶",
-        "status": "todo",
-        "note": "還沒做，跟 U-5.2 一起做",
+        "status": "waiting",
+        "note": "寫好了等編譯：走路時畫面上不再有羅盤、座標、海拔、時間，都在手錶的方向頁",
         "src": "",
         "who": "",
         "children": []
