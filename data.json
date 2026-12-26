@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 109,
-  "doing": 66,
+  "doing": 67,
   "planning": 68,
-  "todo": 120,
+  "todo": 119,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -1155,10 +1155,10 @@
        {
         "id": "D-10.2",
         "name": "布口罩、面罩自動戴",
-        "status": "todo",
+        "status": "doing",
         "note": "統籌定了，還沒做",
         "src": "第 140 則",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        }
       ]
