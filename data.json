@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:54（臺灣時間）",
+ "updated": "2026-12-26 15:55（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 63,
-  "doing": 57,
+  "doing": 58,
   "planning": 73,
-  "todo": 168,
+  "todo": 167,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -3444,10 +3444,10 @@
        {
         "id": "V-8.1",
         "name": "飛機位置的一個漏洞",
-        "status": "todo",
+        "status": "doing",
         "note": "已知毛病，進正式版前必修；搶先版也有這個毛病",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        },
        {
