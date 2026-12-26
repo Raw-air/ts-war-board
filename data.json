@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:12（臺灣時間）",
+ "updated": "2026-12-26 15:13（臺灣時間）",
  "total": 608,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 59,
-  "doing": 43,
-  "planning": 78,
+  "doing": 44,
+  "planning": 77,
   "todo": 180,
   "rejected": 5,
   "paused": 27,
@@ -711,10 +711,10 @@
        {
         "id": "W-7.2",
         "name": "地面的標準樣本（小草叢、落葉、小石子）",
-        "status": "planning",
+        "status": "doing",
         "note": "林邊草地先停，等地面畫法定了",
         "src": "第 175 則",
-        "who": "",
+        "who": "世界部",
         "children": []
        }
       ]
