@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 80,
-  "doing": 75,
+  "waiting": 81,
+  "doing": 74,
   "planning": 70,
   "todo": 137,
   "rejected": 5,
@@ -1220,10 +1220,10 @@
      {
       "id": "D-17",
       "name": "坑裡的落葉、石子、掉落物要跟著變低",
-      "status": "doing",
-      "note": "規劃中",
+      "status": "waiting",
+      "note": "石子、背包會躺在坑底，草往坑邊變稀，落葉不留；寫好等編譯，之後拍圖看",
       "src": "",
-      "who": "世界部",
+      "who": "",
       "children": []
      },
      {
