@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 90,
-  "doing": 76,
+  "doing": 77,
   "planning": 67,
-  "todo": 130,
+  "todo": 129,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -4964,10 +4964,10 @@
      {
       "id": "U-12",
       "name": "設定的鍵位表補上左鍵和滾輪",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒改",
       "src": "",
-      "who": "",
+      "who": "介面部",
       "children": []
      }
     ]
