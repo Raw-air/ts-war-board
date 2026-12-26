@@ -1,11 +1,11 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 19:44（臺灣時間）",
+ "updated": "2026-12-26 19:45（臺灣時間）",
  "total": 618,
  "counts": {
   "done": 143,
-  "ready": 33,
-  "waiting": 201,
+  "ready": 34,
+  "waiting": 200,
   "doing": 45,
   "planning": 48,
   "todo": 86,
@@ -4769,8 +4769,8 @@
        {
         "id": "U-1.1",
         "name": "拿掉畫面上常駐的物品欄",
-        "status": "waiting",
-        "note": "給玩家的版本檢查過，等拍圖",
+        "status": "ready",
+        "note": "在第六包真的遊戲裡拍過：下面那排物品欄不見了。自動測試還沒跑",
         "src": "第 169 則",
         "who": "",
         "children": []
