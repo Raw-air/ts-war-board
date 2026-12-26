@@ -5,12 +5,12 @@
  "counts": {
   "done": 143,
   "ready": 37,
-  "waiting": 219,
+  "waiting": 220,
   "doing": 43,
   "planning": 48,
   "todo": 79,
   "rejected": 3,
-  "paused": 27,
+  "paused": 26,
   "you": 31
  },
  "statuses": [
@@ -5421,8 +5421,8 @@
        {
         "id": "Q-2.1",
         "name": "核爆後重量一次數字",
-        "status": "paused",
-        "note": "等排時段",
+        "status": "waiting",
+        "note": "走著拍會印最慢的是第幾幀，等編譯和排時段",
         "src": "",
         "who": "",
         "children": []
