@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 41,
   "waiting": 126,
-  "doing": 60,
-  "planning": 61,
+  "doing": 61,
+  "planning": 60,
   "todo": 116,
   "rejected": 5,
   "paused": 30,
@@ -1412,10 +1412,10 @@
        {
         "id": "C-2.2",
         "name": "大台機器先做好零件，擺的時候自動扣",
-        "status": "planning",
+        "status": "doing",
         "note": "規劃中",
         "src": "第 180 則",
-        "who": "",
+        "who": "生活部",
         "children": []
        },
        {
@@ -2400,7 +2400,7 @@
       "id": "B-13",
       "name": "包包背在士兵身上看得到",
       "status": "waiting",
-      "note": "寫好等編譯：士兵照兵種背不同的包，工兵掛鎬子；玩家的要先加連線欄位",
+      "note": "別人看得到你背什麼包、背上有沒有鎬子，自己的影子也照真的背的畫；併進第七包，等編譯和測試",
       "src": "",
       "who": "",
       "children": []
