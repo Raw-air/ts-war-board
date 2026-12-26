@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 69,
+  "doing": 70,
   "planning": 73,
-  "todo": 155,
+  "todo": 154,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -5507,10 +5507,10 @@
      {
       "id": "Q-13",
       "name": "設定頁在等的功能（每秒張數上限、解析度比例、看多遠、一鍵調整）",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒做；做好介面部才能放進設定頁（見 N-3.1）",
       "src": "",
-      "who": "",
+      "who": "優化部",
       "children": []
      },
      {
