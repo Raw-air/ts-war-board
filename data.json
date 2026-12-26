@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 17:48（臺灣時間）",
+ "updated": "2026-12-26 17:49（臺灣時間）",
  "total": 613,
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 139,
-  "doing": 68,
+  "waiting": 140,
+  "doing": 67,
   "planning": 48,
   "todo": 108,
   "rejected": 5,
@@ -2639,10 +2639,10 @@
        {
         "id": "K-1.2",
         "name": "建國書按「拿著走」才拿在手上",
-        "status": "doing",
-        "note": "圖定案，還沒做",
+        "status": "waiting",
+        "note": "寫好等編譯：按「拿著走」紙從下面拿上來，手上忙別的事自己收下去，照定案圖畫",
         "src": "第 60 則",
-        "who": "介面部",
+        "who": "",
         "children": []
        }
       ]
