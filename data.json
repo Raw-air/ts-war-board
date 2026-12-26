@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 155,
-  "doing": 57,
+  "doing": 58,
   "planning": 49,
-  "todo": 102,
+  "todo": 101,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -3295,10 +3295,10 @@
        {
         "id": "V-1.6",
         "name": "停著的車不知道地面變了，會浮著或埋住",
-        "status": "todo",
+        "status": "doing",
         "note": "讀程式看到的，還沒重現；旁邊被炸或整平時會發生",
         "src": "",
-        "who": "",
+        "who": "生活部",
         "children": []
        }
       ]
