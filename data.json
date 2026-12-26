@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 126,
-  "doing": 65,
+  "doing": 66,
   "planning": 58,
-  "todo": 114,
+  "todo": 113,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -4779,10 +4779,10 @@
        {
         "id": "U-2.1",
         "name": "輪盤換上新的物品圖（角度、細邊、胖的東西縮小一點）",
-        "status": "todo",
+        "status": "doing",
         "note": "等新的物品圖寫好再接",
         "src": "",
-        "who": "",
+        "who": "介面部",
         "children": []
        }
       ]
