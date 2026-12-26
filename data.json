@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 43,
   "waiting": 59,
-  "doing": 41,
-  "planning": 80,
+  "doing": 42,
+  "planning": 79,
   "todo": 180,
   "rejected": 5,
   "paused": 27,
@@ -1211,10 +1211,10 @@
      {
       "id": "D-16",
       "name": "洞外有一圈綠色硬邊",
-      "status": "planning",
+      "status": "doing",
       "note": "原因查到，跟 D-4 一起改",
       "src": "",
-      "who": "",
+      "who": "世界部",
       "children": []
      },
      {
