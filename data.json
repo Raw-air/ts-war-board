@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 19:19（臺灣時間）",
+ "updated": "2026-12-26 19:20（臺灣時間）",
  "total": 618,
  "counts": {
   "done": 143,
   "ready": 32,
-  "waiting": 197,
-  "doing": 48,
+  "waiting": 198,
+  "doing": 47,
   "planning": 49,
   "todo": 88,
   "rejected": 2,
@@ -1991,10 +1991,10 @@
        {
         "id": "E-3.3",
         "name": "手機「附近沒有基地台」那句拿掉",
-        "status": "doing",
-        "note": "還沒改",
+        "status": "waiting",
+        "note": "手機上那句話拿掉了，寫好等編譯",
         "src": "第 133 則",
-        "who": "生活部",
+        "who": "",
         "children": []
        }
       ]
