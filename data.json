@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 101,
-  "doing": 72,
+  "waiting": 102,
+  "doing": 71,
   "planning": 68,
   "todo": 122,
   "rejected": 5,
@@ -1957,10 +1957,10 @@
      {
       "id": "E-4",
       "name": "反應爐視窗（從上往下看爐心）",
-      "status": "doing",
-      "note": "四張圖定案，程式還沒寫",
+      "status": "waiting",
+      "note": "寫好了，還沒編過。小爐大爐都改成從上往下看爐心，兩邊是料和儀表，下面是燈、原因和開關",
       "src": "第 96、100、120、129 則",
-      "who": "介面部",
+      "who": "",
       "children": [
        {
         "id": "E-4.1",
