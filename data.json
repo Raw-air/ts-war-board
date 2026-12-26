@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 19:52（臺灣時間）",
+ "updated": "2026-12-26 20:05（臺灣時間）",
  "total": 620,
  "counts": {
   "done": 143,
   "ready": 36,
-  "waiting": 197,
-  "doing": 46,
+  "waiting": 196,
+  "doing": 48,
   "planning": 48,
-  "todo": 88,
+  "todo": 87,
   "rejected": 3,
   "paused": 28,
   "you": 31
@@ -2933,10 +2933,10 @@
        {
         "id": "F-1.7",
         "name": "每把槍各自記配件和耐用",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒開始",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        }
       ]
@@ -4862,8 +4862,8 @@
      {
       "id": "U-4",
       "name": "機器、背包、箱子用精緻的格子視窗（工業金屬風）",
-      "status": "waiting",
-      "note": "五種新視窗寫好等編譯",
+      "status": "doing",
+      "note": "五種新視窗的程式和外殼圖都有，但漏了沒搬進下一包；正在搬，搬完要跟概念圖一模一樣",
       "src": "第 60、63 則",
       "who": "",
       "children": [
