@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 32,
   "waiting": 184,
-  "doing": 49,
+  "doing": 50,
   "planning": 49,
-  "todo": 94,
+  "todo": 93,
   "rejected": 3,
   "paused": 29,
   "you": 31
@@ -2297,10 +2297,10 @@
        {
         "id": "B-7.1",
         "name": "別人的包要先拿空才能拿走",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒做",
         "src": "第 160 則",
-        "who": "",
+        "who": "生活部",
         "children": []
        }
       ]
