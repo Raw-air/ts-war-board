@@ -5,8 +5,8 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 117,
-  "doing": 67,
+  "waiting": 118,
+  "doing": 66,
   "planning": 63,
   "todo": 116,
   "rejected": 5,
@@ -1699,10 +1699,10 @@
      {
       "id": "C-10",
       "name": "倉庫「只收這幾樣」拿掉後變全收",
-      "status": "doing",
-      "note": "已知毛病，還沒修",
+      "status": "waiting",
+      "note": "名單拿掉最後一樣以後維持什麼都不收，不會變成全收；寫好了，等編譯和測試",
       "src": "",
-      "who": "生活部",
+      "who": "",
       "children": []
      },
      {
