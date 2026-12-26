@@ -4,10 +4,10 @@
  "total": 618,
  "counts": {
   "done": 143,
-  "ready": 33,
+  "ready": 32,
   "waiting": 202,
   "doing": 45,
-  "planning": 47,
+  "planning": 48,
   "todo": 87,
   "rejected": 2,
   "paused": 28,
@@ -4918,10 +4918,10 @@
      {
       "id": "U-7",
       "name": "還沒畫的介面（培養槽醒來、座艙、終端機、手冊、蓋東西）",
-      "status": "ready",
-      "note": "示意圖他看過，說非常好看，照這個標準做進遊戲。還沒動工",
+      "status": "planning",
+      "note": "示意圖他看過，說非常好看，照這個標準做進遊戲。程式還沒動工",
       "src": "",
-      "who": "",
+      "who": "介面部",
       "children": []
      },
      {
