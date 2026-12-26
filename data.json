@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:55（臺灣時間）",
+ "updated": "2026-12-26 15:56（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 60,
+  "doing": 61,
   "planning": 73,
-  "todo": 164,
+  "todo": 163,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -4899,10 +4899,10 @@
        {
         "id": "U-10.1",
         "name": "選單拖視窗會停住",
-        "status": "todo",
+        "status": "doing",
         "note": "必修，還沒修",
         "src": "",
-        "who": "",
+        "who": "優化部",
         "children": []
        },
        {
