@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 126,
-  "doing": 63,
+  "doing": 64,
   "planning": 59,
-  "todo": 115,
+  "todo": 114,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -3609,10 +3609,10 @@
        {
         "id": "R-2.6",
         "name": "發射車支腳螺絲可能浮空、車窗和通風口重疊",
-        "status": "todo",
+        "status": "doing",
         "note": "要拍圖確認",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        }
       ]
