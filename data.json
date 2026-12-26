@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 126,
-  "doing": 61,
+  "doing": 62,
   "planning": 60,
-  "todo": 116,
+  "todo": 115,
   "rejected": 5,
   "paused": 30,
   "you": 31
@@ -3600,10 +3600,10 @@
        {
         "id": "R-2.5",
         "name": "補細節和長彈身進正式版",
-        "status": "todo",
+        "status": "doing",
         "note": "等的文案已在主線，可以動了",
         "src": "",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        },
        {
