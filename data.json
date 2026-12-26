@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 71,
+  "waiting": 72,
   "doing": 79,
   "planning": 70,
-  "todo": 142,
+  "todo": 141,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -1341,7 +1341,7 @@
       "id": "H-6",
       "name": "雪地裡手上的工具不要變白",
       "status": "waiting",
-      "note": "手上不再變白，試拍圖確認過了，等正式編譯",
+      "note": "寫好了、換人挑過錯，等第六包合起來編",
       "src": "第 167 則",
       "who": "",
       "children": []
@@ -5534,8 +5534,8 @@
      {
       "id": "Q-16",
       "name": "聲音的「夠不夠省」測試還是紅的",
-      "status": "todo",
-      "note": "哪一批變貴還沒量",
+      "status": "waiting",
+      "note": "省掉五件重複的計算，聽到的不變；等編譯後量有沒有回到上限以內",
       "src": "",
       "who": "",
       "children": []
