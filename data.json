@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 41,
   "waiting": 90,
-  "doing": 79,
+  "doing": 80,
   "planning": 67,
-  "todo": 127,
+  "todo": 126,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -408,10 +408,10 @@
        {
         "id": "N-3.1",
         "name": "設定頁還缺的（每秒張數上限、看多遠、一鍵調整、分開的音量）",
-        "status": "todo",
+        "status": "doing",
         "note": "等功能做好一項放一項",
         "src": "",
-        "who": "",
+        "who": "介面部",
         "children": []
        },
        {
