@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 67,
+  "doing": 68,
   "planning": 73,
-  "todo": 157,
+  "todo": 156,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -1670,10 +1670,10 @@
        {
         "id": "C-8.3",
         "name": "沒打開過的箱子也要算進去",
-        "status": "todo",
+        "status": "doing",
         "note": "畫面不知道裡面有料，會說缺材料；要先打開看一次。看程式推的，還沒開遊戲確認",
         "src": "",
-        "who": "",
+        "who": "生活部",
         "children": []
        }
       ]
