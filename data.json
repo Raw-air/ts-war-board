@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 41,
   "waiting": 129,
-  "doing": 64,
-  "planning": 57,
+  "doing": 65,
+  "planning": 56,
   "todo": 113,
   "rejected": 5,
   "paused": 30,
@@ -3683,10 +3683,10 @@
        {
         "id": "R-4.2",
         "name": "分離環用「包起來的殼」",
-        "status": "planning",
+        "status": "doing",
         "note": "他選了，只有樣品",
         "src": "第 160 則",
-        "who": "",
+        "who": "戰鬥部",
         "children": []
        },
        {
