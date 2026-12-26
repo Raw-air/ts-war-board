@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 16:58（臺灣時間）",
+ "updated": "2026-12-26 17:00（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 41,
   "waiting": 112,
-  "doing": 69,
-  "planning": 62,
+  "doing": 70,
+  "planning": 61,
   "todo": 119,
   "rejected": 5,
   "paused": 30,
@@ -3657,10 +3657,10 @@
      {
       "id": "R-4",
       "name": "玩家自己拼飛彈：三層造法（現成的／換彈頭和長度／自己排分級）",
-      "status": "planning",
+      "status": "doing",
       "note": "只有計畫",
       "src": "第 125、145 則",
-      "who": "",
+      "who": "戰鬥部",
       "children": [
        {
         "id": "R-4.1",
