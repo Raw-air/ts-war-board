@@ -6,9 +6,9 @@
   "done": 143,
   "ready": 32,
   "waiting": 184,
-  "doing": 51,
+  "doing": 52,
   "planning": 49,
-  "todo": 92,
+  "todo": 91,
   "rejected": 3,
   "paused": 29,
   "you": 31
@@ -2685,10 +2685,10 @@
        {
         "id": "K-2.3",
         "name": "四種權利還沒有作用（停船、用機器、帶槍開火、帶兵）",
-        "status": "todo",
+        "status": "doing",
         "note": "畫面先收起來，等車、電網、士兵那幾條線接上",
         "src": "",
-        "who": "",
+        "who": "生活部",
         "children": []
        }
       ]
