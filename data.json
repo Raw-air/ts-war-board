@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:57（臺灣時間）",
+ "updated": "2026-12-26 15:58（臺灣時間）",
  "total": 612,
  "counts": {
   "done": 143,
   "ready": 43,
   "waiting": 64,
-  "doing": 65,
+  "doing": 67,
   "planning": 73,
-  "todo": 159,
+  "todo": 157,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -1633,10 +1633,10 @@
        {
         "id": "C-7.1",
         "name": "機械手真的會搬東西",
-        "status": "todo",
+        "status": "doing",
         "note": "現在蓋得出來但什麼都不搬，有電時還寫「正常」，會騙到玩家",
         "src": "",
-        "who": "",
+        "who": "生活部",
         "children": []
        }
       ]
@@ -4944,10 +4944,10 @@
        {
         "id": "U-10.6",
         "name": "存圖那一幀被算進去",
-        "status": "todo",
+        "status": "doing",
         "note": "必修，還沒修",
         "src": "",
-        "who": "",
+        "who": "優化部",
         "children": []
        }
       ]
