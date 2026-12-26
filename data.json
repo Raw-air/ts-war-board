@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 43,
   "waiting": 59,
-  "doing": 42,
-  "planning": 79,
+  "doing": 43,
+  "planning": 78,
   "todo": 180,
   "rejected": 5,
   "paused": 27,
@@ -1220,10 +1220,10 @@
      {
       "id": "D-17",
       "name": "坑裡的落葉、石子、掉落物要跟著變低",
-      "status": "planning",
+      "status": "doing",
       "note": "規劃中",
       "src": "",
-      "who": "",
+      "who": "世界部",
       "children": []
      },
      {
