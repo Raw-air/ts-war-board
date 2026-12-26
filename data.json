@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 43,
-  "waiting": 63,
+  "waiting": 64,
   "doing": 59,
   "planning": 73,
-  "todo": 166,
+  "todo": 165,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -4827,8 +4827,8 @@
      {
       "id": "U-5",
       "name": "走路時有目標才出現箭頭",
-      "status": "todo",
-      "note": "做了一半：有目標時羅盤下多一個小三角和一行字；但羅盤、座標、時間還是一直都在",
+      "status": "waiting",
+      "note": "寫好了等編譯：走路時有目標才出現一個箭頭，常駐的羅盤收掉了",
       "src": "第 60 則",
       "who": "",
       "children": [
