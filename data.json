@@ -1,11 +1,11 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態（2026-12-26）",
- "updated": "2026-12-26 15:00（臺灣時間）",
- "total": 604,
+ "updated": "2026-12-26 15:01（臺灣時間）",
+ "total": 605,
  "counts": {
   "done": 143,
   "ready": 43,
-  "waiting": 53,
+  "waiting": 54,
   "doing": 46,
   "planning": 79,
   "todo": 178,
@@ -2717,6 +2717,15 @@
         "status": "waiting",
         "note": "他選的（原本 1 天）；寫好，加了測試，還沒編過",
         "src": "第 199 則",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "K-7.3",
+        "name": "被開除的人看到的等待時間寫錯",
+        "status": "waiting",
+        "note": "以前寫一天，其實是 3 小時；改成照真的時間寫，還沒編過",
+        "src": "",
         "who": "",
         "children": []
        }
