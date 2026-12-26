@@ -6,8 +6,8 @@
   "done": 143,
   "ready": 41,
   "waiting": 138,
-  "doing": 68,
-  "planning": 49,
+  "doing": 69,
+  "planning": 48,
   "todo": 108,
   "rejected": 5,
   "paused": 30,
@@ -2639,10 +2639,10 @@
        {
         "id": "K-1.2",
         "name": "建國書按「拿著走」才拿在手上",
-        "status": "planning",
+        "status": "doing",
         "note": "圖定案，還沒做",
         "src": "第 60 則",
-        "who": "",
+        "who": "介面部",
         "children": []
        }
       ]
