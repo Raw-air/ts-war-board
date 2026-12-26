@@ -5,10 +5,10 @@
  "counts": {
   "done": 143,
   "ready": 42,
-  "waiting": 85,
+  "waiting": 86,
   "doing": 75,
   "planning": 67,
-  "todo": 135,
+  "todo": 134,
   "rejected": 5,
   "paused": 30,
   "you": 30
@@ -3462,8 +3462,8 @@
        {
         "id": "V-8.3",
         "name": "一個人的第二把鑰匙：旁邊那枚剛壞時，好的會射出去",
-        "status": "todo",
-        "note": "還沒修；沒重現過",
+        "status": "waiting",
+        "note": "修好了：轉第二把的時候旁邊那枚壞了，好的不會自己射出去；測試寫好還沒跑",
         "src": "",
         "who": "",
         "children": []
