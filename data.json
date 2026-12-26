@@ -5,9 +5,9 @@
  "counts": {
   "done": 143,
   "ready": 41,
-  "waiting": 111,
+  "waiting": 112,
   "doing": 68,
-  "planning": 65,
+  "planning": 64,
   "todo": 119,
   "rejected": 5,
   "paused": 30,
@@ -446,10 +446,10 @@
      {
       "id": "N-6",
       "name": "朋友加入時自己選：出生在主人旁邊或隨機",
-      "status": "doing",
-      "note": "只有要求，還沒做",
+      "status": "waiting",
+      "note": "寫好了等編譯：朋友第一次來先選主人旁邊或隨機，伺服器找安全的空地，不能選的時候說得出原因；連線格式有變，要新的版本號",
       "src": "第 132 則",
-      "who": "生活部",
+      "who": "",
       "children": []
      },
      {
@@ -4300,8 +4300,8 @@
        {
         "id": "A-2.2",
         "name": "湧浪",
-        "status": "planning",
-        "note": "規劃中；分法等計畫寫完再定",
+        "status": "doing",
+        "note": "岸邊的做了，外海的長浪和白頭浪下一階段",
         "src": "",
         "who": "",
         "children": []
