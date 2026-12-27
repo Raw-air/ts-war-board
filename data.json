@@ -6,9 +6,9 @@
   "done": 185,
   "ready": 36,
   "waiting": 195,
-  "doing": 44,
+  "doing": 45,
   "planning": 48,
-  "todo": 78,
+  "todo": 77,
   "rejected": 2,
   "paused": 26,
   "you": 32
@@ -1439,10 +1439,10 @@
        {
         "id": "H-9.5",
         "name": "挖東西、砍東西時，畫面中間的圓形進度條拿掉",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒開始",
         "src": "第 222 則",
-        "who": "",
+        "who": "世界部",
         "children": []
        },
        {
