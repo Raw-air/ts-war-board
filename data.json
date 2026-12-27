@@ -6,9 +6,9 @@
   "done": 185,
   "ready": 36,
   "waiting": 195,
-  "doing": 43,
+  "doing": 44,
   "planning": 48,
-  "todo": 79,
+  "todo": 78,
   "rejected": 2,
   "paused": 26,
   "you": 32
@@ -1854,10 +1854,10 @@
      {
       "id": "C-15",
       "name": "蓋東西放下去馬上出現，不用等",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒開始",
       "src": "第 222 則",
-      "who": "",
+      "who": "生活部",
       "children": []
      }
     ]
