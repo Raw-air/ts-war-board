@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-27 23:17（臺灣時間）",
- "total": 641,
+ "updated": "2026-12-27 23:48（臺灣時間）",
+ "total": 642,
  "counts": {
   "done": 185,
   "ready": 37,
   "waiting": 196,
   "doing": 39,
   "planning": 48,
-  "todo": 76,
+  "todo": 77,
   "rejected": 2,
   "paused": 26,
   "you": 32
@@ -1433,6 +1433,15 @@
         "status": "ready",
         "note": "砍樹、挖地的按鍵和數量牌收掉了；撿東西、被埋住、蓋東西、教學還有提示",
         "src": "第 218 則",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "H-9.5",
+        "name": "挖東西、砍東西時，畫面中間的圓形進度條拿掉",
+        "status": "todo",
+        "note": "還沒開始",
+        "src": "第 222 則",
         "who": "",
         "children": []
        }
