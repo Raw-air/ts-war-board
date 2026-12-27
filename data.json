@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-28 01:40（臺灣時間）",
+ "updated": "2026-12-28 05:12（臺灣時間）",
  "total": 646,
  "counts": {
   "done": 185,
-  "ready": 36,
+  "ready": 37,
   "waiting": 195,
-  "doing": 47,
+  "doing": 46,
   "planning": 48,
   "todo": 76,
   "rejected": 2,
@@ -1412,10 +1412,10 @@
        {
         "id": "H-9.2",
         "name": "揮工具不要生硬",
-        "status": "doing",
-        "note": "接著做：他試玩後說砍樹和採礦的手部動作還是太假，要重做",
+        "status": "ready",
+        "note": "編過、測過，已做成試玩版，等使用者試玩",
         "src": "第 218 則",
-        "who": "世界部",
+        "who": "",
         "children": []
        },
        {
