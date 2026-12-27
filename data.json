@@ -4,9 +4,9 @@
  "total": 646,
  "counts": {
   "done": 185,
-  "ready": 38,
+  "ready": 39,
   "waiting": 195,
-  "doing": 44,
+  "doing": 43,
   "planning": 48,
   "todo": 76,
   "rejected": 2,
@@ -1439,10 +1439,10 @@
        {
         "id": "H-9.5",
         "name": "挖東西、砍東西時，畫面中間的圓形進度條拿掉",
-        "status": "doing",
-        "note": "還沒開始",
+        "status": "ready",
+        "note": "拿掉了，在試玩版裡",
         "src": "第 222 則",
-        "who": "世界部",
+        "who": "",
         "children": []
        },
        {
