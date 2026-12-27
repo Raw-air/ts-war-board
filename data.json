@@ -6,9 +6,9 @@
   "done": 185,
   "ready": 36,
   "waiting": 196,
-  "doing": 40,
+  "doing": 41,
   "planning": 48,
-  "todo": 81,
+  "todo": 80,
   "rejected": 2,
   "paused": 26,
   "you": 32
@@ -5117,10 +5117,10 @@
        {
         "id": "U-7.2",
         "name": "蓋東西的選單（藍圖夾）",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒開始",
         "src": "第 207、222 則",
-        "who": "",
+        "who": "介面部",
         "children": []
        }
       ]
