@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-27 23:48（臺灣時間）",
- "total": 643,
+ "updated": "2026-12-27 23:49（臺灣時間）",
+ "total": 644,
  "counts": {
   "done": 185,
   "ready": 37,
   "waiting": 196,
   "doing": 39,
   "planning": 48,
-  "todo": 78,
+  "todo": 79,
   "rejected": 2,
   "paused": 26,
   "you": 32
@@ -1848,6 +1848,15 @@
       "status": "waiting",
       "note": "寫好了，還沒編過：地基照圖埋進地裡，整張埋在地裡的圖不再讓地矮下去；兩張太大的圖要分開蓋",
       "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "C-15",
+      "name": "蓋東西放下去馬上出現，不用等",
+      "status": "todo",
+      "note": "還沒開始",
+      "src": "第 222 則",
       "who": "",
       "children": []
      }
