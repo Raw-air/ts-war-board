@@ -6,9 +6,9 @@
   "done": 185,
   "ready": 36,
   "waiting": 196,
-  "doing": 41,
+  "doing": 42,
   "planning": 48,
-  "todo": 80,
+  "todo": 79,
   "rejected": 2,
   "paused": 26,
   "you": 32
@@ -5108,10 +5108,10 @@
        {
         "id": "U-7.1",
         "name": "蓋東西放下去的畫面（綠的放得下、紅的放不下、按鍵熟了就收起來）",
-        "status": "todo",
+        "status": "doing",
         "note": "還沒開始",
         "src": "第 207、222 則",
-        "who": "",
+        "who": "介面部",
         "children": []
        },
        {
