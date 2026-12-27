@@ -4,12 +4,12 @@
  "total": 646,
  "counts": {
   "done": 185,
-  "ready": 37,
+  "ready": 36,
   "waiting": 196,
   "doing": 39,
   "planning": 48,
   "todo": 81,
-  "rejected": 2,
+  "rejected": 3,
   "paused": 26,
   "you": 32
  },
@@ -1412,8 +1412,8 @@
        {
         "id": "H-9.2",
         "name": "揮工具不要生硬",
-        "status": "ready",
-        "note": "有蓄力、加速、撞擊回彈、收手；走路和其他動作沒有動",
+        "status": "rejected",
+        "note": "他試玩後說砍樹和採礦的手部動作還是太假，要重做",
         "src": "第 218 則",
         "who": "",
         "children": []
