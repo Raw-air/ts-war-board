@@ -4,9 +4,9 @@
  "total": 646,
  "counts": {
   "done": 185,
-  "ready": 37,
+  "ready": 38,
   "waiting": 195,
-  "doing": 46,
+  "doing": 45,
   "planning": 48,
   "todo": 76,
   "rejected": 2,
@@ -5117,10 +5117,10 @@
        {
         "id": "U-7.2",
         "name": "蓋東西的選單（藍圖夾）",
-        "status": "doing",
-        "note": "還沒開始",
+        "status": "ready",
+        "note": "藍圖夾選單編過、測過，在試玩版裡",
         "src": "第 207、222 則",
-        "who": "介面部",
+        "who": "",
         "children": []
        }
       ]
