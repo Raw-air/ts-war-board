@@ -1,17 +1,17 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-28 05:12（臺灣時間）",
+ "updated": "2026-12-28 05:13（臺灣時間）",
  "total": 646,
  "counts": {
   "done": 185,
   "ready": 38,
   "waiting": 195,
-  "doing": 45,
+  "doing": 44,
   "planning": 48,
   "todo": 76,
   "rejected": 2,
   "paused": 25,
-  "you": 32
+  "you": 33
  },
  "statuses": [
   {
@@ -2002,8 +2002,8 @@
      {
       "id": "M-7",
       "name": "建築零件的外形",
-      "status": "doing",
-      "note": "使用者第 224 則點名要做：全部建築零件至少要像選單示意圖裡的零件那麼細。蓋房子這類 257 個，先做木頭和石頭那一批",
+      "status": "you",
+      "note": "木頭和石頭重畫好了，等使用者說精細度可不可以，再做其他材質",
       "src": "",
       "who": "統籌",
       "children": []
