@@ -4,9 +4,9 @@
  "total": 646,
  "counts": {
   "done": 185,
-  "ready": 40,
+  "ready": 41,
   "waiting": 195,
-  "doing": 42,
+  "doing": 41,
   "planning": 48,
   "todo": 76,
   "rejected": 2,
@@ -353,10 +353,10 @@
      {
       "id": "N-1",
       "name": "新主畫面「指揮所」（桌上小世界會翻面、偶爾被飛彈和迷你核彈炸）",
-      "status": "doing",
-      "note": "接著做：寫好了，跟新主畫面併在一起，等編譯和測試",
+      "status": "ready",
+      "note": "新主畫面在試玩版裡，等使用者試玩",
       "src": "第 147、160 則",
-      "who": "介面部",
+      "who": "",
       "children": [
        {
         "id": "N-1.1",
