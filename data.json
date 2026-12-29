@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-29 21:56（臺灣時間）",
- "total": 663,
+ "total": 664,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 194,
   "doing": 43,
   "planning": 49,
-  "todo": 91,
+  "todo": 92,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -1068,6 +1068,15 @@
        {
         "id": "W-15.15",
         "name": "電網、電纜、無線電過接縫",
+        "status": "todo",
+        "note": "還沒開始",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "W-15.16",
+        "name": "測試和工具清掉「地圖邊」的假設",
         "status": "todo",
         "note": "還沒開始",
         "src": "",
