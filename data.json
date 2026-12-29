@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-29 21:54（臺灣時間）",
- "total": 656,
+ "updated": "2026-12-29 21:55（臺灣時間）",
+ "total": 657,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 194,
   "doing": 43,
   "planning": 49,
-  "todo": 84,
+  "todo": 85,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -1007,6 +1007,15 @@
         "name": "走路、游泳、降落傘過接縫",
         "status": "todo",
         "note": "還沒開始；第一步先停在邊上",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "W-15.9",
+        "name": "士兵和尋路過接縫",
+        "status": "todo",
+        "note": "還沒開始；接縫全是海，影響小",
         "src": "",
         "who": "",
         "children": []
