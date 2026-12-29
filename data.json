@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-29 21:56（臺灣時間）",
- "total": 661,
+ "total": 662,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 194,
   "doing": 43,
   "planning": 49,
-  "todo": 89,
+  "todo": 90,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -1052,6 +1052,15 @@
         "name": "颱風和霧繞著走",
         "status": "todo",
         "note": "還沒開始；現在颱風從地圖外進來再出去",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "W-15.14",
+        "name": "樹、草、泥、坑道、工地燈過接縫",
+        "status": "todo",
+        "note": "還沒開始；陸地離接縫五公里，有人在海上蓋東西才需要",
         "src": "",
         "who": "",
         "children": []
