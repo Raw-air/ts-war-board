@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-29 21:53（臺灣時間）",
- "total": 653,
+ "updated": "2026-12-29 21:54（臺灣時間）",
+ "total": 654,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 194,
   "doing": 43,
   "planning": 49,
-  "todo": 81,
+  "todo": 82,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -980,6 +980,15 @@
         "name": "隔著接縫看得到河和路",
         "status": "todo",
         "note": "還沒開始；高空過接縫時另一邊的河和路會突然出現",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "W-15.6",
+        "name": "船過接縫",
+        "status": "todo",
+        "note": "還沒開始；現在有隱形牆，要拿掉、航線走近路",
         "src": "",
         "who": "",
         "children": []
