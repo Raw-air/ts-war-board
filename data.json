@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-29 20:35（臺灣時間）",
- "total": 647,
+ "updated": "2026-12-29 20:43（臺灣時間）",
+ "total": 648,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 194,
   "doing": 43,
   "planning": 48,
-  "todo": 76,
+  "todo": 77,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -928,6 +928,15 @@
       "status": "done",
       "note": "第六包玩得到；沒人實際驗收過",
       "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "W-15",
+      "name": "世界沒有邊界：像地球一樣可以繞一圈，走路、飛行、飛彈都繞得回來",
+      "status": "todo",
+      "note": "使用者 12/29 說的；還沒查現在的地圖有沒有邊、要改多少，還沒開始",
+      "src": "第 233 則",
       "who": "",
       "children": []
      }
