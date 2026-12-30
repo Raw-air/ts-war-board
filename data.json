@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-31 02:33（臺灣時間）",
- "total": 700,
+ "total": 701,
  "counts": {
   "done": 185,
   "ready": 42,
   "waiting": 216,
   "doing": 57,
   "planning": 48,
-  "todo": 92,
+  "todo": 93,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -5575,6 +5575,15 @@
       "status": "planning",
       "note": "手冊風排進 Alpha 第一波（A9），目標圖和 54 張底圖放進 …，等雲端對話接",
       "src": "第 236 則",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "U-14",
+      "name": "全部視窗改成沈浸式的樣子，用同一套元件和同一種手感",
+      "status": "todo",
+      "note": "交代文件寫好（施工大隊），等使用者開；手冊和背包合好的那一支是它的底",
+      "src": "",
       "who": "",
       "children": []
      }
