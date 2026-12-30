@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-30 18:37（臺灣時間）",
- "total": 689,
+ "total": 690,
  "counts": {
   "done": 185,
   "ready": 42,
   "waiting": 213,
   "doing": 54,
   "planning": 49,
-  "todo": 86,
+  "todo": 87,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -4692,6 +4692,15 @@
       "status": "paused",
       "note": "隨預告片交出去；遊戲裡見 L-1",
       "src": "第 34 則",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "L-11",
+      "name": "畫風可以在設定裡換；預設戰地磨損（鏽、掉漆、泥巴由遊戲畫上去）",
+      "status": "todo",
+      "note": "第 250 則定案；磨損的畫法還沒寫；先做戰地磨損和工業標準兩種",
+      "src": "",
       "who": "",
       "children": []
      }
