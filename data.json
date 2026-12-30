@@ -5,10 +5,10 @@
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 208,
+  "waiting": 209,
   "doing": 48,
   "planning": 51,
-  "todo": 87,
+  "todo": 86,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -1059,8 +1059,8 @@
        {
         "id": "W-15.13",
         "name": "颱風和霧繞著走",
-        "status": "todo",
-        "note": "兩個做法寫好等使用者選：甲、在海上生出來再在海上散掉（建議）；乙、繞著世界一直走一兩天。程式沒動",
+        "status": "waiting",
+        "note": "寫好了，還沒編過；先照甲：在海上長出來、在海上散掉，使用者可以換成乙",
         "src": "",
         "who": "",
         "children": []
