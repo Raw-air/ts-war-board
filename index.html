@@ -212,12 +212,12 @@ footer p + p { margin-top: 6px; }
     }
     if (c.stage === 'live' && c.made < c.total) f.appendChild(el('span', '', '還在補一些細節'));
     if (c.stage === 'doing') {
-      if (c.made) {
+      if (c.made && !c.testing) {
         var m = el('span', 'meter'), i = el('i');
         i.style.width = Math.round(100 * c.made / c.total) + '%';
         m.appendChild(i); f.appendChild(m);
       }
-      f.appendChild(el('span', '', c.made ? c.total + ' 件做好 ' + c.made + ' 件' : '剛開始做'));
+      f.appendChild(el('span', '', c.testing ? '已經寫好，還在測' : c.made ? c.total + ' 件寫好 ' + c.made + ' 件' : '剛開始做'));
     }
     n.appendChild(f);
     return n;
