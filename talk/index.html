@@ -40,6 +40,8 @@ body:not([data-view=chat]) #chat,body:not([data-view=ask]) #ask,body:not([data-v
 #team h3{margin:10px 0 0;font-size:15px;color:var(--soft)}
 .tc{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--me);border-radius:10px;padding:12px 16px;display:flex;flex-direction:column;gap:4px}
 .tc.idle{border-left-color:var(--hit)}
+.tag{font-size:12px;font-weight:700;border-radius:10px;padding:1px 9px;background:var(--hit);color:#fff;white-space:nowrap}
+.tag.ok{background:var(--me);color:var(--meink)}
 .tc.gone{border-left-color:var(--line);opacity:.8}
 .tc .hd{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .tc .hd b{font-size:17px}
@@ -186,7 +188,7 @@ function drawNav(){
 }
 function showMsg(m){
   const q=$('#q').value.trim();
-  if(pick!=='全部'&&m.from!==pick&&m.to!==pick)return false;
+  if(pick!=='全部'&&m.from!==pick&&!m.to.split(/[,，、]/).includes(pick))return false;
   if(q&&!(m.title+m.body+m.from+m.to).includes(q))return false;return true}
 function draw(jump){
   const end=atEnd();drawNav();
@@ -266,9 +268,11 @@ let askSig='',meets={},mpick='',meetSig='',teamList=[],teamSig='',todoSum={};
 const ST={done:['✅','玩得到了'],ready:['🟢','做好了，還沒進遊戲'],waiting:['🟡','寫好，等編譯或測試'],doing:['🔵','正在做'],planning:['⚪','規劃中'],todo:['⬜','還沒開始'],rejected:['🔴','退回重做'],paused:['⏸','擱著'],you:['👉','等你決定']};
 function ago(w){if(!w)return'';const m=w.match(/(\d+)\/(\d+) (\d+):(\d+)/);if(!m)return'';const n=new Date(),d=new Date(n.getFullYear(),m[1]-1,+m[2],+m[3],+m[4]);
   let h=(n-d)/36e5;if(h<-24)h+=365*24;return h<1?'不到一小時前':h<24?Math.floor(h)+' 小時前':Math.floor(h/24)+' 天前'}
+const isStale=t=>t.state==='在隊'&&(t.stale!==undefined?!!t.stale:(!t.last||!/小時前|不到/.test(ago(t.last))||parseInt(ago(t.last))>=6));
 function drawTeam(){
   const box=$('#team');box.textContent='';
   const live=teamList.filter(t=>t.state==='在隊'),gone=teamList.filter(t=>t.state!=='在隊');
+  if(live.length){const n=f=>live.filter(f).length;box.append(el('div','',`該叫醒 ${n(isStale)} 隊｜有未回 ${n(t=>t.waiting)} 隊｜可以收 ${n(t=>t.close)} 隊`))}
   box.append(el('p','lead',`現在 ${live.length} 隊在隊上，${gone.length} 隊已封存。封存的資料都留著，之後的人查得到。`));
   if(todoSum&&todoSum.total){const c=todoSum.counts||{},bar=el('div','sumbar');
     bar.append(el('b','',`待辦清單共 ${todoSum.total} 項：`));
@@ -276,15 +280,17 @@ function drawTeam(){
     const a1=el('a','','白話路線圖');a1.href='https://raw-air.github.io/ts-war-board/';a1.target='_blank';a1.rel='noopener';
     const a2=el('a','','完整清單');a2.href='https://raw-air.github.io/ts-war-board/tech.html';a2.target='_blank';a2.rel='noopener';
     bar.append(a1,a2);box.append(bar)}
-  const mk=t=>{const stale=t.state==='在隊'&&(!t.last||!/小時前|不到/.test(ago(t.last))||parseInt(ago(t.last))>=6);
+  const mk=t=>{const stale=isStale(t);
     const c=el('div','tc'+(t.state!=='在隊'?' gone':stale?' idle':'')),hd=el('div','hd');
-    hd.append(el('b','',t.code),el('span','pill',t.state!=='在隊'?'已封存':stale?(t.last?'很久沒出現':'還沒說過話'):'在做'));
+    hd.append(el('b','',t.code),el('span',stale?'tag':'pill',t.state!=='在隊'?'已封存':stale?'很久沒出現':t.last?'在做':'還沒說過話'));
+    if(t.state==='在隊'&&t.waiting)hd.append(el('span','tag',`${t.waiting} 則還沒回`));
+    if(t.state==='在隊'&&t.close)hd.append(el('span','tag ok','可以收'));
     if(t.last)hd.append(el('span','msg','最後出現 '+t.last+'（'+ago(t.last)+'）'));c.append(hd);
     if(t.does)c.append(el('div','',t.does));
     for(const d of (t.todo||[])){const r=el('div','td'),st=ST[d.status]||['',''];
       r.append(el('b','',`${st[0]} ${d.id}`),el('div','',d.name));if(d.note||st[1])r.append(el('span','',st[1]+(d.note?'：'+d.note:'')));c.append(r)}
     if(t.state==='在隊'&&!(t.todo||[]).length)c.append(el('div','ln','待辦清單上還沒有對到編號'));
-    for(const [k,l] of [['branch','分支'],['owns','管的檔'],['sheet','狀態表'],['joined','加入']])if(t[k]){const d=el('div','ln',l+'：');d.append(el('i','',t[k]));c.append(d)}
+    for(const [k,l] of [['chat','對話'],['branch','分支'],['owns','管的檔'],['sheet','狀態表'],['joined','加入']])if(t[k]){const d=el('div','ln',l+'：');d.append(el('i','',t[k]));c.append(d)}
     if(t.note){const dt=el('details'),sm=el('summary','',t.state!=='在隊'?'看交接':'看紀錄');dt.append(sm,el('div','',t.note));c.append(dt)}
     return c};
   if(!teamList.length){box.append(el('p','empty','名單還是空的。'));return}
@@ -299,6 +305,7 @@ function drawMeet(){
   const mt=meets[mpick],says=mt.turns.filter(t=>t.kind==='say');
   $('#mstat').textContent=mt.done?`已有決議，${says.length} 則發言`:`進行中，${says.length} 則發言`;
   const box=$('#mbody');box.textContent='';box.style.cssText='display:flex;flex-direction:column;gap:10px';
+  if(mt.who)box.append(el('div','msg','出席：'+mt.who));
   let rd=-1;
   for(const t of mt.turns){
     if(t.kind==='say'&&t.round!==rd){rd=t.round;box.append(el('div','rd',rd===1?'第一輪：每一隊講自己的':'第二輪：互相回應'))}
@@ -324,7 +331,7 @@ function apply(j){
   if(j.ask){const na={questions:j.ask.questions||[],answers:j.ask.answers||{}};
     for(const id in mine){if(na.answers[id])delete mine[id];else na.answers[id]=mine[id]}
     const sg=JSON.stringify(na);if(sg!==askSig){askSig=sg;ask=na;for(const id in ask.answers){if(!editing[id]){delete drafts[id];delete sent[id]}}keep();drawAsk()}}
-  {const mm={};for(const k in (j.meets||{})){const v=j.meets[k];if(v)mm[String(k).replace(/^m/,'')]={title:v.title||'',done:!!v.done,turns:v.turns||[]}}
+  {const mm={};for(const k in (j.meets||{})){const v=j.meets[k];if(v)mm[String(k).replace(/^m/,'')]={title:v.title||'',done:!!v.done,who:v.who||'',turns:v.turns||[]}}
    const ms=JSON.stringify(mm);if(ms!==meetSig){meetSig=ms;meets=mm;drawMeet()}}
   {const tl=Array.isArray(j.teams)?j.teams:Object.values(j.teams||{}),ts=JSON.stringify([tl,j.todo||{}]);if(ts!==teamSig){teamSig=ts;teamList=tl;todoSum=j.todo||{};drawTeam()}}
   if(all.length||j.ok)first=false;
