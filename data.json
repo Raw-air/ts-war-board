@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 10:38（臺灣時間）",
- "total": 674,
+ "updated": "2026-12-30 10:39（臺灣時間）",
+ "total": 675,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 194,
   "doing": 46,
   "planning": 51,
-  "todo": 97,
+  "todo": 98,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -6034,6 +6034,15 @@
         "name": "通知不要蓋住視窗的標題和說明",
         "status": "todo",
         "note": "實機看到的：右上角通知蓋住徒手做面板和工作檯視窗的標題",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "Q-18.4",
+        "name": "白樺樹幹上的黑斑是凸出來的方塊",
+        "status": "todo",
+        "note": "獨立審查挑出來的；還沒查",
         "src": "",
         "who": "",
         "children": []
