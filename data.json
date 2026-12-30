@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 12:15（臺灣時間）",
+ "updated": "2026-12-30 12:44（臺灣時間）",
  "total": 680,
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 203,
+  "waiting": 204,
   "doing": 48,
   "planning": 51,
-  "todo": 92,
+  "todo": 91,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -978,8 +978,8 @@
        {
         "id": "W-15.4",
         "name": "隔著接縫互相看得到",
-        "status": "todo",
-        "note": "還沒開始；現在兩個人在接縫兩邊會互相消失；要量一千人時的成本",
+        "status": "waiting",
+        "note": "寫好了，還沒編過",
         "src": "",
         "who": "",
         "children": []
