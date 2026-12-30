@@ -5,10 +5,10 @@
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 206,
+  "waiting": 207,
   "doing": 48,
   "planning": 51,
-  "todo": 89,
+  "todo": 88,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -1014,8 +1014,8 @@
        {
         "id": "W-15.8",
         "name": "走路、游泳、降落傘過接縫",
-        "status": "todo",
-        "note": "還沒開始；第一步先停在邊上",
+        "status": "waiting",
+        "note": "寫好了，還沒編過",
         "src": "",
         "who": "",
         "children": []
