@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 15:43（臺灣時間）",
- "total": 683,
+ "updated": "2026-12-30 15:46（臺灣時間）",
+ "total": 684,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 209,
-  "doing": 54,
+  "doing": 55,
   "planning": 49,
   "todo": 85,
   "rejected": 2,
@@ -1729,6 +1729,15 @@
          {
           "id": "C-2.6.3",
           "name": "小發電機：燒燃料發電接電網",
+          "status": "doing",
+          "note": "Alpha 第一波，整台做：模型、動畫、聲音、效果、用途（…）",
+          "src": "",
+          "who": "",
+          "children": []
+         },
+         {
+          "id": "C-2.6.4",
+          "name": "小鑽機（採礦機）：架在礦上自己鑽",
           "status": "doing",
           "note": "Alpha 第一波，整台做：模型、動畫、聲音、效果、用途（…）",
           "src": "",
