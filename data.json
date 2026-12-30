@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 18:35（臺灣時間）",
- "total": 687,
+ "updated": "2026-12-30 18:37（臺灣時間）",
+ "total": 688,
  "counts": {
   "done": 185,
   "ready": 42,
   "waiting": 213,
-  "doing": 53,
+  "doing": 54,
   "planning": 49,
   "todo": 85,
   "rejected": 2,
@@ -3655,6 +3655,15 @@
         "children": []
        }
       ]
+     },
+     {
+      "id": "S-14",
+      "name": "遺跡哨站：野外有守衛機和廢墟砲塔看守的小據點，打下來有機槍和零件箱",
+      "status": "doing",
+      "note": "Alpha 第二波，雲端在做；單人也有仗打，開世界時可關（…）",
+      "src": "",
+      "who": "",
+      "children": []
      }
     ]
    },
