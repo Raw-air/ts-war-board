@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 12:44（臺灣時間）",
+ "updated": "2026-12-30 12:45（臺灣時間）",
  "total": 680,
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 205,
+  "waiting": 206,
   "doing": 48,
   "planning": 51,
-  "todo": 90,
+  "todo": 89,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -1005,8 +1005,8 @@
        {
         "id": "W-15.7",
         "name": "車過接縫",
-        "status": "todo",
-        "note": "車的索引和撞車已經兩邊相連，寫好沒編過；開過邊會停住的地方還沒改",
+        "status": "waiting",
+        "note": "寫好了，還沒編過；車還沒接進遊戲",
         "src": "",
         "who": "",
         "children": []
