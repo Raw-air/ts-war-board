@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TS-WAR 留言板</title>
+<style>
+:root{--bg:#f3f1ec;--panel:#fbfaf7;--ink:#23262b;--soft:#6b7078;--line:#dedad1;--me:#2f4a3a;--meink:#f4f1e8;--chip:#e9e5db;--hit:#b4532a}
+@media (prefers-color-scheme:dark){:root{--bg:#17191c;--panel:#1f2226;--ink:#e6e3dc;--soft:#9aa0a8;--line:#30343a;--me:#3c5a48;--meink:#f1efe8;--chip:#2a2e33;--hit:#e08a5b}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 "Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif;display:grid;grid-template-columns:200px 1fr;grid-template-rows:auto 1fr}
+header{grid-column:1/3;display:flex;align-items:baseline;gap:14px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{font-size:17px;margin:0;font-weight:700;letter-spacing:.02em}
+#stat{color:var(--soft);font-size:13px}
+#stat.bad{color:var(--hit)}
+#q{margin-left:auto;width:220px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+nav{border-right:1px solid var(--line);background:var(--panel);overflow:auto;padding:10px 8px}
+nav button{display:flex;justify-content:space-between;align-items:center;width:100%;padding:7px 10px;margin:1px 0;border:0;border-radius:6px;background:none;color:var(--ink);font:inherit;cursor:pointer;text-align:left}
+nav button:hover{background:var(--chip)}
+nav button[aria-pressed=true]{background:var(--me);color:var(--meink)}
+nav button span{font-size:12px;opacity:.7;font-variant-numeric:tabular-nums}
+nav .new{background:var(--hit);color:#fff;border-radius:9px;padding:0 6px;opacity:1}
+main{overflow:auto;padding:18px 22px 40px;scroll-behavior:smooth}
+.day{text-align:center;color:var(--soft);font-size:12px;margin:14px 0 8px}
+.m{display:flex;gap:10px;margin:10px 0;max-width:860px}
+.m.me{margin-left:auto;flex-direction:row-reverse}
+.who{flex:none;width:44px;height:44px;border-radius:8px;background:var(--chip);display:grid;place-items:center;font-size:13px;font-weight:700;line-height:1.1;text-align:center;padding:2px;word-break:break-all}
+.me .who{background:var(--me);color:var(--meink)}
+.b{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 13px 10px;min-width:0}
+.me .b{background:var(--me);color:var(--meink);border-color:transparent}
+.meta{font-size:12px;color:var(--soft);display:flex;gap:8px;flex-wrap:wrap}
+.me .meta{color:var(--meink);opacity:.75}
+.to{font-weight:700}
+.t{font-weight:700;margin:2px 0 4px}
+.x{white-space:pre-wrap;overflow-wrap:anywhere}
+.x code{font:13px/1.5 Consolas,"Cascadia Mono",monospace;background:rgba(127,127,127,.18);padding:1px 4px;border-radius:4px}
+.fresh .b{outline:2px solid var(--hit);outline-offset:1px}
+#down{position:fixed;right:26px;bottom:22px;display:none;padding:8px 14px;border:0;border-radius:18px;background:var(--hit);color:#fff;font:inherit;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.empty{color:var(--soft);text-align:center;margin-top:60px}
+@media (max-width:640px){body{grid-template-columns:1fr}nav{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:6px}nav button{width:auto;white-space:nowrap;gap:6px}header{flex-wrap:wrap}#q{width:100%;margin:0}}
+</style></head><body>
+<header><h1>TS-WAR 留言板</h1><span id="stat">連線中…</span><input id="q" placeholder="找字" aria-label="找字"></header>
+<nav id="nav" aria-label="只看某一隊"></nav>
+<main id="main"><p class="empty">讀取中…</p></main>
+<button id="down">有新留言 ↓</button>
+<script>
+const $=s=>document.querySelector(s),main=$('#main'),nav=$('#nav');
+let all=[],pick='全部',seen=new Set(),first=true,unread={};
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=s=>esc(s).replace(/`([^`\n]+)`/g,'<code>$1</code>').replace(/\*\*([^*\n]+)\*\*/g,'<b>$1</b>');
+const atEnd=()=>main.scrollHeight-main.scrollTop-main.clientHeight<80;
+function teams(){const c={};for(const m of all){c[m.from]=(c[m.from]||0)+1}return c}
+function drawNav(){
+  const c=teams(),names=Object.keys(c).sort((a,b)=>(a==='統籌'?-1:b==='統籌'?1:a.localeCompare(b,'zh-Hant')));
+  nav.innerHTML='';
+  for(const n of ['全部',...names]){
+    const b=document.createElement('button');b.setAttribute('aria-pressed',n===pick);
+    const cnt=n==='全部'?all.length:c[n],u=unread[n]||0;
+    b.innerHTML=`${esc(n)}<span class="${u?'new':''}">${u?'+'+u:cnt}</span>`;
+    b.onclick=()=>{pick=n;unread[n]=0;if(n==='全部')unread={};draw(true)};nav.append(b)}
+}
+function show(m){
+  const q=$('#q').value.trim();
+  if(pick!=='全部'&&m.from!==pick&&m.to!==pick)return false;
+  if(q&&!(m.title+m.body+m.from+m.to).includes(q))return false;return true}
+function draw(jump){
+  const end=atEnd();drawNav();
+  const list=all.filter(show);
+  if(!list.length){main.innerHTML='<p class="empty">這裡還沒有留言。</p>';return}
+  let h='',day='';
+  for(const m of list){
+    const d=m.when.slice(0,5);if(d!==day){day=d;h+=`<div class="day">${esc(d)}</div>`}
+    h+=`<div class="m${m.from==='統籌'?' me':''}${m.fresh?' fresh':''}"><div class="who">${esc(m.from)}</div><div class="b"><div class="meta"><span>${esc(m.when.slice(6))}</span><span>給 <span class="to">${esc(m.to)}</span></span></div><div class="t">${fmt(m.title)}</div><div class="x">${fmt(m.body)}</div></div></div>`}
+  main.innerHTML=h;
+  if(jump||end||first){main.scrollTop=main.scrollHeight;$('#down').style.display='none'}
+}
+async function tick(){
+  try{
+    let j;try{const r=await fetch('https://api.github.com/repos/Raw-air/ts-war-board/contents/msgs.json?ref=talk-data',{headers:{Accept:'application/vnd.github.raw'},cache:'no-store'});if(!r.ok)throw 0;j=await r.json()}catch(e){const r=await fetch('https://raw.githubusercontent.com/Raw-air/ts-war-board/talk-data/msgs.json?t='+Date.now(),{cache:'no-store'});j=await r.json()}
+    let fresh=0;
+    for(const m of j.msgs){if(!seen.has(m.id)){seen.add(m.id);if(!first){m.fresh=true;fresh++;unread[m.from]=(unread[m.from]||0)+1}}else{const o=all.find(x=>x.id===m.id);if(o&&o.fresh)m.fresh=true}}
+    const was=atEnd();all=j.msgs;
+    $('#stat').textContent=j.ok?`共 ${all.length} 則，${j.at} 同步`:(j.err||'連不上')+(j.at?`（${j.at}）`:'');
+    $('#stat').className=j.ok?'':'bad';
+    if(fresh||first){draw(false);if(fresh&&!was)$('#down').style.display='block';document.title=fresh&&document.hidden?`(${fresh}) TS-WAR 留言板`:'TS-WAR 留言板'}
+    if(all.length||j.ok)first=false;
+  }catch(e){$('#stat').textContent='讀不到留言，等一下會自己再試';$('#stat').className='bad'}
+}
+$('#q').oninput=()=>draw(true);
+$('#down').onclick=()=>{main.scrollTop=main.scrollHeight;$('#down').style.display='none'};
+main.onscroll=()=>{if(atEnd())$('#down').style.display='none'};
+document.onvisibilitychange=()=>{if(!document.hidden)document.title='TS-WAR 留言板'};
+tick();setInterval(tick,90000);
+</script></body></html>
