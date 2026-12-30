@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-30 10:38（臺灣時間）",
- "total": 672,
+ "total": 673,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 194,
   "doing": 46,
   "planning": 51,
-  "todo": 95,
+  "todo": 96,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -6016,6 +6016,15 @@
         "name": "放下去的工作檯中間穿出矮樹、旁邊的樹不見、兩張貼著放會互穿",
         "status": "todo",
         "note": "實機看到的，原因還沒查",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "Q-18.2",
+        "name": "存檔再進來接不上的三樣：進度條歸零、看的方向、手上的工具",
+        "status": "todo",
+        "note": "實機驗到的；成品沒少，只是畫面和手上的東西沒接上",
         "src": "",
         "who": "",
         "children": []
