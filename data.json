@@ -6,8 +6,8 @@
   "done": 185,
   "ready": 41,
   "waiting": 209,
-  "doing": 49,
-  "planning": 50,
+  "doing": 50,
+  "planning": 49,
   "todo": 86,
   "rejected": 2,
   "paused": 25,
@@ -1712,8 +1712,8 @@
        {
         "id": "C-2.7",
         "name": "第 1c 批：新手工具 8 台（鐵砧、模板台、手動壓床、組裝台、焊錫桌等）",
-        "status": "planning",
-        "note": "設計卡寫好了，不用再等土窯；照軍用風格畫，還沒開始",
+        "status": "doing",
+        "note": "鐵砧、手動壓床、模板台、組裝台排進 Alpha 第一波（… 的 A5），等雲端對話接",
         "src": "第 180 則",
         "who": "",
         "children": []
