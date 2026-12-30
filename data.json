@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 11:30（臺灣時間）",
+ "updated": "2026-12-30 11:34（臺灣時間）",
  "total": 680,
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 200,
-  "doing": 49,
+  "waiting": 201,
+  "doing": 48,
   "planning": 51,
   "todo": 94,
   "rejected": 2,
@@ -6014,10 +6014,10 @@
        {
         "id": "Q-18.1",
         "name": "放下去的工作檯中間穿出矮樹、旁邊的樹不見、兩張貼著放會互穿",
-        "status": "doing",
-        "note": "接著做：寫好了，還沒編過",
+        "status": "waiting",
+        "note": "寫好了，還沒編過",
         "src": "",
-        "who": "世界部",
+        "who": "",
         "children": []
        },
        {
