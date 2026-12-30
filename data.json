@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 16:08（臺灣時間）",
+ "updated": "2026-12-30 17:15（臺灣時間）",
  "total": 684,
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 209,
-  "doing": 55,
+  "waiting": 210,
+  "doing": 54,
   "planning": 49,
   "todo": 85,
   "rejected": 2,
@@ -1711,10 +1711,10 @@
          {
           "id": "C-2.6.1",
           "name": "鋸木機：原木進、木板和木屑出",
-          "status": "doing",
-          "note": "Alpha 第一波，整台做：模型、動畫、聲音、效果、用途（…）",
+          "status": "waiting",
+          "note": "鋸木機整台寫好，還沒編過",
           "src": "",
-          "who": "生活部",
+          "who": "",
           "children": []
          },
          {
