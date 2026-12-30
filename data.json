@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-31 02:34（臺灣時間）",
- "total": 704,
+ "total": 705,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 216,
   "doing": 57,
   "planning": 48,
-  "todo": 95,
+  "todo": 96,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -6603,6 +6603,15 @@
       "name": "Alpha 第一批新機器合成一支（鑽機、破碎機、鋸木機、發電機、煉鐵爐）",
       "status": "waiting",
       "note": "第一批新機器合好了，還沒編過",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "Z-11",
+      "name": "把寫好的科技樹、開車、國家、職業、回床重生那一大包併進來",
+      "status": "todo",
+      "note": "使用者同意現在併；交代文件寫好，等使用者開大隊",
       "src": "",
       "who": "",
       "children": []
