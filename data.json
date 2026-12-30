@@ -6,9 +6,9 @@
   "done": 185,
   "ready": 41,
   "waiting": 194,
-  "doing": 50,
+  "doing": 51,
   "planning": 51,
-  "todo": 99,
+  "todo": 98,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -6041,10 +6041,10 @@
        {
         "id": "Q-18.4",
         "name": "白樺樹幹上的黑斑是凸出來的方塊",
-        "status": "todo",
+        "status": "doing",
         "note": "獨立審查挑出來的；還沒查",
         "src": "",
-        "who": "",
+        "who": "世界部",
         "children": []
        },
        {
