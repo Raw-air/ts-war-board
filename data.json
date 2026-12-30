@@ -5,8 +5,8 @@
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 197,
-  "doing": 52,
+  "waiting": 198,
+  "doing": 51,
   "planning": 51,
   "todo": 94,
   "rejected": 2,
@@ -6068,10 +6068,10 @@
        {
         "id": "Q-18.7",
         "name": "森林到建造這段流程的聲音盤點",
-        "status": "doing",
-        "note": "只查過一部分：製作中沒有聲音；還沒整段盤",
+        "status": "waiting",
+        "note": "寫好了，還沒編過",
         "src": "",
-        "who": "介面部",
+        "who": "",
         "children": []
        }
       ]
