@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-30 10:40（臺灣時間）",
- "total": 678,
+ "total": 679,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 194,
   "doing": 46,
   "planning": 51,
-  "todo": 101,
+  "todo": 102,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -6395,6 +6395,15 @@
       "name": "Windows 搬資料夾和當機的測試",
       "status": "waiting",
       "note": "寫好了，跟新主畫面併在一起，等編譯和測試",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "Z-8",
+      "name": "試玩版 4：Q-18 第一輪修正包給使用者（發 GitHub Releases）",
+      "status": "todo",
+      "note": "使用者同意發；修正寫好測過，還沒編成執行檔",
       "src": "",
       "who": "",
       "children": []
