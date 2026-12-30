@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 10:57（臺灣時間）",
+ "updated": "2026-12-30 10:59（臺灣時間）",
  "total": 680,
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 194,
-  "doing": 55,
+  "waiting": 195,
+  "doing": 54,
   "planning": 51,
   "todo": 94,
   "rejected": 2,
@@ -6023,10 +6023,10 @@
        {
         "id": "Q-18.2",
         "name": "存檔再進來接不上的三樣：進度條歸零、看的方向、手上的工具",
-        "status": "doing",
-        "note": "實機驗到的；成品沒少，只是畫面和手上的東西沒接上",
+        "status": "waiting",
+        "note": "寫好了，還沒編過；進度條要等 … 改一行才會生效",
         "src": "",
-        "who": "介面部",
+        "who": "",
         "children": []
        },
        {
