@@ -5,10 +5,10 @@
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 204,
+  "waiting": 205,
   "doing": 48,
   "planning": 51,
-  "todo": 91,
+  "todo": 90,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -996,8 +996,8 @@
        {
         "id": "W-15.6",
         "name": "船過接縫",
-        "status": "todo",
-        "note": "還沒開始；現在有隱形牆，要拿掉、航線走近路",
+        "status": "waiting",
+        "note": "寫好了，還沒編過；船還沒接進遊戲",
         "src": "",
         "who": "",
         "children": []
