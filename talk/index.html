@@ -35,7 +35,18 @@ nav .new{background:var(--hit);color:#fff;border-radius:9px;padding:0 6px;opacit
 main{overflow:auto;padding:18px 22px 40px}
 body:not([data-view=chat]) nav,body:not([data-view=chat]) #q{display:none}
 body:not([data-view=chat]) main{grid-column:1/3}
-body:not([data-view=chat]) #chat,body:not([data-view=ask]) #ask,body:not([data-view=meet]) #meet{display:none}
+body:not([data-view=chat]) #chat,body:not([data-view=ask]) #ask,body:not([data-view=meet]) #meet,body:not([data-view=team]) #team{display:none}
+#team{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+#team h3{margin:10px 0 0;font-size:15px;color:var(--soft)}
+.tc{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--me);border-radius:10px;padding:12px 16px;display:flex;flex-direction:column;gap:4px}
+.tc.idle{border-left-color:var(--hit)}
+.tc.gone{border-left-color:var(--line);opacity:.8}
+.tc .hd{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tc .hd b{font-size:17px}
+.tc .ln{font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+.tc .ln i{font-style:normal;color:var(--ink)}
+.tc details{font-size:14px}
+.tc details div{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:6px}
 #meet{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
 #meet .bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 #meet select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);max-width:100%}
@@ -116,11 +127,12 @@ textarea{font:inherit;width:100%;min-height:92px;padding:10px 12px;border:1px so
 @media (max-width:640px){body{grid-template-columns:1fr;grid-template-rows:auto auto 1fr auto auto}nav{grid-row:auto}#say,#saymsg{grid-column:1;padding-left:12px;padding-right:12px}header{grid-column:1;padding:8px 12px}#q{width:100%;margin:0}main{padding:12px 12px 40px}body:not([data-view=chat]) main{grid-column:1}.who{width:38px;height:38px;font-size:12px}nav{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:6px}nav button{width:auto;white-space:nowrap;gap:6px}.qc{padding:14px}}
 </style></head><body data-view="chat">
 <header><h1>TS-WAR</h1>
-<div class="views"><button type="button" id="v-chat" aria-pressed="true">討論</button><button type="button" id="v-ask" aria-pressed="false">等你決定<span class="n" id="askn" hidden></span></button><button type="button" id="v-meet" aria-pressed="false">會議</button></div>
+<div class="views"><button type="button" id="v-chat" aria-pressed="true">討論</button><button type="button" id="v-ask" aria-pressed="false">等你決定<span class="n" id="askn" hidden></span></button><button type="button" id="v-meet" aria-pressed="false">會議</button><button type="button" id="v-team" aria-pressed="false">隊伍</button></div>
 <span id="stat">連線中…</span><button type="button" id="login" class="ghost" hidden>登入</button><input id="q" placeholder="找字" aria-label="找字"></header>
 <nav id="nav" aria-label="只看某一隊"></nav>
 <main id="main"><div id="chat"><p class="empty">讀取中…</p></div>
 <div id="ask"><p class="lead">有空再填就好。每一題點一個選項、想補充就寫，按「送出答案」。沒回的那一題先擱著，其他工作照常做。</p><div class="tabs" id="tabs"></div><div id="qlist"></div></div>
+<div id="team"></div>
 <div id="meet"><div class="bar"><label for="msel">看第幾次會議</label><select id="msel"></select><span class="msg" id="mstat"></span></div><div id="mbody"></div></div></main>
 <div id="say" hidden><select id="sayto" aria-label="給誰"></select><textarea id="saytext" placeholder="在這裡打字，送出後每一隊下次讀留言板就會看到" aria-label="要說的話"></textarea><button type="button" class="send" id="saygo">送出</button></div>
 <div id="saymsg" hidden role="status"></div>
@@ -164,6 +176,7 @@ function drawNav(){
     const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',n===pick);
     const cnt=n==='全部'?all.length:c[n],u=unread[n]||0;
     b.innerHTML=`${esc(n)}<span class="${u?'new':''}">${u?'+'+u:cnt}</span>`;
+    if(teamList.some(t=>t.code===n&&t.state!=='在隊'))b.style.opacity='.5';
     b.onclick=()=>{pick=n;unread[n]=0;if(n==='全部')unread={};draw(true)};nav.append(b)}
 }
 function showMsg(m){
@@ -244,7 +257,25 @@ function drawAsk(){
   if(!show.length)list.append(el('p','empty',filter==='todo'?'現在沒有要你決定的事。':'這裡還沒有東西。'));
   for(const q of show)list.append(card(q));
 }
-let askSig='',meets={},mpick='',meetSig='';
+let askSig='',meets={},mpick='',meetSig='',teamList=[],teamSig='';
+function ago(w){if(!w)return'';const m=w.match(/(\d+)\/(\d+) (\d+):(\d+)/);if(!m)return'';const n=new Date(),d=new Date(n.getFullYear(),m[1]-1,+m[2],+m[3],+m[4]);
+  let h=(n-d)/36e5;if(h<-24)h+=365*24;return h<1?'不到一小時前':h<24?Math.floor(h)+' 小時前':Math.floor(h/24)+' 天前'}
+function drawTeam(){
+  const box=$('#team');box.textContent='';
+  const live=teamList.filter(t=>t.state==='在隊'),gone=teamList.filter(t=>t.state!=='在隊');
+  box.append(el('p','lead',`現在 ${live.length} 隊在隊上，${gone.length} 隊已封存。封存的資料都留著，之後的人查得到。`));
+  const mk=t=>{const stale=t.state==='在隊'&&(!t.last||!/小時前|不到/.test(ago(t.last))||parseInt(ago(t.last))>=6);
+    const c=el('div','tc'+(t.state!=='在隊'?' gone':stale?' idle':'')),hd=el('div','hd');
+    hd.append(el('b','',t.code),el('span','pill',t.state!=='在隊'?'已封存':stale?(t.last?'很久沒出現':'還沒說過話'):'在做'));
+    if(t.last)hd.append(el('span','msg','最後出現 '+t.last+'（'+ago(t.last)+'）'));c.append(hd);
+    if(t.does)c.append(el('div','',t.does));
+    for(const [k,l] of [['branch','分支'],['owns','管的檔'],['sheet','狀態表'],['joined','加入']])if(t[k]){const d=el('div','ln',l+'：');d.append(el('i','',t[k]));c.append(d)}
+    if(t.note){const dt=el('details'),sm=el('summary','',t.state!=='在隊'?'看交接':'看紀錄');dt.append(sm,el('div','',t.note));c.append(dt)}
+    return c};
+  if(!teamList.length){box.append(el('p','empty','名單還是空的。'));return}
+  box.append(el('h3','','在隊上'));for(const t of live)box.append(mk(t));
+  if(gone.length){box.append(el('h3','','已封存'));for(const t of gone)box.append(mk(t))}
+}
 function drawMeet(){
   const sel=$('#msel'),ns=Object.keys(meets).sort((a,b)=>b-a);
   if(!ns.length){sel.textContent='';$('#mstat').textContent='';$('#mbody').innerHTML='<p class="empty">還沒開過會。</p>';return}
@@ -265,8 +296,8 @@ function drawMeet(){
   if(!mt.done)box.append(el('p','msg','這次會還在進行。各隊下次讀留言板的時候才會發言，所以是一則一則慢慢出現的。'));
 }
 /* ---- 共用 ---- */
-function view(v){document.body.dataset.view=v;for(const k of ['chat','ask','meet'])$('#v-'+k).setAttribute('aria-pressed',String(v===k));
-  if(v==='chat'){main.scrollTop=main.scrollHeight}else{main.scrollTop=0;if(v==='ask')drawAsk();else drawMeet()}
+function view(v){document.body.dataset.view=v;for(const k of ['chat','ask','meet','team'])$('#v-'+k).setAttribute('aria-pressed',String(v===k));
+  if(v==='chat'){main.scrollTop=main.scrollHeight}else{main.scrollTop=0;if(v==='ask')drawAsk();else if(v==='meet')drawMeet();else drawTeam()}
   try{history.replaceState(null,'',v==='chat'?'#':'#'+v)}catch(e){}}
 function apply(j){
   let fresh=0;j.msgs=j.msgs||[];
@@ -280,6 +311,7 @@ function apply(j){
     const sg=JSON.stringify(na);if(sg!==askSig){askSig=sg;ask=na;for(const id in ask.answers){if(!editing[id]){delete drafts[id];delete sent[id]}}keep();drawAsk()}}
   {const mm={};for(const k in (j.meets||{})){const v=j.meets[k];if(v)mm[String(k).replace(/^m/,'')]={title:v.title||'',done:!!v.done,turns:v.turns||[]}}
    const ms=JSON.stringify(mm);if(ms!==meetSig){meetSig=ms;meets=mm;drawMeet()}}
+  {const tl=Array.isArray(j.teams)?j.teams:Object.values(j.teams||{}),ts=JSON.stringify(tl);if(ts!==teamSig){teamSig=ts;teamList=tl;drawTeam()}}
   if(all.length||j.ok)first=false;
 }
 async function tick(){
@@ -289,7 +321,7 @@ async function tick(){
 $('#q').oninput=()=>draw(true);
 $('#down').onclick=()=>{main.scrollTop=main.scrollHeight;$('#down').style.display='none'};
 main.onscroll=()=>{if(atEnd())$('#down').style.display='none'};
-$('#v-chat').onclick=()=>view('chat');$('#v-ask').onclick=()=>view('ask');$('#v-meet').onclick=()=>view('meet');
+$('#v-chat').onclick=()=>view('chat');$('#v-ask').onclick=()=>view('ask');$('#v-meet').onclick=()=>view('meet');$('#v-team').onclick=()=>view('team');
 $('#msel').onchange=()=>{mpick=$('#msel').value;drawMeet()};
 $('#zoom').onclick=()=>$('#zoom').classList.remove('on');
 addEventListener('keydown',e=>{if(e.key==='Escape')$('#zoom').classList.remove('on')});
@@ -327,5 +359,6 @@ $('#login').onclick=fbLogin;loginLabel();
 if(FB)fbStart();
 if(location.hash==='#ask')view('ask');
 if(location.hash==='#meet')view('meet');
+if(location.hash==='#team')view('team');
 tick();setInterval(tick,90000);
 </script></body></html>
