@@ -6,9 +6,9 @@
   "done": 185,
   "ready": 41,
   "waiting": 194,
-  "doing": 48,
+  "doing": 49,
   "planning": 51,
-  "todo": 101,
+  "todo": 100,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -6050,10 +6050,10 @@
        {
         "id": "Q-18.5",
         "name": "第一次開背包、藍圖夾、放零件會卡一兩秒",
-        "status": "todo",
+        "status": "doing",
         "note": "逐幀量到的：電腦忙的時候 1 到 2.8 秒，都卡在介面那一段；原因還沒查",
         "src": "",
-        "who": "",
+        "who": "優化部",
         "children": []
        },
        {
