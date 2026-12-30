@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-31 02:33（臺灣時間）",
- "total": 696,
+ "total": 697,
  "counts": {
   "done": 185,
   "ready": 42,
   "waiting": 216,
   "doing": 57,
   "planning": 48,
-  "todo": 88,
+  "todo": 89,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -2101,6 +2101,15 @@
       "name": "手推礦車和木軌：鋪軌、推車、下坡會滑、翻斗倒貨",
       "status": "waiting",
       "note": "第一段寫好、測過，沒開過遊戲；斜坡要土堤還是木架等使用者選",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "C-17",
+      "name": "機器共用規格：加一台新機器只要加資料和模型，不用改共用程式",
+      "status": "todo",
+      "note": "交代文件寫好，等使用者開大隊；控制箱那一塊歸倉庫隊",
       "src": "",
       "who": "",
       "children": []
