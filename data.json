@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 10:59（臺灣時間）",
+ "updated": "2026-12-30 11:00（臺灣時間）",
  "total": 680,
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 195,
-  "doing": 54,
+  "waiting": 196,
+  "doing": 53,
   "planning": 51,
   "todo": 94,
   "rejected": 2,
@@ -6032,10 +6032,10 @@
        {
         "id": "Q-18.3",
         "name": "通知不要蓋住視窗的標題和說明",
-        "status": "doing",
-        "note": "實機看到的：右上角通知蓋住徒手做面板和工作檯視窗的標題",
+        "status": "waiting",
+        "note": "寫好了，還沒編過",
         "src": "",
-        "who": "介面部",
+        "who": "",
         "children": []
        },
        {
