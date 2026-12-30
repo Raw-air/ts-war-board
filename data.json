@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 11:19（臺灣時間）",
+ "updated": "2026-12-30 11:23（臺灣時間）",
  "total": 680,
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 198,
-  "doing": 51,
+  "waiting": 199,
+  "doing": 50,
   "planning": 51,
   "todo": 94,
   "rejected": 2,
@@ -6059,10 +6059,10 @@
        {
         "id": "Q-18.6",
         "name": "其餘高頻操作的手感量測：走跑跳、換工具、撿、砍",
-        "status": "doing",
-        "note": "接著做：寫好了，還沒編過",
+        "status": "waiting",
+        "note": "寫好了，還沒編過",
         "src": "",
-        "who": "統籌",
+        "who": "",
         "children": []
        },
        {
