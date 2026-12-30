@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-30 18:10（臺灣時間）",
- "total": 686,
+ "total": 687,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 212,
-  "doing": 53,
+  "doing": 54,
   "planning": 49,
   "todo": 86,
   "rejected": 2,
@@ -6643,6 +6643,15 @@
       "status": "done",
       "note": "規矩和工具寫好了；還沒有別的 AI 真的走過一次",
       "src": "第 217、219、221 則",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "J-14",
+      "name": "給使用者和玩家看的白話路線圖網站（從待辦樹自動算進度）",
+      "status": "doing",
+      "note": "技術的待辦樹照舊給 AI 用；路線圖卡片對到待辦樹編號，進度自動算，AI 不用多寫",
+      "src": "第 252 則",
       "who": "",
       "children": []
      }
