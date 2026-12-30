@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-30 10:39（臺灣時間）",
- "total": 676,
+ "total": 677,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 194,
   "doing": 46,
   "planning": 51,
-  "todo": 99,
+  "todo": 100,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -6052,6 +6052,15 @@
         "name": "第一次開背包、藍圖夾、放零件會卡一兩秒",
         "status": "todo",
         "note": "逐幀量到的：電腦忙的時候 1 到 2.8 秒，都卡在介面那一段；原因還沒查",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "Q-18.6",
+        "name": "其餘高頻操作的手感量測：走跑跳、換工具、撿、砍",
+        "status": "todo",
+        "note": "還沒量；先寫量測腳本",
         "src": "",
         "who": "",
         "children": []
