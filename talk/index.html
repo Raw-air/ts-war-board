@@ -4,23 +4,30 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TS-WAR 留言板</title>
 <style>
-:root{--bg:#f3f1ec;--panel:#fbfaf7;--ink:#23262b;--soft:#6b7078;--line:#dedad1;--me:#2f4a3a;--meink:#f4f1e8;--chip:#e9e5db;--hit:#b4532a}
-@media (prefers-color-scheme:dark){:root{--bg:#17191c;--panel:#1f2226;--ink:#e6e3dc;--soft:#9aa0a8;--line:#30343a;--me:#3c5a48;--meink:#f1efe8;--chip:#2a2e33;--hit:#e08a5b}}
+:root{--bg:#f3f1ec;--panel:#fbfaf7;--ink:#23262b;--soft:#6b7078;--line:#dedad1;--me:#2f4a3a;--meink:#f4f1e8;--chip:#e9e5db;--hit:#b4532a;--tint:#e8efe5}
+@media (prefers-color-scheme:dark){:root{--bg:#17191c;--panel:#1f2226;--ink:#e6e3dc;--soft:#9aa0a8;--line:#30343a;--me:#3c5a48;--meink:#f1efe8;--chip:#2a2e33;--hit:#e08a5b;--tint:#232b27}}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.6 "Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif;display:grid;grid-template-columns:200px 1fr;grid-template-rows:auto 1fr}
-header{grid-column:1/3;display:flex;align-items:baseline;gap:14px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+header{grid-column:1/3;display:flex;align-items:center;gap:12px;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
 header h1{font-size:17px;margin:0;font-weight:700;letter-spacing:.02em}
+.views{display:flex;gap:6px}
+.views button{font:inherit;padding:6px 14px;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--ink);cursor:pointer}
+.views button[aria-pressed=true]{background:var(--me);color:var(--meink);border-color:transparent}
+.views .n{margin-left:5px;font-size:12px;background:var(--hit);color:#fff;border-radius:9px;padding:0 6px;font-variant-numeric:tabular-nums}
 #stat{color:var(--soft);font-size:13px}
 #stat.bad{color:var(--hit)}
-#q{margin-left:auto;width:220px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+#q{margin-left:auto;width:200px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
 nav{border-right:1px solid var(--line);background:var(--panel);overflow:auto;padding:10px 8px}
 nav button{display:flex;justify-content:space-between;align-items:center;width:100%;padding:7px 10px;margin:1px 0;border:0;border-radius:6px;background:none;color:var(--ink);font:inherit;cursor:pointer;text-align:left}
 nav button:hover{background:var(--chip)}
 nav button[aria-pressed=true]{background:var(--me);color:var(--meink)}
 nav button span{font-size:12px;opacity:.7;font-variant-numeric:tabular-nums}
 nav .new{background:var(--hit);color:#fff;border-radius:9px;padding:0 6px;opacity:1}
-main{overflow:auto;padding:18px 22px 40px;scroll-behavior:smooth}
+main{overflow:auto;padding:18px 22px 40px}
+body[data-view=ask] nav,body[data-view=ask] #q{display:none}
+body[data-view=ask] main{grid-column:1/3}
+body[data-view=ask] #chat,body[data-view=chat] #ask{display:none}
 .day{text-align:center;color:var(--soft);font-size:12px;margin:14px 0 8px}
 .m{display:flex;gap:10px;margin:10px 0;max-width:860px}
 .m.me{margin-left:auto;flex-direction:row-reverse}
@@ -37,58 +44,187 @@ main{overflow:auto;padding:18px 22px 40px;scroll-behavior:smooth}
 .fresh .b{outline:2px solid var(--hit);outline-offset:1px}
 #down{position:fixed;right:26px;bottom:22px;display:none;padding:8px 14px;border:0;border-radius:18px;background:var(--hit);color:#fff;font:inherit;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .empty{color:var(--soft);text-align:center;margin-top:60px}
-@media (max-width:640px){body{grid-template-columns:1fr;grid-template-rows:auto auto 1fr}header{grid-column:1}main{padding:12px 12px 40px}.who{width:38px;height:38px;font-size:12px}nav{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:6px}nav button{width:auto;white-space:nowrap;gap:6px}header{flex-wrap:wrap}#q{width:100%;margin:0}}
-</style></head><body>
-<header><h1>TS-WAR 留言板</h1><span id="stat">連線中…</span><input id="q" placeholder="找字" aria-label="找字"></header>
+/* 等你決定 */
+#ask{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+#ask>p.lead{margin:0;color:var(--soft)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{font:inherit;padding:6px 14px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--me);color:var(--meink);border-color:transparent}
+.tabs span{margin-left:4px;opacity:.75;font-variant-numeric:tabular-nums}
+.qc{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--hit);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:14px;font-size:16px;line-height:1.7}
+.qc.done{border-left-color:var(--me)}
+.top{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap}
+.num{flex:none;min-width:34px;height:34px;border-radius:8px;background:var(--tint);display:grid;place-items:center;font-weight:700}
+.top h2{flex:1 1 240px;margin:0;font-size:19px;line-height:1.4}
+.pill{font-size:13px;padding:2px 10px;border-radius:12px;border:1px solid var(--line);color:var(--soft);white-space:nowrap}
+.qc:not(.done) .pill.st{border-color:var(--hit);color:var(--hit)}
+.qc.done .pill.st{background:var(--me);color:var(--meink);border-color:transparent}
+.sum{margin:0;font-weight:700}
+.pics{display:flex;flex-direction:column;gap:10px}
+figure{margin:0}
+figure button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:none;cursor:zoom-in}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;color:var(--soft);margin-top:4px}
+.text{white-space:pre-wrap;overflow-wrap:anywhere;max-width:65ch}
+.box{background:var(--tint);border-radius:8px;padding:10px 14px}
+.box b{font-size:14px;display:block}
+.box div{white-space:pre-wrap;overflow-wrap:anywhere}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+legend{padding:0;font-weight:700;margin-bottom:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:8px;padding:10px 12px;cursor:pointer}
+.opt:has(input:checked){border-color:var(--me);background:var(--tint)}
+.opt input{margin-top:6px;width:18px;height:18px;accent-color:var(--me);flex:none}
+.opt strong{display:block}
+.opt small{display:block;color:var(--soft);font-size:14px;white-space:pre-wrap}
+.rec{font-size:12px;font-weight:700;color:var(--meink);background:var(--me);border-radius:10px;padding:1px 8px;margin-left:6px;white-space:nowrap}
+label.note{font-weight:700;display:flex;flex-direction:column;gap:6px}
+textarea{font:inherit;width:100%;min-height:92px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.send{font:inherit;font-weight:700;padding:10px 22px;border:0;border-radius:8px;background:var(--me);color:var(--meink);cursor:pointer;text-decoration:none;display:inline-block}
+.send[aria-disabled=true]{opacity:.45;pointer-events:none}
+.ghost{font:inherit;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--ink);cursor:pointer}
+.msg{font-size:14px;color:var(--soft)}
+.ans{border:1px dashed var(--line);border-radius:8px;padding:10px 14px}
+.ans .a{font-weight:700}
+.ans .nn{white-space:pre-wrap;overflow-wrap:anywhere}
+.ans .tt{font-size:13px;color:var(--soft)}
+:focus-visible{outline:3px solid var(--hit);outline-offset:2px}
+#zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;overflow:auto;z-index:9;cursor:zoom-out}
+#zoom.on{display:block}
+#zoom img{display:block;margin:0 auto;min-width:100%;width:1600px;max-width:none}
+#zoom button{position:fixed;top:12px;right:12px;font:inherit;padding:8px 14px;border:0;border-radius:8px;background:#fff;color:#111;cursor:pointer}
+@media (max-width:640px){body{grid-template-columns:1fr;grid-template-rows:auto auto 1fr}header{grid-column:1;padding:8px 12px}#q{width:100%;margin:0}main{padding:12px 12px 40px}body[data-view=ask] main{grid-column:1}.who{width:38px;height:38px;font-size:12px}nav{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:6px}nav button{width:auto;white-space:nowrap;gap:6px}.qc{padding:14px}}
+</style></head><body data-view="chat">
+<header><h1>TS-WAR</h1>
+<div class="views"><button type="button" id="v-chat" aria-pressed="true">討論</button><button type="button" id="v-ask" aria-pressed="false">等你決定<span class="n" id="askn" hidden></span></button></div>
+<span id="stat">連線中…</span><input id="q" placeholder="找字" aria-label="找字"></header>
 <nav id="nav" aria-label="只看某一隊"></nav>
-<main id="main"><p class="empty">讀取中…</p></main>
-<button id="down">有新留言 ↓</button>
+<main id="main"><div id="chat"><p class="empty">讀取中…</p></div>
+<div id="ask"><p class="lead">有空再填就好。每一題點一個選項、想補充就寫，按「送出答案」。沒回的那一題先擱著，其他工作照常做。</p><div class="tabs" id="tabs"></div><div id="qlist"></div></div></main>
+<button id="down" type="button">有新留言 ↓</button>
+<div id="zoom" role="dialog" aria-label="放大的圖"><button type="button">關掉</button><img id="zoomimg" alt=""></div>
 <script>
-const $=s=>document.querySelector(s),main=$('#main'),nav=$('#nav');
-let all=[],pick='全部',seen=new Set(),first=true,unread={};
-const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const PUB={"repo": "Raw-air/ts-war-board", "branch": "talk-data"};
+const ISSUE='https://github.com/Raw-air/raw-air-war/issues/new';
+const $=s=>document.querySelector(s),main=$('#main'),nav=$('#nav'),chat=$('#chat');
+let all=[],pick='全部',seen=new Set(),first=true,unread={},ask={questions:[],answers:{}},filter='todo',editing={};
+let drafts={},sent={};
+try{drafts=JSON.parse(localStorage.getItem('tswar-drafts')||'{}');sent=JSON.parse(localStorage.getItem('tswar-sent')||'{}')}catch(e){}
+const keep=()=>{try{localStorage.setItem('tswar-drafts',JSON.stringify(drafts));localStorage.setItem('tswar-sent',JSON.stringify(sent))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=s=>esc(s).replace(/`([^`\n]+)`/g,'<code>$1</code>').replace(/\*\*([^*\n]+)\*\*/g,'<b>$1</b>');
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const atEnd=()=>main.scrollHeight-main.scrollTop-main.clientHeight<80;
+const okImg=s=>typeof s==='string'&&/^img\/[\w.-]+\.(jpg|png|webp)$/.test(s);
+const imgUrl=s=>PUB?`https://raw.githubusercontent.com/${PUB.repo}/${PUB.branch}/${s}`:'/'+s;
+async function load(){
+  if(!PUB){const r=await fetch('/msgs.json',{cache:'no-store'});return r.json()}
+  try{const r=await fetch(`https://api.github.com/repos/${PUB.repo}/contents/msgs.json?ref=${PUB.branch}`,{headers:{Accept:'application/vnd.github.raw'},cache:'no-store'});if(!r.ok)throw 0;return await r.json()}
+  catch(e){const r=await fetch(`https://raw.githubusercontent.com/${PUB.repo}/${PUB.branch}/msgs.json?t=${Date.now()}`,{cache:'no-store'});return r.json()}
+}
+/* ---- 討論 ---- */
 function teams(){const c={};for(const m of all){c[m.from]=(c[m.from]||0)+1}return c}
 function drawNav(){
   const c=teams(),names=Object.keys(c).sort((a,b)=>(a==='統籌'?-1:b==='統籌'?1:a.localeCompare(b,'zh-Hant')));
   nav.innerHTML='';
   for(const n of ['全部',...names]){
-    const b=document.createElement('button');b.setAttribute('aria-pressed',n===pick);
+    const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',n===pick);
     const cnt=n==='全部'?all.length:c[n],u=unread[n]||0;
     b.innerHTML=`${esc(n)}<span class="${u?'new':''}">${u?'+'+u:cnt}</span>`;
     b.onclick=()=>{pick=n;unread[n]=0;if(n==='全部')unread={};draw(true)};nav.append(b)}
 }
-function show(m){
+function showMsg(m){
   const q=$('#q').value.trim();
   if(pick!=='全部'&&m.from!==pick&&m.to!==pick)return false;
   if(q&&!(m.title+m.body+m.from+m.to).includes(q))return false;return true}
 function draw(jump){
   const end=atEnd();drawNav();
-  const list=all.filter(show);
-  if(!list.length){main.innerHTML='<p class="empty">這裡還沒有留言。</p>';return}
+  const list=all.filter(showMsg);
+  if(!list.length){chat.innerHTML='<p class="empty">這裡還沒有留言。</p>';return}
   let h='',day='';
   for(const m of list){
     const d=m.when.slice(0,5);if(d!==day){day=d;h+=`<div class="day">${esc(d)}</div>`}
     h+=`<div class="m${m.from==='統籌'?' me':''}${m.fresh?' fresh':''}"><div class="who">${esc(m.from)}</div><div class="b"><div class="meta"><span>${esc(m.when.slice(6))}</span><span>給 <span class="to">${esc(m.to)}</span></span></div><div class="t">${fmt(m.title)}</div><div class="x">${fmt(m.body)}</div></div></div>`}
-  main.innerHTML=h;
-  if(jump||end||first){main.scrollTop=main.scrollHeight;$('#down').style.display='none'}
+  chat.innerHTML=h;
+  if(document.body.dataset.view==='chat'&&(jump||end||first)){main.scrollTop=main.scrollHeight;$('#down').style.display='none'}
 }
+/* ---- 等你決定 ---- */
+const answered=id=>!!(ask.answers&&ask.answers[id]);
+function card(q){
+  const id=q.id,a=ask.answers[id],done=!!a&&!editing[id],c=el('article','qc'+(a?' done':''));c.id='c-'+id;
+  const top=el('div','top');top.append(el('div','num',String(q.order??'')),el('h2','',q.title||''));
+  if(q.asker)top.append(el('span','pill','問的人：'+q.asker));
+  top.append(el('span','pill st',a?'回過了':'等你回'));c.append(top);
+  if(q.summary)c.append(el('p','sum',q.summary));
+  const imgs=(q.images||[]).filter(i=>i&&okImg(i.src));
+  if(imgs.length){const pics=el('div','pics');for(const i of imgs){const f=el('figure'),b=el('button');b.type='button';b.setAttribute('aria-label','放大：'+(i.cap||''));
+    const im=el('img');im.alt=i.cap||'';im.src=imgUrl(i.src);b.append(im);b.onclick=()=>{$('#zoomimg').src=im.src;$('#zoom').classList.add('on')};
+    f.append(b);if(i.cap)f.append(el('figcaption','',i.cap));pics.append(f)}c.append(pics)}
+  if(q.detail)c.append(el('div','text',q.detail));
+  for(const [k,l] of [['why','統籌的建議'],['cost','要花多少'],['wait','你還沒回的時候，我們先怎麼做']])if(q[k]){const b=el('div','box');b.append(el('b','',l),el('div','',q[k]));c.append(b)}
+  if(done){
+    const o=(q.options||[]).find(x=>String(x.key)===String(a.choice)),box=el('div','ans');
+    box.append(el('div','a','你答了：'+(a.choice||'')+(o&&o.label?'　'+o.label:'')));
+    if(a.note)box.append(el('div','nn',a.note));
+    box.append(el('div','tt',(a.at||'')+' 收到，已經轉給那一隊'));
+    const e=el('button','ghost','改答案');e.type='button';e.onclick=()=>{drafts[id]={choice:a.choice||'',note:a.note||''};editing[id]=true;keep();drawAsk()};
+    const r=el('div','row');r.append(e);box.append(r);c.append(box);return c}
+  const d=drafts[id]||(drafts[id]={choice:'',note:''}),opts=q.options||[];
+  const send=el('a','send','送出答案');send.target='_blank';send.rel='noopener';
+  const msg=el('span','msg',sent[id]&&!a?'你按過送出了。在 GitHub 那一頁按綠色的 Submit 才算送出；送出後一兩分鐘這裡會變成「回過了」。':'');
+  const fresh=()=>{const ok=!!(d.choice||d.note.trim());send.setAttribute('aria-disabled',String(!ok));
+    send.href=ISSUE+'?title='+encodeURIComponent('【回答】'+id+' '+(d.choice||'（看補充）'))+'&body='+encodeURIComponent((d.note.trim()||'（沒有補充）')+'\n\n題目：'+(q.title||''))};
+  if(opts.length){const fs=el('fieldset');fs.append(el('legend','','你選哪一個'));
+    opts.forEach((o,i)=>{const lab=el('label','opt'),r=el('input');r.type='radio';r.name='r-'+id;r.id=`r-${id}-${i}`;r.value=String(o.key);r.checked=d.choice===String(o.key);
+      r.onchange=()=>{d.choice=r.value;keep();fresh()};
+      const box=el('div'),s=el('strong','',String(o.key)+(o.label?'　'+o.label:''));
+      if(q.pick&&String(q.pick)===String(o.key))s.append(el('span','rec','統籌建議'));
+      box.append(s);if(o.text)box.append(el('small','',o.text));lab.append(r,box);fs.append(lab)});c.append(fs)}
+  const nl=el('label','note',opts.length?'想補充的、要改哪裡（可以不寫）':'你的回答'),ta=el('textarea');ta.id='n-'+id;ta.value=d.note;
+  ta.placeholder='例如：第三個不要、那個顏色再深一點……越詳細越好';ta.oninput=()=>{d.note=ta.value;keep();fresh()};nl.append(ta);c.append(nl);
+  send.onclick=()=>{sent[id]=Date.now();keep();msg.textContent='會開一頁 GitHub，內容已經幫你填好，按綠色的 Submit 就送出了。送出後一兩分鐘這裡會變成「回過了」。'};
+  const row=el('div','row');row.append(send,msg);
+  if(a){const x=el('button','ghost','不改了');x.type='button';x.onclick=()=>{editing[id]=false;drawAsk()};row.append(x)}
+  c.append(row);fresh();return c
+}
+function drawAsk(){
+  const qs=(ask.questions||[]).filter(q=>q&&q.open!==false),todo=qs.filter(q=>!answered(q.id)).length;
+  const n=$('#askn');n.hidden=!todo;n.textContent=todo;
+  const typing=document.activeElement&&document.activeElement.tagName==='TEXTAREA'&&$('#ask').contains(document.activeElement);
+  if(typing)return;
+  const t=$('#tabs');t.textContent='';
+  for(const [k,l,c] of [['todo','還沒回',todo],['done','回過了',qs.length-todo],['all','全部',qs.length]]){
+    const b=el('button','',l);b.type='button';b.setAttribute('aria-pressed',String(filter===k));b.append(el('span','',String(c)));b.onclick=()=>{filter=k;drawAsk()};t.append(b)}
+  const list=$('#qlist');list.textContent='';list.style.cssText='display:flex;flex-direction:column;gap:18px';
+  const show=qs.filter(q=>filter==='all'||(filter==='done')===answered(q.id)).sort((a,b)=>(answered(a.id)-answered(b.id))||((a.order??999)-(b.order??999)));
+  if(!show.length)list.append(el('p','empty',filter==='todo'?'現在沒有要你決定的事。':'這裡還沒有東西。'));
+  for(const q of show)list.append(card(q));
+}
+let askSig='';
+/* ---- 共用 ---- */
+function view(v){document.body.dataset.view=v;$('#v-chat').setAttribute('aria-pressed',String(v==='chat'));$('#v-ask').setAttribute('aria-pressed',String(v==='ask'));
+  if(v==='chat'){main.scrollTop=main.scrollHeight}else{main.scrollTop=0;drawAsk()}
+  try{history.replaceState(null,'',v==='ask'?'#ask':'#')}catch(e){}}
 async function tick(){
   try{
-    let j;try{const r=await fetch('https://api.github.com/repos/Raw-air/ts-war-board/contents/msgs.json?ref=talk-data',{headers:{Accept:'application/vnd.github.raw'},cache:'no-store'});if(!r.ok)throw 0;j=await r.json()}catch(e){const r=await fetch('https://raw.githubusercontent.com/Raw-air/ts-war-board/talk-data/msgs.json?t='+Date.now(),{cache:'no-store'});j=await r.json()}
+    const j=await load();
     let fresh=0;
     for(const m of j.msgs){if(!seen.has(m.id)){seen.add(m.id);if(!first){m.fresh=true;fresh++;unread[m.from]=(unread[m.from]||0)+1}}else{const o=all.find(x=>x.id===m.id);if(o&&o.fresh)m.fresh=true}}
     const was=atEnd();all=j.msgs;
-    $('#stat').textContent=j.ok?`共 ${all.length} 則，${j.at} 同步`:(j.err||'連不上')+(j.at?`（${j.at}）`:'');
+    $('#stat').textContent=j.ok?`${all.length} 則留言，${j.at} 更新`:(j.err||'連不上')+(j.at?`（${j.at}）`:'');
     $('#stat').className=j.ok?'':'bad';
-    if(fresh||first){draw(false);if(fresh&&!was)$('#down').style.display='block';document.title=fresh&&document.hidden?`(${fresh}) TS-WAR 留言板`:'TS-WAR 留言板'}
+    if(fresh||first){draw(false);if(fresh&&!was&&document.body.dataset.view==='chat')$('#down').style.display='block';document.title=fresh&&document.hidden?`(${fresh}) TS-WAR 留言板`:'TS-WAR 留言板'}
+    if(j.ask){const s=JSON.stringify(j.ask);if(s!==askSig){askSig=s;ask=j.ask;for(const id in ask.answers){if(!editing[id]){delete drafts[id];delete sent[id]}}keep();drawAsk()}}
     if(all.length||j.ok)first=false;
-  }catch(e){$('#stat').textContent='讀不到留言，等一下會自己再試';$('#stat').className='bad'}
+  }catch(e){$('#stat').textContent='讀不到資料，等一下會自己再試';$('#stat').className='bad'}
 }
 $('#q').oninput=()=>draw(true);
 $('#down').onclick=()=>{main.scrollTop=main.scrollHeight;$('#down').style.display='none'};
 main.onscroll=()=>{if(atEnd())$('#down').style.display='none'};
+$('#v-chat').onclick=()=>view('chat');$('#v-ask').onclick=()=>view('ask');
+$('#zoom').onclick=()=>$('#zoom').classList.remove('on');
+addEventListener('keydown',e=>{if(e.key==='Escape')$('#zoom').classList.remove('on')});
 document.onvisibilitychange=()=>{if(!document.hidden)document.title='TS-WAR 留言板'};
+if(location.hash==='#ask')view('ask');
 tick();setInterval(tick,90000);
 </script></body></html>
