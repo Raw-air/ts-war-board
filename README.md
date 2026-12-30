@@ -1,7 +1,8 @@
-# TS-WAR 待辦樹看板
+# TS-WAR 路線圖
 
-這是 TS-WAR 這個遊戲的待辦樹看板：全部項目和現在做到哪裡，一頁看完。
+TS-WAR 這個遊戲現在玩得到什麼、接下來會有什麼，用白話寫。
 
-網址：<https://raw-air.github.io/ts-war-board/>
+- 路線圖（給人看）：<https://raw-air.github.io/ts-war-board/>
+- 技術清單（給 AI 看）：<https://raw-air.github.io/ts-war-board/tech.html>
 
-網頁每分鐘會自己更新一次。
+兩頁的進度來自同一份待辦樹，會自己更新。
