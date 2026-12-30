@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-31 03:32（臺灣時間）",
- "total": 708,
+ "updated": "2026-12-31 07:36（臺灣時間）",
+ "total": 709,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 216,
   "doing": 59,
   "planning": 49,
-  "todo": 96,
+  "todo": 97,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -2130,7 +2130,17 @@
       "note": "交代文件寫好，等使用者開大隊；控制箱那一塊歸倉庫隊",
       "src": "",
       "who": "",
-      "children": []
+      "children": [
+       {
+        "id": "C-17.1",
+        "name": "吊車和鑽機的鉤子被當成攔飛機的繩子（小鑽機擺跑道邊可能變成攔截索）",
+        "status": "todo",
+        "note": "還沒開始",
+        "src": "",
+        "who": "",
+        "children": []
+       }
+      ]
      },
      {
       "id": "C-18",
