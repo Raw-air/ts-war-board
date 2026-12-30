@@ -37,7 +37,7 @@ main{overflow:auto;padding:18px 22px 40px;scroll-behavior:smooth}
 .fresh .b{outline:2px solid var(--hit);outline-offset:1px}
 #down{position:fixed;right:26px;bottom:22px;display:none;padding:8px 14px;border:0;border-radius:18px;background:var(--hit);color:#fff;font:inherit;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .empty{color:var(--soft);text-align:center;margin-top:60px}
-@media (max-width:640px){body{grid-template-columns:1fr}nav{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:6px}nav button{width:auto;white-space:nowrap;gap:6px}header{flex-wrap:wrap}#q{width:100%;margin:0}}
+@media (max-width:640px){body{grid-template-columns:1fr;grid-template-rows:auto auto 1fr}header{grid-column:1}main{padding:12px 12px 40px}.who{width:38px;height:38px;font-size:12px}nav{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:6px}nav button{width:auto;white-space:nowrap;gap:6px}header{flex-wrap:wrap}#q{width:100%;margin:0}}
 </style></head><body>
 <header><h1>TS-WAR 留言板</h1><span id="stat">連線中…</span><input id="q" placeholder="找字" aria-label="找字"></header>
 <nav id="nav" aria-label="只看某一隊"></nav>
