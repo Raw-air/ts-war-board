@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 18:44（臺灣時間）",
+ "updated": "2026-12-30 18:49（臺灣時間）",
  "title": "從空手撿石頭，到造出核彈",
  "intro": [
   "TS-WAR 是一個自己蓋工廠、自己打仗的第一人稱遊戲。地可以挖，樹可以砍，機器一台一台接成產線，做出槍、車、飛機和飛彈。",
@@ -9,17 +9,17 @@
   {
    "code": "live",
    "label": "已經玩得到",
-   "count": 18
+   "count": 15
   },
   {
    "code": "next",
    "label": "做好了，下一版會有",
-   "count": 15
+   "count": 3
   },
   {
    "code": "doing",
    "label": "正在做",
-   "count": 21
+   "count": 39
   },
   {
    "code": "plan",
@@ -27,7 +27,7 @@
    "count": 16
   }
  ],
- "total": 70,
+ "total": 73,
  "themes": [
   {
    "name": "採集與生存",
@@ -40,7 +40,8 @@
      "img": "",
      "stage": "live",
      "made": 8,
-     "total": 8
+     "total": 8,
+     "testing": false
     },
     {
      "title": "樹真的砍得倒",
@@ -49,7 +50,8 @@
      "img": "",
      "stage": "live",
      "made": 4,
-     "total": 9
+     "total": 9,
+     "testing": false
     },
     {
      "title": "砍樹和挖地更有手感",
@@ -58,7 +60,8 @@
      "img": "",
      "stage": "next",
      "made": 6,
-     "total": 6
+     "total": 6,
+     "testing": false
     },
     {
      "title": "往地下挖，挖出自己的基地",
@@ -67,16 +70,18 @@
      "img": "dig.jpg",
      "stage": "live",
      "made": 4,
-     "total": 9
+     "total": 9,
+     "testing": false
     },
     {
      "title": "坑道不架支撐會塌",
      "text": "挖太寬又沒架柱子，頂上會先裂、掉灰，然後整片塌下來。看到預兆還來得及跑。",
      "why": "",
      "img": "",
-     "stage": "live",
+     "stage": "doing",
      "made": 2,
-     "total": 2
+     "total": 3,
+     "testing": false
     },
     {
      "title": "天然洞窟、水晶洞和深層礦",
@@ -85,16 +90,18 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 5
+     "total": 5,
+     "testing": false
     },
     {
      "title": "自己塞的立體背包",
-     "text": "打開背包看得到每樣東西真的放在裡面，有好幾層口袋，東西自己塞。背包有二十幾款可以找。",
+     "text": "打開背包看得到每樣東西真的放在裡面，有好幾層口袋，東西自己塞。背包有二十幾款可以做。",
      "why": "",
      "img": "",
      "stage": "live",
      "made": 13,
-     "total": 15
+     "total": 15,
+     "testing": false
     },
     {
      "title": "照大小佔格子的背包",
@@ -103,7 +110,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 1
+     "total": 1,
+     "testing": false
     },
     {
      "title": "死了可以回自己的床",
@@ -112,25 +120,28 @@
      "img": "",
      "stage": "next",
      "made": 3,
-     "total": 3
+     "total": 3,
+     "testing": false
     },
     {
      "title": "受傷分部位，倒地能救",
      "text": "手、腳、頭、身體分開算傷。傷重會先倒在地上，隊友趕得上就能把你拉起來。",
      "why": "",
      "img": "",
-     "stage": "next",
+     "stage": "doing",
      "made": 5,
-     "total": 6
+     "total": 6,
+     "testing": false
     },
     {
      "title": "新手教學",
      "text": "從空手一路帶到點亮第一盞燈，每一步都告訴你下一件要做什麼。",
      "why": "",
      "img": "",
-     "stage": "next",
+     "stage": "doing",
      "made": 4,
-     "total": 5
+     "total": 5,
+     "testing": false
     }
    ]
   },
@@ -139,22 +150,24 @@
    "note": "從手工做，到整座廠自己跑",
    "cards": [
     {
-     "title": "用零件拼出自己的工廠",
-     "text": "遊戲只給零件，煉鐵、煉油、發電的廠房長什麼樣子由你決定。",
-     "why": "每個零件都有用處，不只是裝飾，所以蓋得合理的工廠會自己變好看。",
+     "title": "把機器接成自己的產線",
+     "text": "一台機器就是一整台，一次擺好。你要想的是怎麼用輸送帶、電線和管子，把一台一台機器接成會自己跑的工廠。",
+     "why": "",
      "img": "",
-     "stage": "live",
-     "made": 5,
-     "total": 5
+     "stage": "doing",
+     "made": 3,
+     "total": 4,
+     "testing": false
     },
     {
-     "title": "輸送帶和機械手",
+     "title": "輸送帶和管子",
      "text": "機器之間拉一條輸送帶，管子和接頭會自己對上，東西不用再用背的。",
      "why": "",
      "img": "",
      "stage": "live",
      "made": 6,
-     "total": 7
+     "total": 7,
+     "testing": false
     },
     {
      "title": "像土做的圓土窯",
@@ -163,7 +176,8 @@
      "img": "",
      "stage": "doing",
      "made": 2,
-     "total": 3
+     "total": 3,
+     "testing": false
     },
     {
      "title": "自己會挖礦的鑽機",
@@ -172,16 +186,18 @@
      "img": "",
      "stage": "doing",
      "made": 0,
-     "total": 1
+     "total": 1,
+     "testing": false
     },
     {
      "title": "鋸木機、煉鐵爐和小發電機",
      "text": "原木變木板，礦石變鐵錠，燒木屑就能發電。接在一起，就是你第一條自己會跑的產線。",
      "why": "",
      "img": "",
-     "stage": "next",
+     "stage": "doing",
      "made": 3,
-     "total": 3
+     "total": 3,
+     "testing": true
     },
     {
      "title": "新手工具機",
@@ -190,25 +206,28 @@
      "img": "",
      "stage": "doing",
      "made": 1,
-     "total": 2
+     "total": 2,
+     "testing": false
     },
     {
-     "title": "會自己分類的倉庫",
-     "text": "分揀機把輸送帶上的東西分到不同的路，自動倉庫負責收、存、照你要的送出來。",
+     "title": "會自己分類的倉庫和機械手",
+     "text": "分揀機把輸送帶上的東西分到不同的路，機械手從一邊拿到另一邊，自動倉庫負責收、存、照你要的送出來。",
      "why": "",
      "img": "",
      "stage": "doing",
-     "made": 1,
-     "total": 2
+     "made": 2,
+     "total": 3,
+     "testing": false
     },
     {
      "title": "箱子放旁邊就會送料",
      "text": "箱子貼著工作檯或土窯，材料自己進去、成品自己出來。蓋東西時也會直接用附近箱子裡的材料。",
      "why": "",
      "img": "",
-     "stage": "next",
+     "stage": "doing",
      "made": 5,
-     "total": 5
+     "total": 5,
+     "testing": true
     },
     {
      "title": "鋼鐵廠和石化廠",
@@ -217,7 +236,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 2
+     "total": 2,
+     "testing": false
     },
     {
      "title": "幫機器噴漆改色",
@@ -226,7 +246,8 @@
      "img": "",
      "stage": "doing",
      "made": 0,
-     "total": 1
+     "total": 1,
+     "testing": false
     },
     {
      "title": "電和水",
@@ -235,7 +256,8 @@
      "img": "",
      "stage": "live",
      "made": 1,
-     "total": 1
+     "total": 1,
+     "testing": false
     },
     {
      "title": "斷電斷水也是一種打法",
@@ -244,7 +266,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 0
+     "total": 0,
+     "testing": false
     },
     {
      "title": "親手顧一座核反應爐",
@@ -253,7 +276,8 @@
      "img": "",
      "stage": "doing",
      "made": 3,
-     "total": 8
+     "total": 8,
+     "testing": false
     },
     {
      "title": "更像家的房子",
@@ -262,7 +286,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 2
+     "total": 2,
+     "testing": false
     },
     {
      "title": "永遠有下一張訂單",
@@ -271,7 +296,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 0
+     "total": 1,
+     "testing": false
     }
    ]
   },
@@ -286,16 +312,18 @@
      "img": "",
      "stage": "next",
      "made": 3,
-     "total": 3
+     "total": 3,
+     "testing": false
     },
     {
      "title": "選一個職業",
      "text": "礦工、電網技師、克隆人技師，每種職業會的事不一樣，所以隊友很重要。死掉會忘記一部分，先養好備用身體就忘得少。",
      "why": "",
      "img": "",
-     "stage": "next",
+     "stage": "doing",
      "made": 5,
-     "total": 6
+     "total": 6,
+     "testing": false
     },
     {
      "title": "自己畫自己的臉",
@@ -304,7 +332,8 @@
      "img": "",
      "stage": "live",
      "made": 3,
-     "total": 3
+     "total": 3,
+     "testing": false
     },
     {
      "title": "請人幫忙做事",
@@ -313,7 +342,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 1
+     "total": 1,
+     "testing": false
     },
     {
      "title": "手機和基地台",
@@ -322,7 +352,8 @@
      "img": "",
      "stage": "doing",
      "made": 1,
-     "total": 4
+     "total": 4,
+     "testing": false
     },
     {
      "title": "駭進別人的設備",
@@ -331,7 +362,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 1
+     "total": 1,
+     "testing": false
     }
    ]
   },
@@ -346,7 +378,8 @@
      "img": "sea.jpg",
      "stage": "live",
      "made": 2,
-     "total": 6
+     "total": 6,
+     "testing": false
     },
     {
      "title": "有大浪的海",
@@ -355,16 +388,18 @@
      "img": "",
      "stage": "doing",
      "made": 2,
-     "total": 5
+     "total": 5,
+     "testing": false
     },
     {
-     "title": "飛得進去的雲，還有雨和雪",
-     "text": "雲是有厚度的，可以整個人飛進去。天會慢慢變陰，然後下雨或下雪。",
+     "title": "有厚度的雲，還有雨和雪",
+     "text": "雲不是貼在天上的圖，看得出厚薄和遠近。天會慢慢變陰，然後下雨或下雪。",
      "why": "",
      "img": "",
      "stage": "live",
      "made": 7,
-     "total": 7
+     "total": 7,
+     "testing": false
     },
     {
      "title": "爆炸會把地炸出坑",
@@ -373,7 +408,8 @@
      "img": "",
      "stage": "live",
      "made": 2,
-     "total": 2
+     "total": 2,
+     "testing": false
     },
     {
      "title": "廢墟城鎮和野外掩體",
@@ -382,7 +418,8 @@
      "img": "",
      "stage": "doing",
      "made": 3,
-     "total": 4
+     "total": 4,
+     "testing": false
     },
     {
      "title": "沒有盡頭的世界",
@@ -391,7 +428,18 @@
      "img": "",
      "stage": "doing",
      "made": 9,
-     "total": 18
+     "total": 18,
+     "testing": false
+    },
+    {
+     "title": "平順柔和的地面",
+     "text": "地面不再一塊一塊有稜有角，走起來、看起來都順。挖出來的洞跟旁邊的地接得自然。",
+     "why": "",
+     "img": "",
+     "stage": "plan",
+     "made": 0,
+     "total": 0,
+     "testing": false
     },
     {
      "title": "近看也有細節的森林和地面",
@@ -400,7 +448,18 @@
      "img": "",
      "stage": "doing",
      "made": 3,
-     "total": 13
+     "total": 13,
+     "testing": false
+    },
+    {
+     "title": "有空氣感的光影",
+     "text": "遠處的山會淡進霧裡，陽光和影子都柔和一點，早上和傍晚看起來不一樣。",
+     "why": "",
+     "img": "",
+     "stage": "doing",
+     "made": 0,
+     "total": 1,
+     "testing": false
     },
     {
      "title": "更多種不一樣的地方",
@@ -409,7 +468,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 2
+     "total": 2,
+     "testing": false
     },
     {
      "title": "看得出打過仗的戰場",
@@ -418,7 +478,8 @@
      "img": "",
      "stage": "doing",
      "made": 13,
-     "total": 17
+     "total": 17,
+     "testing": false
     },
     {
      "title": "自己挑畫風",
@@ -427,7 +488,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 0
+     "total": 1,
+     "testing": false
     }
    ]
   },
@@ -442,25 +504,28 @@
      "img": "",
      "stage": "live",
      "made": 2,
-     "total": 2
+     "total": 2,
+     "testing": false
     },
     {
      "title": "手感紮實的槍",
      "text": "槍聲清脆，後座和換彈都有份量。每把槍可以裝瞄準鏡和其他配件。",
      "why": "",
      "img": "",
-     "stage": "next",
+     "stage": "doing",
      "made": 11,
-     "total": 14
+     "total": 14,
+     "testing": false
     },
     {
      "title": "招募自己的士兵",
-     "text": "蓋兵營招兵，叫他們跟著你、守住這裡、進攻或撤退。他們會找掩體，也會把傷兵拖回來。",
+     "text": "蓋兵營招兵，叫他們跟著你、守住這裡、進攻或撤退。士兵會自己找掩體。",
      "why": "",
      "img": "army.jpg",
      "stage": "live",
      "made": 4,
-     "total": 6
+     "total": 6,
+     "testing": false
     },
     {
      "title": "更多種士兵，還會坐車",
@@ -469,16 +534,28 @@
      "img": "",
      "stage": "doing",
      "made": 1,
-     "total": 2
+     "total": 2,
+     "testing": false
     },
     {
      "title": "有守衛的遺跡",
      "text": "野外有舊機器和砲塔看守的據點，打下來有機槍和零件。不想遇到敵人，開世界時可以關掉。",
      "why": "一個人玩的時候也要有仗可以打、有地方可以探。",
      "img": "",
-     "stage": "plan",
+     "stage": "doing",
      "made": 0,
-     "total": 0
+     "total": 1,
+     "testing": false
+    },
+    {
+     "title": "打得壞的磚牆",
+     "text": "磚牆挨了子彈和炸藥會一塊一塊掉下來。碎磚會留在地上，後來的人一看就知道這裡打過仗。",
+     "why": "",
+     "img": "",
+     "stage": "doing",
+     "made": 0,
+     "total": 1,
+     "testing": false
     }
    ]
   },
@@ -493,7 +570,8 @@
      "img": "",
      "stage": "doing",
      "made": 6,
-     "total": 8
+     "total": 8,
+     "testing": false
     },
     {
      "title": "船",
@@ -502,7 +580,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 1
+     "total": 1,
+     "testing": false
     },
     {
      "title": "坐進駕駛艙開飛機",
@@ -511,25 +590,28 @@
      "img": "",
      "stage": "doing",
      "made": 1,
-     "total": 4
+     "total": 4,
+     "testing": false
     },
     {
      "title": "自己鋪跑道",
      "text": "地面平不平，飛機都感覺得到。泥地會晃，太陡會翻，好的跑道要花力氣鋪。",
      "why": "",
      "img": "",
-     "stage": "next",
+     "stage": "doing",
      "made": 4,
-     "total": 5
+     "total": 5,
+     "testing": false
     },
     {
      "title": "空戰、雷達和防空",
      "text": "雷達抓飛機，防空飛彈追上去。躲進雲裡，別人就真的看不到你。",
      "why": "",
      "img": "",
-     "stage": "next",
-     "made": 7,
-     "total": 7
+     "stage": "doing",
+     "made": 8,
+     "total": 10,
+     "testing": false
     }
    ]
   },
@@ -542,9 +624,10 @@
      "text": "先是閃光，再來是衝擊波，然後蘑菇雲慢慢升起來。海邊會有海嘯，附近的電器會壞掉。",
      "why": "",
      "img": "",
-     "stage": "live",
-     "made": 10,
-     "total": 12
+     "stage": "doing",
+     "made": 14,
+     "total": 18,
+     "testing": false
     },
     {
      "title": "輻射和落塵",
@@ -553,7 +636,8 @@
      "img": "",
      "stage": "doing",
      "made": 2,
-     "total": 3
+     "total": 3,
+     "testing": false
     },
     {
      "title": "自己拼飛彈",
@@ -562,16 +646,18 @@
      "img": "",
      "stage": "doing",
      "made": 7,
-     "total": 10
+     "total": 10,
+     "testing": false
     },
     {
      "title": "發射要兩把鑰匙",
      "text": "在地圖上選目標，轉動兩把鑰匙才能發射。一個人也做得到，但要等，而且全世界都會知道。",
      "why": "",
      "img": "",
-     "stage": "next",
+     "stage": "doing",
      "made": 4,
-     "total": 6
+     "total": 6,
+     "testing": false
     }
    ]
   },
@@ -586,16 +672,18 @@
      "img": "",
      "stage": "live",
      "made": 2,
-     "total": 2
+     "total": 2,
+     "testing": false
     },
     {
      "title": "建立自己的國家",
      "text": "寫建國書、鑄國璽，再用電臺告訴全世界。你可以畫領地、訂規則，也可以宣戰和談和。",
      "why": "",
      "img": "",
-     "stage": "next",
+     "stage": "doing",
      "made": 9,
-     "total": 9
+     "total": 9,
+     "testing": true
     },
     {
      "title": "上千人的國家戰爭",
@@ -604,7 +692,8 @@
      "img": "",
      "stage": "doing",
      "made": 2,
-     "total": 3
+     "total": 3,
+     "testing": false
     },
     {
      "title": "交易、公司和轉運站",
@@ -613,7 +702,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 3
+     "total": 3,
+     "testing": false
     },
     {
      "title": "賽季",
@@ -622,7 +712,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 1
+     "total": 1,
+     "testing": false
     },
     {
      "title": "戰區外的地堡",
@@ -631,7 +722,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 1
+     "total": 1,
+     "testing": false
     }
    ]
   },
@@ -646,34 +738,38 @@
      "img": "",
      "stage": "live",
      "made": 7,
-     "total": 8
+     "total": 8,
+     "testing": false
     },
     {
      "title": "抬手看手錶，用輪盤換工具",
      "text": "血量、體力、時間和方向都在手錶上，抬手就看得到。換工具叫出輪盤選，畫面上不會一直掛著一排格子。",
      "why": "",
      "img": "",
-     "stage": "next",
+     "stage": "doing",
      "made": 7,
-     "total": 8
+     "total": 8,
+     "testing": false
     },
     {
      "title": "測試模式",
-     "text": "可以飛、可以叫出任何東西、改時間和天氣。想直接試試看大東西的人用這個。",
+     "text": "可以飛、可以傳送、拿到各種材料、改時間和天氣。想先到處試試看的人用這個。",
      "why": "",
      "img": "",
      "stage": "live",
      "made": 7,
-     "total": 8
+     "total": 8,
+     "testing": false
     },
     {
      "title": "新的主畫面和世界清單",
      "text": "桌上擺著一個小小的世界，偶爾會被飛彈炸到。世界可以改名、複製和刪除。",
      "why": "",
      "img": "",
-     "stage": "next",
+     "stage": "doing",
      "made": 3,
-     "total": 5
+     "total": 5,
+     "testing": false
     },
     {
      "title": "每台機器有自己的操作畫面",
@@ -682,7 +778,8 @@
      "img": "",
      "stage": "doing",
      "made": 1,
-     "total": 5
+     "total": 5,
+     "testing": false
     },
     {
      "title": "蓋東西更直覺",
@@ -691,7 +788,8 @@
      "img": "",
      "stage": "doing",
      "made": 1,
-     "total": 3
+     "total": 3,
+     "testing": false
     },
     {
      "title": "更順、更穩",
@@ -700,7 +798,8 @@
      "img": "",
      "stage": "doing",
      "made": 25,
-     "total": 45
+     "total": 45,
+     "testing": false
     },
     {
      "title": "Mac 也能玩",
@@ -709,7 +808,8 @@
      "img": "",
      "stage": "plan",
      "made": 0,
-     "total": 1
+     "total": 1,
+     "testing": false
     }
    ]
   }
