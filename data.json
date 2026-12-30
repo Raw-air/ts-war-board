@@ -5,8 +5,8 @@
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 199,
-  "doing": 50,
+  "waiting": 200,
+  "doing": 49,
   "planning": 51,
   "todo": 94,
   "rejected": 2,
@@ -6014,10 +6014,10 @@
        {
         "id": "Q-18.1",
         "name": "放下去的工作檯中間穿出矮樹、旁邊的樹不見、兩張貼著放會互穿",
-        "status": "doing",
-        "note": "實機看到的，原因還沒查",
+        "status": "waiting",
+        "note": "寫好了，還沒編過",
         "src": "",
-        "who": "世界部",
+        "who": "",
         "children": []
        },
        {
