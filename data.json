@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 17:58（臺灣時間）",
+ "updated": "2026-12-30 18:06（臺灣時間）",
  "total": 686,
  "counts": {
   "done": 185,
   "ready": 41,
-  "waiting": 211,
-  "doing": 54,
+  "waiting": 212,
+  "doing": 53,
   "planning": 49,
   "todo": 86,
   "rejected": 2,
@@ -1720,10 +1720,10 @@
          {
           "id": "C-2.6.2",
           "name": "四格煉鐵爐：礦石加木炭出鐵錠",
-          "status": "doing",
-          "note": "Alpha 第一波，整台做：模型、動畫、聲音、效果、用途（…）",
+          "status": "waiting",
+          "note": "四格煉鐵爐整台寫好，還沒編過",
           "src": "",
-          "who": "生活部",
+          "who": "",
           "children": []
          },
          {
