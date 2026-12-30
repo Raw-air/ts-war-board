@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 10:46（臺灣時間）",
+ "updated": "2026-12-30 10:47（臺灣時間）",
  "total": 680,
  "counts": {
   "done": 185,
   "ready": 41,
   "waiting": 194,
-  "doing": 51,
+  "doing": 53,
   "planning": 51,
-  "todo": 98,
+  "todo": 96,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -951,10 +951,10 @@
        {
         "id": "W-15.1",
         "name": "第一步：共用的繞回來算法、地形接起來、往東飛一圈回到原地",
-        "status": "todo",
+        "status": "doing",
         "note": "設計稿寫好了，還沒動手；約 35 個檔 80 處；玩家還不能自己開飛機，實機先用開發者飛行驗",
         "src": "",
-        "who": "",
+        "who": "世界部",
         "children": []
        },
        {
@@ -6411,10 +6411,10 @@
      {
       "id": "Z-9",
       "name": "把試玩版線收進第七包線（兩條線收成一條）",
-      "status": "todo",
+      "status": "doing",
       "note": "計畫寫好了，還沒動手",
       "src": "",
-      "who": "",
+      "who": "統籌",
       "children": []
      }
     ]
