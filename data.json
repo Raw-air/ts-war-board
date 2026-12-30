@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-30 18:37（臺灣時間）",
- "total": 688,
+ "total": 689,
  "counts": {
   "done": 185,
   "ready": 42,
   "waiting": 213,
   "doing": 54,
   "planning": 49,
-  "todo": 85,
+  "todo": 86,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -3183,6 +3183,15 @@
       "note": "計畫寫好了，等國家進來才寫程式。使用者選了：沒宣戰的外國人先打我，兵和砲塔只對動手的人還手，十分鐘後停",
       "src": "",
       "who": "戰鬥部",
+      "children": []
+     },
+     {
+      "id": "K-10",
+      "name": "開荒合約：永遠有三張交東西換東西的單子",
+      "status": "todo",
+      "note": "Alpha 第二波，還沒人接；讓產線做出來的東西有地方去",
+      "src": "",
+      "who": "",
       "children": []
      }
     ]
