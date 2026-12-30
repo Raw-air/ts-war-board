@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-31 02:33（臺灣時間）",
- "total": 701,
+ "updated": "2026-12-31 02:34（臺灣時間）",
+ "total": 702,
  "counts": {
   "done": 185,
   "ready": 42,
   "waiting": 216,
   "doing": 57,
   "planning": 48,
-  "todo": 93,
+  "todo": 94,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -6777,6 +6777,15 @@
       "name": "給使用者和玩家看的白話路線圖網站（從待辦樹自動算進度）",
       "status": "ready",
       "note": "路線圖網站上線，進度從待辦樹自動算",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "J-15",
+      "name": "1,510 種零件逐一過一遍：有沒有作用、材質標記、玩家看的字",
+      "status": "todo",
+      "note": "交代文件寫好（施工大隊），等使用者開",
       "src": "",
       "who": "",
       "children": []
