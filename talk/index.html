@@ -105,7 +105,7 @@ textarea{font:inherit;width:100%;min-height:92px;padding:10px 12px;border:1px so
 </style></head><body data-view="chat">
 <header><h1>TS-WAR</h1>
 <div class="views"><button type="button" id="v-chat" aria-pressed="true">討論</button><button type="button" id="v-ask" aria-pressed="false">等你決定<span class="n" id="askn" hidden></span></button></div>
-<span id="stat">連線中…</span><input id="q" placeholder="找字" aria-label="找字"></header>
+<span id="stat">連線中…</span><button type="button" id="login" class="ghost" hidden>登入</button><input id="q" placeholder="找字" aria-label="找字"></header>
 <nav id="nav" aria-label="只看某一隊"></nav>
 <main id="main"><div id="chat"><p class="empty">讀取中…</p></div>
 <div id="ask"><p class="lead">有空再填就好。每一題點一個選項、想補充就寫，按「送出答案」。沒回的那一題先擱著，其他工作照常做。</p><div class="tabs" id="tabs"></div><div id="qlist"></div></div></main>
@@ -115,8 +115,16 @@ textarea{font:inherit;width:100%;min-height:92px;padding:10px 12px;border:1px so
 <div id="zoom" role="dialog" aria-label="放大的圖"><button type="button">關掉</button><img id="zoomimg" alt=""></div>
 <script>
 const PUB={"repo": "Raw-air/ts-war-board", "branch": "talk-data"};
+const FB={"apiKey": "AIzaSyCYK8EFYwsr5hhlHPWL25uS1lBtsPO6D6k", "authDomain": "tswar-board.firebaseapp.com", "databaseURL": "https://tswar-board-default-rtdb.asia-southeast1.firebasedatabase.app", "projectId": "tswar-board", "appId": "1:125501588931:web:8c0e24241a4da6ab1ee976"};
+let canWrite=!PUB,fb=null,fbUser=null,live=false,mine={};
 const ART='https://claude.ai/artifact/VxE2TKMhkCK7KRWwxNm2uK';
 const post=(p,d)=>fetch(p,{method:'POST',headers:{'Content-Type':'application/json','X-Talk':'1'},body:JSON.stringify(d)}).then(r=>r.json());
+async function sendAnswer(id,d){
+  if(fb&&PUB){await fb.database().ref('in/answers/'+id).set({choice:d.choice||'',note:(d.note||'').trim(),ts:firebase.database.ServerValue.TIMESTAMP});return {ok:true}}
+  return post('/answer',{id,choice:d.choice,note:d.note})}
+async function sendSay(to,text){
+  if(fb&&PUB){await fb.database().ref('in/say').push({to,text,ts:firebase.database.ServerValue.TIMESTAMP});return {ok:true}}
+  return post('/say',{to,text})}
 const $=s=>document.querySelector(s),main=$('#main'),nav=$('#nav'),chat=$('#chat');
 let all=[],pick='全部',seen=new Set(),first=true,unread={},ask={questions:[],answers:{}},filter='todo',editing={};
 let drafts={},sent={};
@@ -136,7 +144,7 @@ async function load(){
 /* ---- 討論 ---- */
 function teams(){const c={};for(const m of all){c[m.from]=(c[m.from]||0)+1}return c}
 function drawNav(){
-  if(!PUB)sayTeams();
+  if(canWrite)sayTeams();
   const c=teams(),names=Object.keys(c).sort((a,b)=>(a==='統籌'?-1:b==='統籌'?1:a.localeCompare(b,'zh-Hant')));
   nav.innerHTML='';
   for(const n of ['全部',...names]){
@@ -179,15 +187,18 @@ function card(q){
     box.append(el('div','a','你答了：'+(a.choice||'')+(o&&o.label?'　'+o.label:'')));
     if(a.note)box.append(el('div','nn',a.note));
     box.append(el('div','tt',(a.at||'')+' 存好了，會轉給那一隊'));
-    if(!PUB){const e=el('button','ghost','改答案');e.type='button';e.onclick=()=>{drafts[id]={choice:a.choice||'',note:a.note||''};editing[id]=true;keep();drawAsk()};
+    if(canWrite){const e=el('button','ghost','改答案');e.type='button';e.onclick=()=>{drafts[id]={choice:a.choice||'',note:a.note||''};editing[id]=true;keep();drawAsk()};
     const r=el('div','row');r.append(e);box.append(r)}c.append(box);return c}
   const d=drafts[id]||(drafts[id]={choice:'',note:''}),opts=q.options||[];
-  if(PUB){
+  if(!canWrite){
     if(opts.length){const ul=el('ul','olist');for(const o of opts){const li=el('li'),st=el('strong','',String(o.key)+(o.label?'　'+o.label:''));
       if(q.pick&&String(q.pick)===String(o.key))st.append(el('span','rec','統籌建議'));li.append(st);if(o.text)li.append(el('small','',o.text));ul.append(li)}
       const w=el('div');w.append(el('b','','選項'),ul);c.append(w)}
-    const go=el('a','send','去填答案');go.href=ART;go.target='_blank';go.rel='noopener';
-    const r=el('div','row');r.append(go,el('span','msg','會開你的私人頁，在那裡點選項、按送出就直接存好了。這一頁是公開的，所以只能看。'));c.append(r);return c}
+    const r=el('div','row');
+    if(FB){const go=el('button','send',fbUser?'這個帳號只能看':'用 Google 登入後填答案');go.type='button';go.disabled=!!fbUser;go.onclick=fbLogin;
+      r.append(go,el('span','msg',fbUser?'填答案要用主人的帳號登入。':'登入一次就好，之後點選項、按送出就直接存。'))}
+    else{const go=el('a','send','去填答案');go.href=ART;go.target='_blank';go.rel='noopener';r.append(go,el('span','msg','會開你的私人頁。'))}
+    c.append(r);return c}
   const send=el('button','send','送出答案');send.type='button';
   const msg=el('span','msg','');
   const fresh=()=>{send.disabled=!(d.choice||d.note.trim());send.setAttribute('aria-disabled',String(send.disabled))};
@@ -200,8 +211,8 @@ function card(q){
   const nl=el('label','note',opts.length?'想補充的、要改哪裡（可以不寫）':'你的回答'),ta=el('textarea');ta.id='n-'+id;ta.value=d.note;
   ta.placeholder='例如：第三個不要、那個顏色再深一點……越詳細越好';ta.oninput=()=>{d.note=ta.value;keep();fresh()};nl.append(ta);c.append(nl);
   send.onclick=async()=>{send.disabled=true;msg.textContent='存檔中…';
-    try{const r=await post('/answer',{id,choice:d.choice,note:d.note});if(!r.ok)throw new Error(r.err||'');
-      ask.answers[id]={choice:d.choice,note:d.note.trim(),at:'剛剛'};delete drafts[id];editing[id]=false;keep();askSig='';drawAsk()}
+    try{const r=await sendAnswer(id,d);if(!r.ok)throw new Error(r.err||'');
+      ask.answers[id]=mine[id]={choice:d.choice,note:d.note.trim(),at:'剛剛'};delete drafts[id];editing[id]=false;keep();askSig='';drawAsk()}
     catch(e){msg.textContent='沒存到'+(e.message?'（'+e.message+'）':'')+'，再按一次。';send.disabled=false}};
   const row=el('div','row');row.append(send,msg);
   if(a){const x=el('button','ghost','不改了');x.type='button';x.onclick=()=>{editing[id]=false;drawAsk()};row.append(x)}
@@ -225,18 +236,21 @@ let askSig='';
 function view(v){document.body.dataset.view=v;$('#v-chat').setAttribute('aria-pressed',String(v==='chat'));$('#v-ask').setAttribute('aria-pressed',String(v==='ask'));
   if(v==='chat'){main.scrollTop=main.scrollHeight}else{main.scrollTop=0;drawAsk()}
   try{history.replaceState(null,'',v==='ask'?'#ask':'#')}catch(e){}}
+function apply(j){
+  let fresh=0;j.msgs=j.msgs||[];
+  for(const m of j.msgs){if(!seen.has(m.id)){seen.add(m.id);if(!first){m.fresh=true;fresh++;unread[m.from]=(unread[m.from]||0)+1}}else{const o=all.find(x=>x.id===m.id);if(o&&o.fresh)m.fresh=true}}
+  const was=atEnd();all=j.msgs;
+  $('#stat').textContent=j.ok?`${all.length} 則留言，${j.at} 更新`+(live?'（即時）':''):(j.err||'連不上')+(j.at?`（${j.at}）`:'');
+  $('#stat').className=j.ok?'':'bad';
+  if(fresh||first){draw(false);if(fresh&&!was&&document.body.dataset.view==='chat')$('#down').style.display='block';document.title=fresh&&document.hidden?`(${fresh}) TS-WAR 留言板`:'TS-WAR 留言板'}
+  if(j.ask){const na={questions:j.ask.questions||[],answers:j.ask.answers||{}};
+    for(const id in mine){if(na.answers[id])delete mine[id];else na.answers[id]=mine[id]}
+    const sg=JSON.stringify(na);if(sg!==askSig){askSig=sg;ask=na;for(const id in ask.answers){if(!editing[id]){delete drafts[id];delete sent[id]}}keep();drawAsk()}}
+  if(all.length||j.ok)first=false;
+}
 async function tick(){
-  try{
-    const j=await load();
-    let fresh=0;
-    for(const m of j.msgs){if(!seen.has(m.id)){seen.add(m.id);if(!first){m.fresh=true;fresh++;unread[m.from]=(unread[m.from]||0)+1}}else{const o=all.find(x=>x.id===m.id);if(o&&o.fresh)m.fresh=true}}
-    const was=atEnd();all=j.msgs;
-    $('#stat').textContent=j.ok?`${all.length} 則留言，${j.at} 更新`:(j.err||'連不上')+(j.at?`（${j.at}）`:'');
-    $('#stat').className=j.ok?'':'bad';
-    if(fresh||first){draw(false);if(fresh&&!was&&document.body.dataset.view==='chat')$('#down').style.display='block';document.title=fresh&&document.hidden?`(${fresh}) TS-WAR 留言板`:'TS-WAR 留言板'}
-    if(j.ask){const s=JSON.stringify(j.ask);if(s!==askSig){askSig=s;ask=j.ask;for(const id in ask.answers){if(!editing[id]){delete drafts[id];delete sent[id]}}keep();drawAsk()}}
-    if(all.length||j.ok)first=false;
-  }catch(e){$('#stat').textContent='讀不到資料，等一下會自己再試';$('#stat').className='bad'}
+  if(live)return;
+  try{apply(await load())}catch(e){$('#stat').textContent='讀不到資料，等一下會自己再試';$('#stat').className='bad'}
 }
 $('#q').oninput=()=>draw(true);
 $('#down').onclick=()=>{main.scrollTop=main.scrollHeight;$('#down').style.display='none'};
@@ -247,12 +261,35 @@ addEventListener('keydown',e=>{if(e.key==='Escape')$('#zoom').classList.remove('
 document.onvisibilitychange=()=>{if(!document.hidden)document.title='TS-WAR 留言板'};
 function sayTeams(){const sel=$('#sayto'),cur=sel.value||'全部',names=['全部',...Object.keys(teams()).filter(n=>n!=='使用者').sort((a,b)=>a.localeCompare(b,'zh-Hant'))];
   if(sel.options.length===names.length)return;sel.textContent='';for(const n of names){const o=el('option','','給 '+n);o.value=n;sel.append(o)}sel.value=names.includes(cur)?cur:'全部'}
-if(!PUB){$('#say').hidden=false;$('#saymsg').hidden=false;
+function showSay(){$('#say').hidden=!canWrite;$('#saymsg').hidden=!canWrite;if(canWrite)sayTeams()}
+{
   $('#saygo').onclick=async()=>{const t=$('#saytext').value.trim();if(!t)return;$('#saygo').disabled=true;$('#saymsg').textContent='送出中，大概要十幾秒…';
-    try{const r=await post('/say',{to:$('#sayto').value,text:t});if(!r.ok)throw new Error(r.err||'');$('#saytext').value='';$('#saymsg').textContent='送出了。各隊下次讀留言板就會看到。';tick()}
+    try{const r=await sendSay($('#sayto').value,t);if(!r.ok)throw new Error(r.err||'');$('#saytext').value='';$('#saymsg').textContent='送出了，等一下會出現在上面。各隊下次讀留言板就會看到。';if(!live)tick()}
     catch(e){$('#saymsg').textContent='沒送出去'+(e.message?'（'+e.message+'）':'')+'，再按一次。'}
     $('#saygo').disabled=false};
   $('#saytext').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.ctrlKey||e.metaKey))$('#saygo').click()})}
+showSay();
+/* ---- Firebase：即時更新；主人登入後可以寫 ---- */
+function fbLogin(){if(!fb)return;const p=new firebase.auth.GoogleAuthProvider();fb.auth().signInWithPopup(p).catch(()=>fb.auth().signInWithRedirect(p))}
+function loginLabel(){const b=$('#login');if(!FB){b.hidden=true;return}b.hidden=false;
+  b.textContent=!fbUser?'登入':canWrite?'已登入，可以填答案和打字':'已登入（只能看）';b.disabled=!!fbUser}
+function fbStart(){
+  const add=u=>new Promise((ok,no)=>{const t=document.createElement('script');t.src=u;t.onload=ok;t.onerror=no;document.head.append(t)});
+  const base='https://www.gstatic.com/firebasejs/10.12.5/firebase-';
+  add(base+'app-compat.js').then(()=>Promise.all([add(base+'auth-compat.js'),add(base+'database-compat.js')])).then(()=>{
+    fb=firebase.initializeApp(FB);
+    fb.database().ref('pub').on('value',sn=>{const j=sn.val();if(j&&j.msgs){live=true;apply(j)}});
+    let owner;
+    const settle=()=>{if(owner===undefined)return;
+      const g=fbUser&&fbUser.providerData.some(p=>p.providerId==='google.com');
+      if(g&&owner===null){fb.database().ref('owner').set(fbUser.uid).catch(()=>{});return}
+      const was=canWrite;canWrite=!!(fbUser&&owner===fbUser.uid);loginLabel();showSay();if(was!==canWrite||true){askSig='';drawAsk()}};
+    fb.database().ref('owner').on('value',sn=>{owner=sn.val();settle()});
+    fb.auth().onAuthStateChanged(u=>{fbUser=u;loginLabel();settle()});
+  }).catch(()=>{$('#stat').textContent='即時連線沒接上，先用慢的方式更新';});
+}
+$('#login').onclick=fbLogin;loginLabel();
+if(FB)fbStart();
 if(location.hash==='#ask')view('ask');
 tick();setInterval(tick,90000);
 </script></body></html>
