@@ -1,13 +1,13 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-31 02:40（臺灣時間）",
- "total": 706,
+ "total": 707,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 216,
   "doing": 58,
-  "planning": 48,
+  "planning": 49,
   "todo": 96,
   "rejected": 2,
   "paused": 25,
@@ -2119,6 +2119,15 @@
       "name": "機器共用規格：加一台新機器只要加資料和模型，不用改共用程式",
       "status": "todo",
       "note": "交代文件寫好，等使用者開大隊；控制箱那一塊歸倉庫隊",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "C-18",
+      "name": "自己拉鐵軌和輸送帶：像工廠遊戲那樣一拉就鋪好",
+      "status": "planning",
+      "note": "使用者 12/31 要的；工具機隊接，先出兩種拉法的示意圖給他選",
       "src": "",
       "who": "",
       "children": []
