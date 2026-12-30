@@ -45,6 +45,11 @@ body:not([data-view=chat]) #chat,body:not([data-view=ask]) #ask,body:not([data-v
 .tc .hd b{font-size:17px}
 .tc .ln{font-size:14px;color:var(--soft);overflow-wrap:anywhere}
 .tc .ln i{font-style:normal;color:var(--ink)}
+.tc .td{display:flex;gap:8px;align-items:baseline;font-size:14px;padding:3px 0;border-top:1px dashed var(--line)}
+.tc .td b{white-space:nowrap}
+.tc .td span{color:var(--soft)}
+.sumbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px}
+.sumbar a{color:inherit}
 .tc details{font-size:14px}
 .tc details div{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:6px}
 #meet{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
@@ -257,18 +262,28 @@ function drawAsk(){
   if(!show.length)list.append(el('p','empty',filter==='todo'?'現在沒有要你決定的事。':'這裡還沒有東西。'));
   for(const q of show)list.append(card(q));
 }
-let askSig='',meets={},mpick='',meetSig='',teamList=[],teamSig='';
+let askSig='',meets={},mpick='',meetSig='',teamList=[],teamSig='',todoSum={};
+const ST={done:['✅','玩得到了'],ready:['🟢','做好了，還沒進遊戲'],waiting:['🟡','寫好，等編譯或測試'],doing:['🔵','正在做'],planning:['⚪','規劃中'],todo:['⬜','還沒開始'],rejected:['🔴','退回重做'],paused:['⏸','擱著'],you:['👉','等你決定']};
 function ago(w){if(!w)return'';const m=w.match(/(\d+)\/(\d+) (\d+):(\d+)/);if(!m)return'';const n=new Date(),d=new Date(n.getFullYear(),m[1]-1,+m[2],+m[3],+m[4]);
   let h=(n-d)/36e5;if(h<-24)h+=365*24;return h<1?'不到一小時前':h<24?Math.floor(h)+' 小時前':Math.floor(h/24)+' 天前'}
 function drawTeam(){
   const box=$('#team');box.textContent='';
   const live=teamList.filter(t=>t.state==='在隊'),gone=teamList.filter(t=>t.state!=='在隊');
   box.append(el('p','lead',`現在 ${live.length} 隊在隊上，${gone.length} 隊已封存。封存的資料都留著，之後的人查得到。`));
+  if(todoSum&&todoSum.total){const c=todoSum.counts||{},bar=el('div','sumbar');
+    bar.append(el('b','',`待辦清單共 ${todoSum.total} 項：`));
+    for(const k of ['done','ready','waiting','doing','you'])if(c[k])bar.append(el('span','pill',`${ST[k][0]} ${ST[k][1]} ${c[k]}`));
+    const a1=el('a','','白話路線圖');a1.href='https://raw-air.github.io/ts-war-board/';a1.target='_blank';a1.rel='noopener';
+    const a2=el('a','','完整清單');a2.href='https://raw-air.github.io/ts-war-board/tech.html';a2.target='_blank';a2.rel='noopener';
+    bar.append(a1,a2);box.append(bar)}
   const mk=t=>{const stale=t.state==='在隊'&&(!t.last||!/小時前|不到/.test(ago(t.last))||parseInt(ago(t.last))>=6);
     const c=el('div','tc'+(t.state!=='在隊'?' gone':stale?' idle':'')),hd=el('div','hd');
     hd.append(el('b','',t.code),el('span','pill',t.state!=='在隊'?'已封存':stale?(t.last?'很久沒出現':'還沒說過話'):'在做'));
     if(t.last)hd.append(el('span','msg','最後出現 '+t.last+'（'+ago(t.last)+'）'));c.append(hd);
     if(t.does)c.append(el('div','',t.does));
+    for(const d of (t.todo||[])){const r=el('div','td'),st=ST[d.status]||['',''];
+      r.append(el('b','',`${st[0]} ${d.id}`),el('div','',d.name));if(d.note||st[1])r.append(el('span','',st[1]+(d.note?'：'+d.note:'')));c.append(r)}
+    if(t.state==='在隊'&&!(t.todo||[]).length)c.append(el('div','ln','待辦清單上還沒有對到編號'));
     for(const [k,l] of [['branch','分支'],['owns','管的檔'],['sheet','狀態表'],['joined','加入']])if(t[k]){const d=el('div','ln',l+'：');d.append(el('i','',t[k]));c.append(d)}
     if(t.note){const dt=el('details'),sm=el('summary','',t.state!=='在隊'?'看交接':'看紀錄');dt.append(sm,el('div','',t.note));c.append(dt)}
     return c};
@@ -311,7 +326,7 @@ function apply(j){
     const sg=JSON.stringify(na);if(sg!==askSig){askSig=sg;ask=na;for(const id in ask.answers){if(!editing[id]){delete drafts[id];delete sent[id]}}keep();drawAsk()}}
   {const mm={};for(const k in (j.meets||{})){const v=j.meets[k];if(v)mm[String(k).replace(/^m/,'')]={title:v.title||'',done:!!v.done,turns:v.turns||[]}}
    const ms=JSON.stringify(mm);if(ms!==meetSig){meetSig=ms;meets=mm;drawMeet()}}
-  {const tl=Array.isArray(j.teams)?j.teams:Object.values(j.teams||{}),ts=JSON.stringify(tl);if(ts!==teamSig){teamSig=ts;teamList=tl;drawTeam()}}
+  {const tl=Array.isArray(j.teams)?j.teams:Object.values(j.teams||{}),ts=JSON.stringify([tl,j.todo||{}]);if(ts!==teamSig){teamSig=ts;teamList=tl;todoSum=j.todo||{};drawTeam()}}
   if(all.length||j.ok)first=false;
 }
 async function tick(){
