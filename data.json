@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-30 20:23（臺灣時間）",
+ "updated": "2026-12-30 20:47（臺灣時間）",
  "total": 691,
  "counts": {
   "done": 185,
   "ready": 42,
-  "waiting": 214,
-  "doing": 55,
+  "waiting": 215,
+  "doing": 54,
   "planning": 48,
   "todo": 87,
   "rejected": 2,
@@ -2238,10 +2238,10 @@
      {
       "id": "M-10",
       "name": "機器可以噴漆改色：顏料、噴槍，只有烤漆的零件變色",
-      "status": "doing",
-      "note": "使用者說手持噴槍和噴漆房都做（第 252 則）；派工中",
+      "status": "waiting",
+      "note": "噴漆改色寫好，還沒編過",
       "src": "",
-      "who": "生活部",
+      "who": "",
       "children": []
      }
     ]
