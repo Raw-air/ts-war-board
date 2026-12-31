@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-31 15:40（臺灣時間）",
- "total": 727,
+ "total": 728,
  "counts": {
   "done": 185,
   "ready": 44,
   "waiting": 216,
   "doing": 59,
   "planning": 49,
-  "todo": 114,
+  "todo": 115,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -1676,6 +1676,15 @@
        {
         "id": "H-9.8",
         "name": "【優先】挖土自由挖、不選種類；一鏟一勺土直接進背包",
+        "status": "todo",
+        "note": "還沒開始",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "H-9.9",
+        "name": "【優先】砍樹看哪砍哪：動畫和位置要對、看的地方真的被破壞被砍下來；地上的木頭要砍成小塊才能撿",
         "status": "todo",
         "note": "還沒開始",
         "src": "",
