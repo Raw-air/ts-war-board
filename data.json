@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-31 09:15（臺灣時間）",
- "total": 710,
+ "total": 711,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 216,
   "doing": 59,
   "planning": 49,
-  "todo": 98,
+  "todo": 99,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -2206,7 +2206,17 @@
       "note": "還沒開始；計畫估約 219 座外形、26 台工具機，還有 25 種本來就一塊的；跟 C-2 一批一批走",
       "src": "第 21、36、41 則",
       "who": "",
-      "children": []
+      "children": [
+       {
+        "id": "M-2.1",
+        "name": "木箱兩種都做：原木包鐵角＝玩家自己釘的木箱，綠木框＝軍用補給箱（模型在 …）",
+        "status": "todo",
+        "note": "還沒開始",
+        "src": "",
+        "who": "",
+        "children": []
+       }
+      ]
      },
      {
       "id": "M-3",
