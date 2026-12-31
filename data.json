@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-31 15:39（臺灣時間）",
- "total": 726,
+ "updated": "2026-12-31 15:40（臺灣時間）",
+ "total": 727,
  "counts": {
   "done": 185,
   "ready": 44,
   "waiting": 216,
   "doing": 59,
   "planning": 49,
-  "todo": 113,
+  "todo": 114,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -1667,6 +1667,15 @@
        {
         "id": "H-9.7",
         "name": "【優先】拿掉按 E 切換互動模式：直接點機器上的部位（例如點電表看電力）",
+        "status": "todo",
+        "note": "還沒開始",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "H-9.8",
+        "name": "【優先】挖土自由挖、不選種類；一鏟一勺土直接進背包",
         "status": "todo",
         "note": "還沒開始",
         "src": "",
