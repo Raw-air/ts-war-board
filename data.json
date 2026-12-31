@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-31 15:40（臺灣時間）",
- "total": 732,
+ "total": 733,
  "counts": {
   "done": 185,
   "ready": 44,
   "waiting": 216,
   "doing": 59,
   "planning": 49,
-  "todo": 119,
+  "todo": 120,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -1705,6 +1705,15 @@
      {
       "id": "H-10",
       "name": "【優先】重生點是絕對安全的地堡：先組隊，在地堡的白板選重生區域，盡量避開國家領地",
+      "status": "todo",
+      "note": "還沒開始",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "H-11",
+      "name": "【優先】手錶上組隊：跟附近的玩家配對、看隊伍訊息、加好友",
       "status": "todo",
       "note": "還沒開始",
       "src": "",
