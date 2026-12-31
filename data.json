@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-31 09:16（臺灣時間）",
- "total": 713,
+ "updated": "2026-12-31 10:58（臺灣時間）",
+ "total": 714,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 216,
   "doing": 59,
   "planning": 49,
-  "todo": 101,
+  "todo": 102,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -3819,7 +3819,17 @@
       "note": "Alpha 第二波，雲端在做；單人也有仗打，開世界時可關（…）",
       "src": "",
       "who": "",
-      "children": []
+      "children": [
+       {
+        "id": "S-14.1",
+        "name": "重大：存檔再進來，自己蓋的土窯畫成哨站營地（東西還在、畫錯；三版中兩次）",
+        "status": "todo",
+        "note": "還沒開始",
+        "src": "",
+        "who": "",
+        "children": []
+       }
+      ]
      }
     ]
    },
