@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-31 15:40（臺灣時間）",
- "total": 730,
+ "total": 731,
  "counts": {
   "done": 185,
   "ready": 44,
   "waiting": 216,
   "doing": 59,
   "planning": 49,
-  "todo": 117,
+  "todo": 118,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -1908,7 +1908,17 @@
         "note": "使用者 12/31 明講要刪；先做新手路上的五塊磚土窯和兩段小高爐，再盤點全遊戲還有哪些",
         "src": "",
         "who": "",
-        "children": []
+        "children": [
+         {
+          "id": "C-2.16.1",
+          "name": "【優先】多方塊拼的結構全部不該出現（使用者再講一次：這不是 MC）",
+          "status": "todo",
+          "note": "還沒開始",
+          "src": "",
+          "who": "",
+          "children": []
+         }
+        ]
        }
       ]
      },
