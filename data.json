@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2026-12-31 13:25（臺灣時間）",
- "total": 721,
+ "total": 722,
  "counts": {
   "done": 185,
   "ready": 44,
   "waiting": 216,
   "doing": 59,
   "planning": 49,
-  "todo": 108,
+  "todo": 109,
   "rejected": 2,
   "paused": 25,
   "you": 33
@@ -927,7 +927,17 @@
         "note": "還沒問他",
         "src": "",
         "who": "",
-        "children": []
+        "children": [
+         {
+          "id": "W-11.6.1",
+          "name": "樹重做：塊狀但精細、茂密、每種樹很多種長相（樣品在筆電 …）",
+          "status": "todo",
+          "note": "還沒開始",
+          "src": "",
+          "who": "",
+          "children": []
+         }
+        ]
        }
       ]
      },
