@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2027-01-02 06:47（臺灣時間）",
- "total": 756,
+ "total": 757,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
   "doing": 67,
   "planning": 49,
-  "todo": 134,
+  "todo": 135,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -3863,6 +3863,15 @@
         "name": "玻璃打一發破成大星星、玻璃不透明：重做（使用者說太扯）；玩家蓋的紅磚牆沒磚縫打不破；土地沒彈孔",
         "status": "todo",
         "note": "還沒開始",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "F-10.2",
+        "name": "紅磚牆打了 40 發、已經打穿一個洞，耐久還寫 99%",
+        "status": "todo",
+        "note": "小毛病，排後面",
         "src": "",
         "who": "",
         "children": []
