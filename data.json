@@ -4,8 +4,8 @@
  "total": 748,
  "counts": {
   "done": 185,
-  "ready": 44,
-  "waiting": 216,
+  "ready": 43,
+  "waiting": 217,
   "doing": 63,
   "planning": 49,
   "todo": 130,
@@ -381,8 +381,8 @@
      {
       "id": "N-1",
       "name": "新主畫面「指揮所」（桌上小世界會翻面、偶爾被飛彈和迷你核彈炸）",
-      "status": "ready",
-      "note": "新主畫面在試玩版裡，等使用者試玩",
+      "status": "waiting",
+      "note": "新主選單和介面動態在風格隊分支 …（…），使用者 01/01 要求併進最新版；統籌正在併到 …",
       "src": "第 147、160 則",
       "who": "",
       "children": [
