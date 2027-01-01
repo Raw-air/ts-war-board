@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2027-01-02 06:48（臺灣時間）",
- "total": 761,
+ "updated": "2027-01-02 06:49（臺灣時間）",
+ "total": 762,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
-  "doing": 68,
+  "doing": 69,
   "planning": 49,
   "todo": 138,
   "rejected": 2,
@@ -5402,6 +5402,15 @@
       "name": "雨、雪看得到",
       "status": "done",
       "note": "已進正式版",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "A-5",
+      "name": "「誰看得到誰」的三條測試沒過（測試包 raw-game）",
+      "status": "doing",
+      "note": "合版上紅，原因在查；先懷疑是雲調少了，因為看不看得到人跟畫面用同一片雲，還沒證實",
       "src": "",
       "who": "",
       "children": []
