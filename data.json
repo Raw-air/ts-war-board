@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2026-12-31 22:55（臺灣時間）",
+ "updated": "2027-01-01 17:06（臺灣時間）",
  "total": 745,
  "counts": {
   "done": 185,
   "ready": 44,
   "waiting": 216,
-  "doing": 59,
+  "doing": 60,
   "planning": 49,
-  "todo": 131,
+  "todo": 130,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -1751,10 +1751,10 @@
      {
       "id": "H-12",
       "name": "【優先】地圖：玩家要知道自己在哪",
-      "status": "todo",
+      "status": "doing",
       "note": "還沒開始",
       "src": "",
-      "who": "",
+      "who": "介面部",
       "children": []
      },
      {
