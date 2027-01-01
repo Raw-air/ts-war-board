@@ -6,9 +6,9 @@
   "done": 185,
   "ready": 44,
   "waiting": 216,
-  "doing": 61,
+  "doing": 62,
   "planning": 49,
-  "todo": 132,
+  "todo": 131,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -1144,8 +1144,8 @@
      {
       "id": "W-16",
       "name": "【優先】擺下去的建築不要破壞地形：先查哪些會、為什麼",
-      "status": "todo",
-      "note": "還沒開始",
+      "status": "doing",
+      "note": "原因查到：擺東西會自動整平；派給修補隊",
       "src": "",
       "who": "",
       "children": []
