@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2027-01-01 19:17（臺灣時間）",
- "total": 748,
+ "updated": "2027-01-01 19:31（臺灣時間）",
+ "total": 749,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
   "doing": 63,
   "planning": 49,
-  "todo": 130,
+  "todo": 131,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -1798,6 +1798,15 @@
       "name": "【優先】家具無級移動：可以自由擺放，不卡格子",
       "status": "doing",
       "note": "派給擺放隊",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "H-17",
+      "name": "【優先】地表上有礦物和資源（鐵等）可以採；挖土只拿到土、挖石頭只拿到石頭；地底礦脈保留",
+      "status": "todo",
+      "note": "還沒開始",
       "src": "",
       "who": "",
       "children": []
