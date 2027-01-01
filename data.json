@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2027-01-02 01:30（臺灣時間）",
- "total": 754,
+ "updated": "2027-01-02 06:46（臺灣時間）",
+ "total": 755,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
-  "doing": 66,
+  "doing": 67,
   "planning": 49,
   "todo": 133,
   "rejected": 2,
@@ -1807,6 +1807,15 @@
       "name": "【優先】地表上有礦物和資源（鐵等）可以採；挖土只拿到土、挖石頭只拿到石頭；地底礦脈保留",
       "status": "todo",
       "note": "還沒開始",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "H-18",
+      "name": "下雨時在斜坡上擺完東西，整個畫面會蓋上一層細網點",
+      "status": "doing",
+      "note": "合版的實機圖抓到的，原因在查",
       "src": "",
       "who": "",
       "children": []
