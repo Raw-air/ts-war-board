@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2027-01-02 06:47（臺灣時間）",
- "total": 759,
+ "updated": "2027-01-02 06:48（臺灣時間）",
+ "total": 760,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
   "doing": 68,
   "planning": 49,
-  "todo": 136,
+  "todo": 137,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -1828,7 +1828,17 @@
       "note": "還沒開始",
       "src": "",
       "who": "",
-      "children": []
+      "children": [
+       {
+        "id": "H-17.1",
+        "name": "敲鐵礦露頭噴出來的碎屑和煙是灰白的，應該跟著石頭的顏色",
+        "status": "todo",
+        "note": "小毛病，排後面",
+        "src": "",
+        "who": "",
+        "children": []
+       }
+      ]
      },
      {
       "id": "H-18",
