@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2027-01-02 01:19（臺灣時間）",
- "total": 753,
+ "updated": "2027-01-02 01:30（臺灣時間）",
+ "total": 754,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
-  "doing": 65,
+  "doing": 66,
   "planning": 49,
   "todo": 133,
   "rejected": 2,
@@ -3677,6 +3677,15 @@
         "name": "槍和子彈的取得配方（工具機和產線做得出來）",
         "status": "todo",
         "note": "還沒開始",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "F-1.12",
+        "name": "改槍要在槍械改裝桌或鋪了改槍工具墊的桌子上，還要有工具；野外只能檢視",
+        "status": "doing",
+        "note": "製作中",
         "src": "",
         "who": "",
         "children": []
