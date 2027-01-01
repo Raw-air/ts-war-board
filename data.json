@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2027-01-02 06:47（臺灣時間）",
- "total": 757,
+ "total": 758,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
   "doing": 67,
   "planning": 49,
-  "todo": 135,
+  "todo": 136,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -1786,6 +1786,15 @@
        {
         "id": "H-14.1",
         "name": "八公尺石基座的石頭縫太寬太深，看起來像一塊塊分開的石頭",
+        "status": "todo",
+        "note": "小毛病，排後面",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "H-14.2",
+        "name": "大塊和小塊紅磚牆的接頭有一條從上到下的直縫",
         "status": "todo",
         "note": "小毛病，排後面",
         "src": "",
