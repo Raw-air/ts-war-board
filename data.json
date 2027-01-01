@@ -1,12 +1,12 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2027-01-01 18:41（臺灣時間）",
- "total": 747,
+ "total": 748,
  "counts": {
   "done": 185,
   "ready": 44,
   "waiting": 216,
-  "doing": 60,
+  "doing": 61,
   "planning": 49,
   "todo": 132,
   "rejected": 2,
@@ -2350,6 +2350,15 @@
       "name": "自己拉鐵軌和輸送帶：像工廠遊戲那樣一拉就鋪好",
       "status": "planning",
       "note": "使用者 12/31 要的；工具機隊接，先出兩種拉法的示意圖給他選",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "C-19",
+      "name": "【優先】自動化體驗：研究幸福工廠的機器擺放、接線和產線玩法，列出我們要學的",
+      "status": "doing",
+      "note": "製作中",
       "src": "",
       "who": "",
       "children": []
