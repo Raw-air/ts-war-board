@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2027-01-01 20:16（臺灣時間）",
- "total": 751,
+ "total": 752,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
   "doing": 63,
   "planning": 49,
-  "todo": 133,
+  "todo": 134,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -3657,6 +3657,15 @@
        {
         "id": "F-1.9",
         "name": "一百多把槍放量（每二十把一批）",
+        "status": "todo",
+        "note": "還沒開始",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "F-1.10",
+        "name": "新彈藥口徑、霰彈一次多顆、榴彈拋射",
         "status": "todo",
         "note": "還沒開始",
         "src": "",
