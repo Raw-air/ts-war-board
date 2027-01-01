@@ -252,28 +252,29 @@ function card(q){
   c.append(row);fresh();return c
 }
 function drawAsk(){
-  const qs=(ask.questions||[]).filter(q=>q&&q.open!==false),todo=qs.filter(q=>!answered(q.id)).length;
+  const old=(ask.questions||[]).filter(q=>q&&q.open===false),qs=(ask.questions||[]).filter(q=>q&&q.open!==false),todo=qs.filter(q=>!answered(q.id)).length;
   const n=$('#askn');n.hidden=!todo;n.textContent=todo;
   const typing=document.activeElement&&document.activeElement.tagName==='TEXTAREA'&&$('#ask').contains(document.activeElement);
   if(typing)return;
   const t=$('#tabs');t.textContent='';
-  for(const [k,l,c] of [['todo','還沒回',todo],['done','回過了',qs.length-todo],['all','全部',qs.length]]){
+  for(const [k,l,c] of [['todo','還沒回',todo],['done','回過了',qs.length-todo],['all','全部',qs.length],...(old.length?[['old','第一輪的舊題',old.length]]:[])]){
     const b=el('button','',l);b.type='button';b.setAttribute('aria-pressed',String(filter===k));b.append(el('span','',String(c)));b.onclick=()=>{filter=k;drawAsk()};t.append(b)}
   const list=$('#qlist');list.textContent='';list.style.cssText='display:flex;flex-direction:column;gap:18px';
-  const show=qs.filter(q=>filter==='all'||(filter==='done')===answered(q.id)).sort((a,b)=>(answered(a.id)-answered(b.id))||((a.order??999)-(b.order??999)));
+  const show=(filter==='old'?old:qs).filter(q=>filter==='old'||filter==='all'||(filter==='done')===answered(q.id)).sort((a,b)=>(answered(a.id)-answered(b.id))||((a.order??999)-(b.order??999)));
   if(!show.length)list.append(el('p','empty',filter==='todo'?'現在沒有要你決定的事。':'這裡還沒有東西。'));
   for(const q of show)list.append(card(q));
 }
-let askSig='',meets={},mpick='',meetSig='',teamList=[],teamSig='',todoSum={};
+let askSig='',meets={},mpick='',meetSig='',oldList=[],teamList=[],teamSig='',todoSum={};
 const ST={done:['✅','玩得到了'],ready:['🟢','做好了，還沒進遊戲'],waiting:['🟡','寫好，等編譯或測試'],doing:['🔵','正在做'],planning:['⚪','規劃中'],todo:['⬜','還沒開始'],rejected:['🔴','退回重做'],paused:['⏸','擱著'],you:['👉','等你決定']};
 function ago(w){if(!w)return'';const m=w.match(/(\d+)\/(\d+) (\d+):(\d+)/);if(!m)return'';const n=new Date(),d=new Date(n.getFullYear(),m[1]-1,+m[2],+m[3],+m[4]);
   let h=(n-d)/36e5;if(h<-24)h+=365*24;return h<1?'不到一小時前':h<24?Math.floor(h)+' 小時前':Math.floor(h/24)+' 天前'}
 const isStale=t=>t.state==='在隊'&&(t.stale!==undefined?!!t.stale:(!t.last||!/小時前|不到/.test(ago(t.last))||parseInt(ago(t.last))>=6));
+let oldOpen=false;
 function drawTeam(){
   const box=$('#team');box.textContent='';
   const live=teamList.filter(t=>t.state==='在隊'),gone=teamList.filter(t=>t.state!=='在隊');
   if(live.length){const n=f=>live.filter(f).length;box.append(el('div','',`該叫醒 ${n(isStale)} 隊｜有未回 ${n(t=>t.waiting)} 隊｜可以收 ${n(t=>t.close)} 隊`))}
-  box.append(el('p','lead',`現在 ${live.length} 隊在隊上，${gone.length} 隊已封存。封存的資料都留著，之後的人查得到。`));
+  box.append(el('p','lead',`現在 ${live.length} 隊在隊上${gone.length?`，${gone.length} 隊已封存`:''}。${oldList.length?`第一輪封存的 ${oldList.length} 隊收在最下面，點開就看得到。`:''}`));
   if(todoSum&&todoSum.total){const c=todoSum.counts||{},bar=el('div','sumbar');
     bar.append(el('b','',`待辦清單共 ${todoSum.total} 項：`));
     for(const k of ['done','ready','waiting','doing','you'])if(c[k])bar.append(el('span','pill',`${ST[k][0]} ${ST[k][1]} ${c[k]}`));
@@ -296,6 +297,8 @@ function drawTeam(){
   if(!teamList.length){box.append(el('p','empty','名單還是空的。'));return}
   box.append(el('h3','','在隊上'));for(const t of live)box.append(mk(t));
   if(gone.length){box.append(el('h3','','已封存'));for(const t of gone)box.append(mk(t))}
+  if(oldList.length){const dt=el('details'),sm=el('summary','',`第一輪封存的隊（${oldList.length} 隊）`),in_=el('div');sm.style.cssText='cursor:pointer;font-weight:700;padding:12px 0';
+    in_.style.cssText='display:flex;flex-direction:column;gap:10px;white-space:normal';for(const t of oldList)in_.append(mk(t));dt.append(sm,in_);dt.open=oldOpen;dt.ontoggle=()=>{oldOpen=dt.open};box.append(dt)}
 }
 function drawMeet(){
   const sel=$('#msel'),ns=Object.keys(meets).sort((a,b)=>b-a);
@@ -333,7 +336,7 @@ function apply(j){
     const sg=JSON.stringify(na);if(sg!==askSig){askSig=sg;ask=na;for(const id in ask.answers){if(!editing[id]){delete drafts[id];delete sent[id]}}keep();drawAsk()}}
   {const mm={};for(const k in (j.meets||{})){const v=j.meets[k];if(v)mm[String(k).replace(/^m/,'')]={title:v.title||'',done:!!v.done,who:v.who||'',turns:v.turns||[]}}
    const ms=JSON.stringify(mm);if(ms!==meetSig){meetSig=ms;meets=mm;drawMeet()}}
-  {const tl=Array.isArray(j.teams)?j.teams:Object.values(j.teams||{}),ts=JSON.stringify([tl,j.todo||{}]);if(ts!==teamSig){teamSig=ts;teamList=tl;todoSum=j.todo||{};drawTeam()}}
+  {const tl=Array.isArray(j.teams)?j.teams:Object.values(j.teams||{}),ol=Array.isArray(j.old)?j.old:Object.values(j.old||{}),ts=JSON.stringify([tl,ol,j.todo||{}]);if(ts!==teamSig){teamSig=ts;teamList=tl;oldList=ol;todoSum=j.todo||{};drawTeam()}}
   if(all.length||j.ok)first=false;
 }
 async function tick(){
