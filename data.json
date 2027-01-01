@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2027-01-01 22:54（臺灣時間）",
+ "updated": "2027-01-02 01:02（臺灣時間）",
  "total": 753,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
-  "doing": 64,
+  "doing": 65,
   "planning": 49,
-  "todo": 134,
+  "todo": 133,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -5971,8 +5971,8 @@
      {
       "id": "U-14",
       "name": "全部視窗改成沈浸式的樣子，用同一套元件和同一種手感",
-      "status": "todo",
-      "note": "【優先】使用者 01/01：淘汰像 Windows 視窗的邊框（標題列、關閉鈕），整個遊戲畫風一致；等有空位開介面隊",
+      "status": "doing",
+      "note": "派給介面隊，交代檔 …",
       "src": "",
       "who": "",
       "children": [
