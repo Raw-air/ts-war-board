@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2027-01-01 19:31（臺灣時間）",
- "total": 749,
+ "updated": "2027-01-01 20:16（臺灣時間）",
+ "total": 750,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
   "doing": 63,
   "planning": 49,
-  "todo": 131,
+  "todo": 132,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -3641,6 +3641,15 @@
         "name": "每把槍各自記配件和耐用",
         "status": "waiting",
         "note": "耐用的規則寫好等編譯，玩起來還沒差別；身上的槍、存檔那幾批等統籌給號碼、生活部第八包併完再做",
+        "src": "",
+        "who": "",
+        "children": []
+       },
+       {
+        "id": "F-1.8",
+        "name": "槍的共用零件系統（機匣、槍管、護木、槍托、握把、彈匣、瞄具、槍口）",
+        "status": "todo",
+        "note": "還沒開始",
         "src": "",
         "who": "",
         "children": []
