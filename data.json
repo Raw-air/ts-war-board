@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2027-01-02 23:52（臺灣時間）",
- "total": 774,
+ "total": 775,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
   "doing": 71,
   "planning": 49,
-  "todo": 148,
+  "todo": 149,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -1951,6 +1951,15 @@
      {
       "id": "H-29",
       "name": "舊機器模型重做（照定案的車床那版當基準）",
+      "status": "todo",
+      "note": "還沒開始",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "H-30",
+      "name": "武器地圖黃點白點意思統一；火砲和叫車小地圖改用共用地圖",
       "status": "todo",
       "note": "還沒開始",
       "src": "",
