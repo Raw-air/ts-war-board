@@ -309,11 +309,15 @@ function drawMeet(){
   $('#mstat').textContent=mt.done?`已有決議，${says.length} 則發言`:`進行中，${says.length} 則發言`;
   const box=$('#mbody');box.textContent='';box.style.cssText='display:flex;flex-direction:column;gap:10px';
   if(mt.who)box.append(el('div','msg','出席：'+mt.who));
+  const asks=mt.turns.filter(t=>t.kind==='ask').length;
+  if(asks||mt.ok.length||mt.wait.length){box.append(el('div','msg',`追問 ${asks} 則｜已無異議 ${mt.ok.length} 隊｜還沒表態 ${mt.wait.length} 隊`));
+    const bar=el('div','sumbar');for(const x of mt.ok)bar.append(el('span','tag ok',x+'：無異議'));for(const x of mt.wait)bar.append(el('span','pill',x+'：還沒表態'));box.append(bar)}
   let rd=-1;
   for(const t of mt.turns){
     if(t.kind==='say'&&t.round!==rd){rd=t.round;box.append(el('div','rd',rd===1?'第一輪：每一隊講自己的':'第二輪：互相回應'))}
+    if(t.kind==='ask'&&rd!==3){rd=3;box.append(el('div','rd','追問：問到清楚為止'))}
     const c=el('div','tn'+(t.kind==='agenda'?' ag':t.kind==='result'?' rs':'')),hd=el('div','hd');
-    hd.append(el('b','',t.kind==='agenda'?'議程（統籌）':t.kind==='result'?'決議（統籌）':t.from),el('span','',t.when||''));
+    hd.append(el('b','',t.kind==='agenda'?'議程（統籌）':t.kind==='result'?'決議（統籌）':t.kind==='ask'?`${t.from} → ${t.to||'全體'}`:t.from),el('span','',t.when||''));
     const bd=el('div','bd');
     for(const ln of (t.body||'').split('\n')){const m=ln.match(/^(進度|問題|提案|需要|回應|立場|理由)：/);
       if(m){const k=el('span','k',m[0]);bd.append(k,document.createTextNode(ln.slice(m[0].length)+'\n'))}else bd.append(document.createTextNode(ln+'\n'))}
@@ -334,7 +338,7 @@ function apply(j){
   if(j.ask){const na={questions:j.ask.questions||[],answers:j.ask.answers||{}};
     for(const id in mine){if(na.answers[id])delete mine[id];else na.answers[id]=mine[id]}
     const sg=JSON.stringify(na);if(sg!==askSig){askSig=sg;ask=na;for(const id in ask.answers){if(!editing[id]){delete drafts[id];delete sent[id]}}keep();drawAsk()}}
-  {const mm={};for(const k in (j.meets||{})){const v=j.meets[k];if(v)mm[String(k).replace(/^m/,'')]={title:v.title||'',done:!!v.done,who:v.who||'',turns:v.turns||[]}}
+  {const mm={};for(const k in (j.meets||{})){const v=j.meets[k];if(v)mm[String(k).replace(/^m/,'')]={title:v.title||'',done:!!v.done,who:v.who||'',turns:v.turns||[],ok:v.ok||[],wait:v.wait||[]}}
    const ms=JSON.stringify(mm);if(ms!==meetSig){meetSig=ms;meets=mm;drawMeet()}}
   {const tl=Array.isArray(j.teams)?j.teams:Object.values(j.teams||{}),ol=Array.isArray(j.old)?j.old:Object.values(j.old||{}),ts=JSON.stringify([tl,ol,j.todo||{}]);if(ts!==teamSig){teamSig=ts;teamList=tl;oldList=ol;todoSum=j.todo||{};drawTeam()}}
   if(all.length||j.ok)first=false;
