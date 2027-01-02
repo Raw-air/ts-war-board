@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2027-01-02 09:29（臺灣時間）",
- "total": 766,
+ "updated": "2027-01-02 11:08（臺灣時間）",
+ "total": 767,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
   "doing": 71,
   "planning": 49,
-  "todo": 140,
+  "todo": 141,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -1881,6 +1881,15 @@
       "name": "渲染隊：修雲、光、影的畫面毛病；光影更逼真、效能更好",
       "status": "todo",
       "note": "還沒開始；含 H-18",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "H-22",
+      "name": "畫風審查：全遊戲畫風一致，列出不合的並退件",
+      "status": "todo",
+      "note": "還沒開始；只審不做，先盤點各隊交出來的圖和模型",
       "src": "",
       "who": "",
       "children": []
