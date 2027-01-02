@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
- "updated": "2027-01-02 17:40（臺灣時間）",
- "total": 770,
+ "updated": "2027-01-02 18:21（臺灣時間）",
+ "total": 771,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
   "doing": 71,
   "planning": 49,
-  "todo": 144,
+  "todo": 145,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -1915,6 +1915,15 @@
      {
       "id": "H-25",
       "name": "創造模式發射：選落點、地面瞄準圖示、飛彈從天上飛下來有軌跡、炸了有破壞",
+      "status": "todo",
+      "note": "還沒開始",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "H-26",
+      "name": "生態群系：地形要有不同生態的感覺，不要枯燥",
       "status": "todo",
       "note": "還沒開始",
       "src": "",
