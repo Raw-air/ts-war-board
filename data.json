@@ -1,14 +1,14 @@
 {
  "title": "TS-WAR 全部項目和現在的狀態",
  "updated": "2027-01-02 09:28（臺灣時間）",
- "total": 765,
+ "total": 766,
  "counts": {
   "done": 185,
   "ready": 43,
   "waiting": 217,
   "doing": 71,
   "planning": 49,
-  "todo": 139,
+  "todo": 140,
   "rejected": 2,
   "paused": 25,
   "you": 34
@@ -1872,6 +1872,15 @@
       "name": "背包裡手做的東西不用等；撿東西也不用等",
       "status": "doing",
       "note": "派給操作隊；撿東西的綠色進度條（H-9.10）拿掉，砍、挖、敲、拆照舊",
+      "src": "",
+      "who": "",
+      "children": []
+     },
+     {
+      "id": "H-21",
+      "name": "渲染隊：修雲、光、影的畫面毛病；光影更逼真、效能更好",
+      "status": "todo",
+      "note": "還沒開始；含 H-18",
       "src": "",
       "who": "",
       "children": []
